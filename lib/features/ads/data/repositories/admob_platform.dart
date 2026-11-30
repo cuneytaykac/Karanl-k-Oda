@@ -2,7 +2,7 @@ import 'dart:async';
 import 'dart:io' show Platform;
 
 import 'package:app_tracking_transparency/app_tracking_transparency.dart';
-
+import 'package:flutter/widgets.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 
 import '../../../../core/log.dart';
@@ -41,14 +41,34 @@ class AdmobPlatform implements AdsPlatform {
     if (!Platform.isIOS) return;
     try {
       var status = await AppTrackingTransparency.trackingAuthorizationStatus;
-      if (status != TrackingStatus.notDetermined) return;
-      // Pencere uygulama tam etkinken istenmeli; az önce kapanan onay
-      // formunun ardından kısa bir bekleme, isteğin sessizce düşmesini önler.
-      await Future<void>.delayed(const Duration(milliseconds: 500));
-      status = await AppTrackingTransparency.requestTrackingAuthorization();
-      devLog('[Reklam] Takip izni (ATT): $status');
+      // iOS, uygulama tam etkin (active) değilken gelen isteği pencere
+      // göstermeden düşürür ve "notDetermined" döner. Bu yüzden önce uygulamanın
+      // ön planda olmasını bekle, düşerse birkaç kez yeniden dene.
+      for (var attempt = 0;
+          attempt < 3 && status == TrackingStatus.notDetermined;
+          attempt++) {
+        await _waitUntilResumed();
+        await Future<void>.delayed(const Duration(milliseconds: 600));
+        status = await AppTrackingTransparency.requestTrackingAuthorization();
+        devLog('[Reklam] Takip izni (ATT) denemesi ${attempt + 1}: $status');
+      }
     } catch (e) {
       devLog('[Reklam] Takip izni sorulamadı: $e');
+    }
+  }
+
+  /// Uygulama ön planda ve etkin olana kadar bekler.
+  Future<void> _waitUntilResumed() async {
+    final binding = WidgetsBinding.instance;
+    if (binding.lifecycleState == AppLifecycleState.resumed) return;
+    final resumed = Completer<void>();
+    final listener = AppLifecycleListener(onResume: () {
+      if (!resumed.isCompleted) resumed.complete();
+    });
+    try {
+      await resumed.future;
+    } finally {
+      listener.dispose();
     }
   }
 
