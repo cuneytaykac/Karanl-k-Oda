@@ -5,6 +5,9 @@ class NoAdsPlatform implements AdsPlatform {
   const NoAdsPlatform();
 
   @override
+  Future<void> requestTrackingPermission() async {}
+
+  @override
   Future<bool> start() async => false;
 
   @override

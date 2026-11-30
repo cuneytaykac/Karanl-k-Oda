@@ -45,8 +45,11 @@ class _SplashLayer extends ConsumerWidget {
     // onay formu, sonra reklamlar. İlk açılışta beklenir; reklam ağının
     // açılışı ve ilk reklam yüklemesi öğreticiye geçişi takılmasın, form da
     // hikâyenin ortasına çıkmasın. İlk açılışta zaten reklam gösterilmez.
+    // Takip izni (ATT) ise ilk açılışta da hemen sorulur: Apple, pencerenin
+    // uygulama açılınca, hiçbir veri toplanmadan önce görünmesini ister.
     final onboarded = ref.watch(onboardingProvider);
     if (done) {
+      ref.watch(trackingPermissionProvider);
       if (onboarded) ref.watch(adsStartupProvider);
       return const SizedBox.shrink();
     }

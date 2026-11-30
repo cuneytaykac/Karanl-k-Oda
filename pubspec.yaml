@@ -1,7 +1,7 @@
 name: karanlik_oda
 description: "Karanlık Oda — nonogram gizem oyunu."
 publish_to: 'none'
-version: 0.1.0+1
+version: 0.1.0+2
 
 environment:
   sdk: ^3.5.0
@@ -9,6 +9,7 @@ environment:
 # Paketler kurulum.sh içindeki `flutter pub add` komutuyla eklenir;
 # böylece her paketin o günkü en güncel uyumlu sürümü yazılır.
 dependencies:
+  app_tracking_transparency: ^2.0.7
   audioplayers: ^6.8.1
   flutter:
     sdk: flutter

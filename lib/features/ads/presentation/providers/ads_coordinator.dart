@@ -73,9 +73,17 @@ final adsCoordinatorProvider = Provider<AdsCoordinator>((ref) => AdsCoordinator(
           : const AdBreakPolicy(),
     ));
 
-/// Uygulama açılınca bir kez: onay (gerekiyorsa) → reklam ağı → ilk reklamlar.
-/// Açılış sahnesi bittikten sonra başlatılır; form sahnenin üstüne çıkmasın.
+/// Takip izni (ATT): açılış sahnesi biter bitmez, ilk açılışta hikâyeden ve
+/// reklam ağından önce bir kez sorulur.
+final trackingPermissionProvider = FutureProvider<void>(
+    (ref) => ref.read(adsPlatformProvider).requestTrackingPermission());
+
+/// Uygulama açılınca bir kez: takip izni → onay (gerekiyorsa) → reklam ağı →
+/// ilk reklamlar. Açılış sahnesi bittikten sonra başlatılır; form sahnenin
+/// üstüne çıkmasın.
 final adsStartupProvider = FutureProvider<void>((ref) async {
+  // İki pencere üst üste binmesin: önce takip izni yanıtlansın.
+  await ref.watch(trackingPermissionProvider.future);
   final allowed = await ref.read(adsPlatformProvider).start();
   if (allowed) ref.read(adsCoordinatorProvider).enable();
   // Onay değişmiş olabilir: Ayarlar'daki satır yeniden sorsun.
