@@ -1,6 +1,6 @@
 # Karanlık Oda
 
-Nonogram tabanlı hikâye/gizem oyunu. Flutter · Android + iOS.
+Nonogram tabanlı hikâye/gizem oyunu. Flutter
 
 ## Stack
 
