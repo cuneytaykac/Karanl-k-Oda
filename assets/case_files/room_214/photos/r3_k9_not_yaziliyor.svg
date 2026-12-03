@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R3 K9 · saat 03:10 (240, 70); not yazılıyor -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F6E2A8" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#F6E2A8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#3E3228" /><circle cx="70" cy="60" r="150" fill="url(#glow)" opacity="0.55"/><path d="M52 54 L60 36 H80 L88 54 Z" fill="#3B3128"/><circle cx="70" cy="58" r="6" fill="#F6E8C2"/><circle cx="240" cy="70" r="27" fill="#3B3128"/><circle cx="240" cy="70" r="24" fill="#E2D6BC"/><path d="M240.0 48.4 L240.0 52.2" stroke="#2A221B" stroke-width="1.6"/><path d="M250.8 51.3 L249.8 53.0" stroke="#2A221B" stroke-width="1"/><path d="M258.7 59.2 L257.0 60.2" stroke="#2A221B" stroke-width="1"/><path d="M261.6 70.0 L257.8 70.0" stroke="#2A221B" stroke-width="1.6"/><path d="M258.7 80.8 L257.0 79.8" stroke="#2A221B" stroke-width="1"/><path d="M250.8 88.7 L249.8 87.0" stroke="#2A221B" stroke-width="1"/><path d="M240.0 91.6 L240.0 87.8" stroke="#2A221B" stroke-width="1.6"/><path d="M229.2 88.7 L230.2 87.0" stroke="#2A221B" stroke-width="1"/><path d="M221.3 80.8 L223.0 79.8" stroke="#2A221B" stroke-width="1"/><path d="M218.4 70.0 L222.2 70.0" stroke="#2A221B" stroke-width="1.6"/><path d="M221.3 59.2 L223.0 60.2" stroke="#2A221B" stroke-width="1"/><path d="M229.2 51.3 L230.2 53.0" stroke="#2A221B" stroke-width="1"/><path d="M240.0 70.0 L252.0 71.0" stroke="#2A221B" stroke-width="3.3" stroke-linecap="round"/><path d="M240.0 70.0 L256.2 60.6" stroke="#2A221B" stroke-width="2.7" stroke-linecap="round"/><circle cx="240" cy="70" r="2.1" fill="#2A221B"/><rect x="0" y="250" width="300" height="150" fill="#5B4836" /><g transform="rotate(2 150.0 310.0)"><rect x="70" y="270" width="160" height="80" fill="#F1E8D6" stroke="#B8A88A"/><text x="80" y="292.0" font-family="Caveat" font-size="22" fill="#2A221B">Beni arama.</text><text x="80" y="319.5" font-family="Caveat" font-size="22" fill="#2A221B">Affet.</text></g><path d="M300 300 C260 300 240 310 214 318" stroke="#6E5A3E" stroke-width="30" stroke-linecap="round" fill="none"/><path d="M214 318 L190 300" stroke="#1C1714" stroke-width="4"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 15</text>
+</svg>

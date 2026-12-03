@@ -52,6 +52,8 @@ flutter:
     # Her Dosya'nın fotoğraf klasörü ayrı yazılmalı (Flutter alt klasörleri kendiliğinden almaz).
     - assets/case_files/wrong_man/
     - assets/case_files/wrong_man/photos/
+    - assets/case_files/room_214/
+    - assets/case_files/room_214/photos/
 
   fonts:
     - family: Lora

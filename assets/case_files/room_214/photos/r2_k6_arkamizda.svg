@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R2 K6 · arkadaki koyu araba (152, 262) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<path d="M0 170 C40 120 90 140 130 124 C180 104 230 140 300 130 V170 Z" fill="#9C8C6E"/><path d="M0 170 V158 C60 144 120 164 180 152 C230 142 270 160 300 154 V170 Z" fill="#8A7A5C"/><rect y="170" width="300" height="230" fill="#A8966E"/><path d="M138 170 L162 170 L300 400 L0 400 Z" fill="#7A6A52"/><path d="M150 174 L150 400" stroke="#D8CBB2" stroke-width="3" stroke-dasharray="10 14" opacity="0.6"/><path d="M138 170 L0 400 M162 170 L300 400" stroke="#5B4C39" stroke-width="2"/><path d="M110.0 271.0 C111.3 263.4 118.3 261.4 128.6 260.8 L137.5 250.6 C141.4 247.4 166.3 247.4 170.8 250.6 L181.0 260.8 C189.4 262.1 193.8 264.6 194.5 271.0 V276.8 H110.0 Z" fill="#2E2A26"/><path d="M139.4 251.8 L133.0 260.2 H152.9 260.2 V152.9 251.2 Z" fill="#4E5456"/><path d="M155.4 251.2 V155.4 260.2 H177.8 260.2 L169.5 251.8 Z" fill="#4E5456"/><circle cx="127.3" cy="277.4" r="6.4" fill="#141210"/><circle cx="177.2" cy="277.4" r="6.4" fill="#141210"/><circle cx="127.3" cy="277.4" r="2.2" fill="#7A7268"/><circle cx="177.2" cy="277.4" r="2.2" fill="#7A7268"/><path d="M30 0 L-40 400 M90 0 L20 400" stroke="#F1E8D6" stroke-width="14" opacity="0.12"/><rect x="4" y="4" width="292" height="392" fill="none" stroke="#2A221B" stroke-width="14"/><path d="M150.0 0 V400" stroke="#2A221B" stroke-width="9"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 13</text>
+</svg>

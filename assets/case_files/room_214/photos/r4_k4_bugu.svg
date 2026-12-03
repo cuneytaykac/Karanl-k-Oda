@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R4 K4 · buğulu ayna -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#8C9490" /><rect x="42" y="42" width="216" height="276" fill="#8C7A5E" /><rect x="50" y="50" width="200" height="260" fill="#9AA4A2" /><path d="M70 310 L170.0 50" stroke="#E2E6E2" stroke-width="16" opacity="0.18"/><rect x="50" y="50" width="200" height="260" fill="#E2E2DC" opacity="0.55"/><rect x="0" y="340" width="300" height="60" fill="#E2E2DC" /><path d="M120 340 q30 -50 60 0" fill="#B8C0BC"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 15</text>
+</svg>

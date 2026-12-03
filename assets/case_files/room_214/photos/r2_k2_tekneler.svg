@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R2 K2 · iskelede şapkalı adam (272, 214) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D6C6A6"/>
+      <stop offset="1" stop-color="#C8B897"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8C9488"/>
+      <stop offset="1" stop-color="#5E6A62"/>
+    </linearGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="url(#sky)" /><path d="M0 170 C60 140 110 156 160 142 C210 130 260 158 300 148 V200 H0 Z" fill="#8E8A72"/><rect x="0" y="200" width="300" height="200" fill="url(#water)" /><path d="M20 214 h40 M150 222 h30" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M57 236 h47 M173 244 h41" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M94 258 h54 M196 266 h52" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M41 280 h61 M219 288 h38" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M78 302 h68 M162 310 h49" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M25 324 h45 M185 332 h35" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M62 346 h52 M208 354 h46" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M99 368 h59 M151 376 h32" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M46 390 h66 M174 398 h43" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><rect x="170" y="250" width="130" height="14" fill="#5B4836" /><path d="M180 264 v40" stroke="#4A3B2E" stroke-width="6"/><path d="M230 264 v40" stroke="#4A3B2E" stroke-width="6"/><path d="M280 264 v40" stroke="#4A3B2E" stroke-width="6"/><path d="M270.04 220.6 L266.12 250" stroke="#2E2A26" stroke-width="6.9" stroke-linecap="round"/><path d="M273.96 220.6 L277.88 250" stroke="#2E2A26" stroke-width="6.9" stroke-linecap="round"/><path d="M262.2 220.6 L264.16 194.0 Q272 189.8 279.84 194.0 L281.8 220.6 Z" fill="#2E2A26"/><circle cx="272" cy="187.0" r="7.0" fill="#C7A98A"/><path d="M265.455 182.10000000000002 L266.456 174.78500000000003 Q272 173.24500000000003 277.544 174.78500000000003 L278.545 182.10000000000002 Z" fill="#2E2822"/><rect x="265.5" y="179.8" width="12.9" height="1.7" fill="#141210"/><ellipse cx="272" cy="182.10000000000002" rx="11.9" ry="1.2" fill="#2E2822"/><path d="M40 280 h90 l-14 22 h-62 z" fill="#6E5E47"/><path d="M84 280 v-70 l34 60 z" fill="#E9DFC9"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 13</text>
+</svg>

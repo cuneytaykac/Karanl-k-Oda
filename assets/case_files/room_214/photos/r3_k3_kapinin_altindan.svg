@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R3 K3 · kapının altından zarf (154, 300) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#5A4636" /><rect x="0" y="300" width="300" height="100" fill="#6E5A46" /><rect x="0" y="296" width="300" height="6" fill="#F2D898" /><g transform="rotate(-8 155.0 305.0)"><rect x="80" y="260" width="150" height="90" fill="#E6DCC4" stroke="#B8A88A"/><path d="M80 260 L155.0 309.5 L230 260" fill="none" stroke="#B8A88A" stroke-width="1.5"/><text x="155.0" y="332.0" text-anchor="middle" font-family="Caveat" font-size="20" fill="#2A221B">Yusuf Kaya'ya</text></g>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 14</text>
+</svg>

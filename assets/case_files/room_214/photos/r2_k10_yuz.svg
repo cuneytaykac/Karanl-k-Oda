@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R2 K10 · Kemal, şapkalı adamın yüzü -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F6E2A8" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#F6E2A8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#2A2622" /><circle cx="150" cy="20" r="200" fill="url(#glow)" opacity="0.6"/><path d="M132 14 L140 -4 H160 L168 14 Z" fill="#3B3128"/><circle cx="150" cy="18" r="6" fill="#F6E8C2"/><path d="M81.8 420.0 C83.846 321.0 103.624 272.6 150 266.0 C196.376 272.6 216.154 321.0 218.2 420.0 Z" fill="#2E2A26"/><rect x="139.0" y="230.8" width="22.0" height="39.6" fill="#B8977A"/><ellipse cx="150" cy="200" rx="30.800000000000004" ry="37.400000000000006" fill="#C7A98A"/><path d="M133.06 220.57 Q150 208.228 166.94 220.57 Q150 217.952 133.06 220.57 Z" fill="#1E1814"/><path d="M123.82 176.812 L127.824 147.55200000000002 Q150 141.392 172.176 147.55200000000002 L176.18 176.812 Z" fill="#2E2822"/><rect x="124.1" y="167.6" width="51.7" height="6.8" fill="#141210"/><ellipse cx="150" cy="176.812" rx="47.7" ry="4.9" fill="#2E2822"/><path d="M133.5 193.4 l11.0 4.4 M166.5 193.4 l-11.0 4.4" stroke="#3B2E24" stroke-width="2.6" stroke-linecap="round"/><circle cx="140.1" cy="203.3" r="2.2" fill="#3B2E24"/><circle cx="159.9" cy="203.3" r="2.2" fill="#3B2E24"/><path d="M136.8 226.4 q13.200000000000001 -5.5 26.400000000000002 0" fill="none" stroke="#7A4A3A" stroke-width="2.6" stroke-linecap="round"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 13</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- Kapanış · Göl Evi torbası -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F6E2A8" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#F6E2A8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#3E3228" /><rect x="10" y="150" width="280" height="10" fill="#4A3B2E" /><path d="M22 150 L26 90 Q42 80 62 90 L66 150 Z" fill="#7A664E"/><path d="M74 150 L78 83 Q94 73 114 83 L118 150 Z" fill="#8A7458"/><path d="M126 150 L130 76 Q146 66 166 76 L170 150 Z" fill="#7A664E"/><path d="M178 150 L182 87 Q198 77 218 87 L222 150 Z" fill="#8A7458"/><path d="M230 150 L234 80 Q250 70 270 80 L274 150 Z" fill="#7A664E"/><rect x="10" y="250" width="280" height="10" fill="#4A3B2E" /><path d="M22 250 L26 179 Q42 169 62 179 L66 250 Z" fill="#8A7458"/><path d="M74 250 L78 190 Q94 180 114 190 L118 250 Z" fill="#7A664E"/><path d="M126 250 L130 183 Q146 173 166 183 L170 250 Z" fill="#8A7458"/><path d="M178 250 L182 176 Q198 166 218 176 L222 250 Z" fill="#7A664E"/><path d="M230 250 L234 187 Q250 177 270 187 L274 250 Z" fill="#8A7458"/><rect x="10" y="350" width="280" height="10" fill="#4A3B2E" /><path d="M22 350 L26 286 Q42 276 62 286 L66 350 Z" fill="#7A664E"/><path d="M74 350 L78 279 Q94 269 114 279 L118 350 Z" fill="#8A7458"/><path d="M126 350 L130 290 Q146 280 166 290 L170 350 Z" fill="#7A664E"/><path d="M178 350 L182 283 Q198 273 218 283 L222 350 Z" fill="#8A7458"/><path d="M230 350 L234 276 Q250 266 270 276 L274 350 Z" fill="#7A664E"/><g transform="rotate(-3 100.0 315.0)"><rect x="60" y="300" width="80" height="30" fill="#F1E8D6" stroke="#B8A88A"/><text x="70" y="322.0" font-family="Caveat" font-size="14" fill="#2A221B">Göl Evi</text></g><g transform="rotate(3 228.0 115.0)"><rect x="180" y="100" width="96" height="30" fill="#F1E8D6" stroke="#B8A88A"/><text x="190" y="122.0" font-family="Caveat" font-size="13" fill="#2A221B">S. Kaya ✓</text></g><circle cx="240" cy="30" r="140" fill="url(#glow)" opacity="0.4"/><path d="M222 24 L230 6 H250 L258 24 Z" fill="#3B3128"/><circle cx="240" cy="28" r="6" fill="#F6E8C2"/><rect x="0" y="0" width="300" height="400" fill="#14100D" opacity="0.2"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'26 7 31</text>
+</svg>

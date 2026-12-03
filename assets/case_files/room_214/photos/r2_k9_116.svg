@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R2 K9 · 116 kapısı, altında ışık (150, 332) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#6E5A46" /><rect x="0" y="330" width="300" height="70" fill="#4A3B2E" /><rect x="80" y="60" width="140" height="270" fill="#5A4636" stroke="#2A221B" stroke-width="4"/><rect x="92" y="76" width="116" height="97.2" fill="#4E3C2E" /><rect x="92" y="195.0" width="116" height="113.39999999999999" fill="#4E3C2E" /><circle cx="204" cy="200.4" r="5" fill="#C9A34E"/><text x="150.0" y="141.0" text-anchor="middle" font-family="Lora" font-size="20" font-weight="600" fill="#C9A34E">116</text><rect x="80" y="330" width="140" height="5" fill="#F2D898" /><rect x="0" y="0" width="300" height="400" fill="#14100D" opacity="0.3"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 13</text>
+</svg>

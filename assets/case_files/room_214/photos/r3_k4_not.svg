@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R3 K4 · not: Bu gece 2'de meydanda — K. -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#6E5A46" /><g transform="rotate(-3 150.0 185.0)"><rect x="40" y="90" width="220" height="190" fill="#F1E8D6" stroke="#B8A88A"/><text x="50" y="112.0" font-family="Caveat" font-size="26" fill="#2A221B">Bu gece saat 2'de</text><text x="50" y="144.5" font-family="Caveat" font-size="26" fill="#2A221B">meydanda.</text><text x="50" y="177.0" font-family="Caveat" font-size="26" fill="#2A221B">Yalnız gel.</text><text x="50" y="209.5" font-family="Caveat" font-size="26" fill="#2A221B">— K.</text></g>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 14</text>
+</svg>

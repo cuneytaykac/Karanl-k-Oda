@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R1 K10 · Yusuf endişeli, pencereye bakıyor -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F6E2A8" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#F6E2A8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#3E3228" /><rect x="170" y="40" width="110" height="200" fill="#1E1A20" stroke="#2A221B" stroke-width="8"/><circle cx="60" cy="60" r="140" fill="url(#glow)" opacity="0.5"/><path d="M42 54 L50 36 H70 L78 54 Z" fill="#3B3128"/><circle cx="60" cy="58" r="6" fill="#F6E8C2"/><path d="M78.0 380.0 C79.86 290.0 97.84 246.0 140 240.0 C182.16 246.0 200.14 290.0 202.0 380.0 Z" fill="#6E5A3E"/><rect x="130.0" y="208.0" width="20.0" height="36.0" fill="#B8977A"/><ellipse cx="140" cy="180" rx="28.0" ry="34.0" fill="#C7A98A"/><path d="M109.75999999999999 191.9 C106.4 137.5 173.6 137.5 170.24 191.9 L165.76 186.8 C162.4 161.3 117.6 161.3 114.24 186.8 Z" fill="#2A1F18"/><path d="M127.4 197.68 Q140 190.2 152.6 197.68 Q140 194.96 127.4 197.68 Z" fill="#2A1F18"/><path d="M129.2 174.0 l10.0 4.0 M159.2 174.0 l-10.0 4.0" stroke="#3B2E24" stroke-width="2.4" stroke-linecap="round"/><circle cx="135.2" cy="183.0" r="2.0" fill="#3B2E24"/><circle cx="153.2" cy="183.0" r="2.0" fill="#3B2E24"/><path d="M128.0 204.0 q12.0 -5.0 24.0 0" fill="none" stroke="#7A4A3A" stroke-width="2.4" stroke-linecap="round"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 12</text>
+</svg>
