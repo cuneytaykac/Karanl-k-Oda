@@ -61,7 +61,7 @@ void main() {
       test('Türkçe kalmış metin yok (özel isimler hariç)', () {
         const names = [
           'Aydın', 'Rıza', 'Ayşe', 'AYŞE', 'İzmir', 'DEMİR', 'Kuyumculuk',
-          'Karanlık Oda', 'KARACA',
+          'Karanlık Oda', 'KARACA', 'Gölköy',
         ];
         final leftovers = <String>[];
         void walk(Object? node, String key) {

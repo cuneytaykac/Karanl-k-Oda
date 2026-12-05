@@ -1,0 +1,1421 @@
+{
+  "id": "lake_house",
+  "number": 3,
+  "title": "The Lake House",
+  "summary": "Summer 1996. Seventeen-year-old Deniz Aksoy vanished from the lake house one night; in the morning her rowboat was found empty in the middle of the lake. For thirty years her father has been asking for the films from that summer.",
+  "reelCount": 3,
+  "tags": [
+    "3 reels",
+    "30 frames",
+    "Mystery · 12+"
+  ],
+  "timeline": {
+    "title": "16 August 1996 · Friday",
+    "date": "16 August 1996",
+    "events": [
+      {
+        "tag": "06:30",
+        "title": "The empty boat",
+        "body": "When Mr. Turan woke up, Deniz's bed was empty. The rowboat was in the middle of the lake, with no one in it."
+      }
+    ]
+  },
+  "intro": [
+    {
+      "speaker": null,
+      "text": "The bag on the bottom of the \"Undelivered\" shelf. Its paper has been soaked and dried. Label: \"Lake House · August 1996 · 3 reels.\"",
+      "sfx": "bag"
+    },
+    {
+      "speaker": null,
+      "text": "A girl called Elif brought this in, soaking wet. \"Don't give it to her father if he asks,\" she said; she never came back. Mr. Turan asked three times. I said no. — N.",
+      "style": "letter"
+    },
+    {
+      "speaker": null,
+      "text": "In the afternoon the bell rings. At the door, an old man in a suit, leaning on a cane.",
+      "sfx": "doorbell"
+    },
+    {
+      "speaker": "turan",
+      "text": "Turan Aksoy. Nermin always gave me the same answer. Now the shop is yours."
+    },
+    {
+      "speaker": "turan",
+      "text": "My daughter Deniz disappeared at our lake house in 1996. In the morning we found her boat empty. Her body was never found."
+    },
+    {
+      "speaker": "turan",
+      "text": "The doctors give me a few months. Before I die, I want to see her last summer."
+    }
+  ],
+  "people": [
+    {
+      "id": "turan",
+      "name": "Turan Aksoy",
+      "initial": "T",
+      "role": "Deniz's father · 76 · retired judge",
+      "known": true
+    },
+    {
+      "id": "deniz",
+      "name": "Deniz Aksoy",
+      "initial": "D",
+      "role": "17 in 1996 · lost in the lake",
+      "known": true
+    },
+    {
+      "id": "elif",
+      "name": "Elif Tan",
+      "initial": "E",
+      "role": "Deniz's best friend · 17 in 1996",
+      "known": false
+    }
+  ],
+  "reels": [
+    {
+      "number": 1,
+      "title": "The last summer",
+      "intro": "The first reel in the bag. On the canister, in two girls' handwriting: \"D & E · 1.\"",
+      "question": {
+        "text": "Why was Deniz unhappy that summer?",
+        "options": [
+          {
+            "id": "elif",
+            "text": "She had fallen out with Elif",
+            "reply": {
+              "speaker": "turan",
+              "text": "No. Look, they're side by side in every frame. It wasn't Elif she had fallen out with."
+            }
+          },
+          {
+            "id": "father",
+            "text": "Her father had taken her dreams away",
+            "reply": {
+              "speaker": "turan",
+              "text": "I was a judge for thirty years. This is the first time I've sat in the dock."
+            }
+          },
+          {
+            "id": "school",
+            "text": "She was sad that school was over",
+            "reply": {
+              "speaker": "turan",
+              "text": "That's what I told myself too. It was an easy answer."
+            }
+          }
+        ],
+        "truth": "father",
+        "truthNote": "Reel 2 will show it: that summer Deniz was looking for a way out.",
+        "outro": [
+          {
+            "speaker": null,
+            "text": "The second reel's label: \"D & E · 2.\" Underneath, someone has added in small letters: \"secret.\"",
+            "sfx": "bag"
+          },
+          {
+            "speaker": "turan",
+            "text": "Two days later she cut her hair. I shouted. We didn't speak until the next evening."
+          }
+        ]
+      },
+      "frames": [
+        {
+          "number": 1,
+          "title": "The lake house",
+          "date": "12 August 1996",
+          "puzzle": [
+            "..#..",
+            ".###.",
+            "#####",
+            ".#.#.",
+            ".###."
+          ],
+          "photo": "photos/r1_k1_gol_evi.svg",
+          "hotspots": [
+            {
+              "id": "gol.r1.deniz",
+              "x": 150,
+              "y": 255,
+              "r": 34,
+              "kind": "person",
+              "title": "Deniz Aksoy",
+              "body": "Seventeen years old. Waving at the camera from the porch.",
+              "person": "deniz"
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "I bought the lake house the year Deniz was born. After her mother died, the two of us came every August."
+          },
+          "search": false
+        },
+        {
+          "number": 2,
+          "title": "On the jetty",
+          "date": "12 August 1996",
+          "puzzle": [
+            "......",
+            "..##..",
+            ".####.",
+            "######",
+            "#.##.#",
+            "#.##.#"
+          ],
+          "photo": "photos/r1_k2_iskelede.svg",
+          "hotspots": [
+            {
+              "id": "gol.r1.laugh",
+              "x": 150,
+              "y": 180,
+              "r": 44,
+              "kind": "clue",
+              "title": "Laughter",
+              "body": "A walkman on her ears, laughing out loud. Elif took this one."
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "Look at her laugh. I thought she never laughed that summer."
+          },
+          "search": false
+        },
+        {
+          "number": 3,
+          "title": "Elif",
+          "date": "12 August 1996",
+          "puzzle": [
+            ".......",
+            "..##...",
+            "#######",
+            "#..#..#",
+            "#.###.#",
+            "#..#..#",
+            "#######"
+          ],
+          "photo": "photos/r1_k3_elif.svg",
+          "hotspots": [
+            {
+              "id": "gol.r1.elif",
+              "x": 150,
+              "y": 170,
+              "r": 40,
+              "kind": "person",
+              "title": "Elif Tan",
+              "body": "Deniz's classmate. The camera is hers; Deniz took this frame.",
+              "person": "elif"
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "Elif. I never liked that girl; I thought she was filling Deniz's head. These films came from her camera."
+          },
+          "search": false
+        },
+        {
+          "number": 4,
+          "title": "The violin",
+          "date": "12 August 1996",
+          "puzzle": [
+            "...#....",
+            "...#....",
+            "..###...",
+            ".#####..",
+            "..###...",
+            ".#####..",
+            ".#####..",
+            "..###..."
+          ],
+          "photo": "photos/r1_k4_keman.svg",
+          "hotspots": [
+            {
+              "id": "gol.r1.exam",
+              "x": 230,
+              "y": 190,
+              "r": 38,
+              "kind": "clue",
+              "title": "Sheet music",
+              "body": "On the music stand, handwritten: \"Audition · 2 September.\""
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "She played the violin. I always called it \"a hobby.\" A hobby."
+          },
+          "search": false
+        },
+        {
+          "number": 5,
+          "title": "Breakfast",
+          "date": "12 August 1996",
+          "puzzle": [
+            "...####.#.",
+            ".##....##.",
+            ".#..#...#.",
+            "#...#....#",
+            "#...###..#",
+            "#........#",
+            ".#..#...#.",
+            ".##....##.",
+            "...####...",
+            ".........."
+          ],
+          "photo": "photos/r1_k5_kahvalti.svg",
+          "hotspots": [
+            {
+              "id": "gol.r1.t0830",
+              "x": 70,
+              "y": 70,
+              "r": 32,
+              "kind": "time",
+              "title": "Breakfast",
+              "body": "08:30. Two plates on the table; one untouched.",
+              "tag": "08:30"
+            },
+            {
+              "id": "gol.r1.turan",
+              "x": 205,
+              "y": 205,
+              "r": 40,
+              "kind": "person",
+              "title": "Turan Aksoy",
+              "body": "Forty-six, a judge. He doesn't come out from behind his newspaper.",
+              "person": "turan"
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "In my house breakfast was at half past eight. Even on holiday. I never once looked at my daughter's plate."
+          },
+          "search": true
+        },
+        {
+          "number": 6,
+          "title": "The bin",
+          "date": "12 August 1996",
+          "puzzle": [
+            "..........",
+            "##########",
+            "##......##",
+            "#.#....#.#",
+            "#.##.##..#",
+            "#...##...#",
+            "#........#",
+            "##########",
+            "...#..#...",
+            "..#....#.."
+          ],
+          "photo": "photos/r1_k6_cop_kutusu.svg",
+          "hotspots": [
+            {
+              "id": "gol.r1.letter",
+              "x": 110,
+              "y": 140,
+              "r": 52,
+              "kind": "clue",
+              "title": "Torn letter",
+              "body": "From the conservatory: \"You have passed the preliminary round.\" Torn in two and thrown away."
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "I tore it up. What was a seventeen-year-old girl going to do alone in Istanbul? It was for her own good."
+          },
+          "search": true
+        },
+        {
+          "number": 7,
+          "title": "Evening",
+          "date": "12 August 1996",
+          "puzzle": [
+            "....##....",
+            "...####...",
+            "...####...",
+            "....##....",
+            "..######..",
+            ".########.",
+            ".##.##.##.",
+            "...####...",
+            "..######..",
+            "##########"
+          ],
+          "photo": "photos/r1_k7_aksam.svg",
+          "hotspots": [
+            {
+              "id": "gol.r1.alone",
+              "x": 200,
+              "y": 275,
+              "r": 36,
+              "kind": "clue",
+              "title": "Alone",
+              "body": "Sunset. Deniz at the end of the jetty, her back to the house."
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "Elif took this one. That evening I was inside watching the news."
+          },
+          "search": false
+        },
+        {
+          "number": 8,
+          "title": "The lock",
+          "date": "12 August 1996",
+          "puzzle": [
+            "...####...",
+            "..#....#..",
+            "..#....#..",
+            "..#....#..",
+            ".########.",
+            ".########.",
+            ".###..###.",
+            ".####.###.",
+            ".########.",
+            ".########."
+          ],
+          "photo": "photos/r1_k8_kilit.svg",
+          "hotspots": [
+            {
+              "id": "gol.r1.lock",
+              "x": 140,
+              "y": 210,
+              "r": 34,
+              "kind": "clue",
+              "title": "Locked case",
+              "body": "A brass padlock on the violin case. The case is on the top shelf of the cupboard."
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "I locked the violin away. Until school starts, I said. I kept the key in my jacket pocket."
+          },
+          "search": true
+        },
+        {
+          "number": 9,
+          "title": "The calendar",
+          "date": "12 August 1996",
+          "puzzle": [
+            "#.#....#.#",
+            "##########",
+            "#........#",
+            "#.#.#.#..#",
+            "#........#",
+            "#.#.#..###",
+            "#.....#..#",
+            "#.#.#..###",
+            "#........#",
+            "##########"
+          ],
+          "photo": "photos/r1_k9_takvim.svg",
+          "hotspots": [
+            {
+              "id": "gol.r1.cal16",
+              "x": 150,
+              "y": 175,
+              "r": 60,
+              "kind": "clue",
+              "title": "16 August",
+              "body": "On the kitchen calendar, Friday 16 August is circled in red pen."
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "I never saw that circle. Or I saw it and didn't ask."
+          },
+          "search": true
+        },
+        {
+          "number": 10,
+          "title": "The promise",
+          "date": "12 August 1996",
+          "puzzle": [
+            ".##....##.",
+            ".##....##.",
+            "..#....#..",
+            ".###..###.",
+            "#.######.#",
+            "..##..##..",
+            "..##..##..",
+            "..#....#..",
+            "..#....#..",
+            "##########"
+          ],
+          "photo": "photos/r1_k10_soz.svg",
+          "hotspots": [
+            {
+              "id": "gol.r1.promise",
+              "x": 150,
+              "y": 262,
+              "r": 34,
+              "kind": "clue",
+              "title": "Pinky promise",
+              "body": "Deniz and Elif have locked their little fingers. The camera is on the jetty post, on the self-timer."
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "They're promising each other something. We lived in the same house; how did I not see?"
+          },
+          "search": false
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "Preparations",
+      "intro": "\"D & E · 2 · secret.\" Two days. The frames start very early in the morning.",
+      "question": {
+        "text": "What was Deniz planning?",
+        "options": [
+          {
+            "id": "run",
+            "text": "To swim across the lake and run away",
+            "reply": {
+              "speaker": "turan",
+              "text": "Swimming. She swam across a lake to get away from me. My daughter."
+            }
+          },
+          {
+            "id": "exam",
+            "text": "To sneak off to the audition",
+            "reply": {
+              "speaker": "turan",
+              "text": "Someone going to an audition and coming back doesn't buy a one-way ticket."
+            }
+          },
+          {
+            "id": "scare",
+            "text": "To frighten her father",
+            "reply": {
+              "speaker": "turan",
+              "text": "If she wanted to frighten me, she'd have left it lying around. She hid everything."
+            }
+          }
+        ],
+        "truth": "run",
+        "truthNote": "But in the morning the boat was found empty. Did she make it?",
+        "outro": [
+          {
+            "speaker": "turan",
+            "text": "That morning the boat was in the middle of the lake. Her towel on the jetty. The gendarmes searched for two weeks."
+          },
+          {
+            "speaker": "turan",
+            "text": "This bag, this ticket… None of it was ever found. What if she drowned on the way across?"
+          },
+          {
+            "speaker": null,
+            "text": "The last reel's label has only a date: \"15 August.\"",
+            "sfx": "bag"
+          }
+        ]
+      },
+      "frames": [
+        {
+          "number": 1,
+          "title": "Dawn",
+          "date": "13 August 1996",
+          "puzzle": [
+            "..##..",
+            ".####.",
+            "..##..",
+            "......",
+            "#.##.#",
+            ".#..#."
+          ],
+          "photo": "photos/r2_k1_safak.svg",
+          "hotspots": [
+            {
+              "id": "gol.r2.t0610",
+              "x": 230,
+              "y": 150,
+              "r": 26,
+              "kind": "time",
+              "title": "Morning swim",
+              "body": "The clock tower on the far shore says 06:10. Someone swimming in the middle of the lake.",
+              "tag": "06:10"
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "Deniz swam in the mornings, I knew that. She wasn't allowed to go out this far."
+          },
+          "search": true
+        },
+        {
+          "number": 2,
+          "title": "The far shore",
+          "date": "13 August 1996",
+          "puzzle": [
+            "...#.##...",
+            "..#....#..",
+            "..#.##.#..",
+            "..#....#..",
+            "...####...",
+            ".....#....",
+            ".....#....",
+            ".....#....",
+            "....###...",
+            "##########"
+          ],
+          "photo": "photos/r2_k2_karsi_kiyi.svg",
+          "hotspots": [
+            {
+              "id": "gol.r2.stop",
+              "x": 200,
+              "y": 140,
+              "r": 34,
+              "kind": "clue",
+              "title": "The stop",
+              "body": "On the far side of the lake, by the road: a bus stop."
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "The İzmir bus passes on the far shore. I never thought of that."
+          },
+          "search": true
+        },
+        {
+          "number": 3,
+          "title": "The boathouse",
+          "date": "13 August 1996",
+          "puzzle": [
+            "..####..",
+            ".#....#.",
+            "########",
+            "#......#",
+            "#.####.#",
+            "#.#..#.#",
+            "#......#",
+            "########"
+          ],
+          "photo": "photos/r2_k3_kayikhane.svg",
+          "hotspots": [
+            {
+              "id": "gol.r2.bag",
+              "x": 175,
+              "y": 220,
+              "r": 44,
+              "kind": "clue",
+              "title": "Hidden bag",
+              "body": "Behind the oars, a backpack wrapped in oilcloth."
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "I never went into the boathouse. That was Deniz's place."
+          },
+          "search": true
+        },
+        {
+          "number": 4,
+          "title": "The money tin",
+          "date": "13 August 1996",
+          "puzzle": [
+            "..........",
+            "##########",
+            "#........#",
+            "#.##..##.#",
+            "#.##..##.#",
+            "#........#",
+            "#..####..#",
+            "#........#",
+            "##########",
+            ".........."
+          ],
+          "photo": "photos/r2_k4_kumbara.svg",
+          "hotspots": [
+            {
+              "id": "gol.r2.money",
+              "x": 150,
+              "y": 210,
+              "r": 50,
+              "kind": "clue",
+              "title": "Savings",
+              "body": "Coins and folded banknotes. Inside the lid: \"Lesson money · 1995–96.\""
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "She gave violin lessons to the village children. I never asked what she did with the money."
+          },
+          "search": false
+        },
+        {
+          "number": 5,
+          "title": "The haircut",
+          "date": "14 August 1996",
+          "puzzle": [
+            "#.#..#.#..",
+            ".#....#...",
+            "..#..#....",
+            "...##.....",
+            "...##.....",
+            "..##.#....",
+            ".##..##...",
+            "#.####.#..",
+            "#..##..#..",
+            ".##..##..."
+          ],
+          "photo": "photos/r2_k5_sac.svg",
+          "hotspots": [
+            {
+              "id": "gol.r2.hair",
+              "x": 120,
+              "y": 160,
+              "r": 44,
+              "kind": "person",
+              "title": "Short hair",
+              "body": "Deniz's long hair is on the floor. Elif is holding the scissors.",
+              "person": "deniz"
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "She wore her hair long, like her mother. When she cut it I shouted. It was so she wouldn't be recognised."
+          },
+          "search": false
+        },
+        {
+          "number": 6,
+          "title": "The ticket",
+          "date": "14 August 1996",
+          "puzzle": [
+            "..........",
+            "##########",
+            "#....#...#",
+            "#.##.#.#.#",
+            "#....#...#",
+            "#.##.#.#.#",
+            "#....#...#",
+            "##########",
+            "..........",
+            ".........."
+          ],
+          "photo": "photos/r2_k6_bilet.svg",
+          "hotspots": [
+            {
+              "id": "gol.r2.t0530",
+              "x": 140,
+              "y": 195,
+              "r": 50,
+              "kind": "time",
+              "title": "First bus",
+              "body": "One-way ticket: Gölköy – İzmir, 16 August, 05:30.",
+              "tag": "05:30"
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "One way."
+          },
+          "search": true
+        },
+        {
+          "number": 7,
+          "title": "Through the window",
+          "date": "14 August 1996",
+          "puzzle": [
+            "##########",
+            "#...##...#",
+            "#..#..#..#",
+            "#...##...#",
+            "#..####..#",
+            "#.#.##.#.#",
+            "#...##...#",
+            "#..#..#..#",
+            "#..#..#..#",
+            "##########"
+          ],
+          "photo": "photos/r2_k7_pencereden.svg",
+          "hotspots": [
+            {
+              "id": "gol.r2.shout",
+              "x": 100,
+              "y": 170,
+              "r": 44,
+              "kind": "person",
+              "title": "Turan Aksoy",
+              "body": "This frame was taken through the glass. Mouth open, hand in the air.",
+              "person": "turan"
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "That's me. Is that what I looked like? I never heard my own voice."
+          },
+          "search": false
+        },
+        {
+          "number": 8,
+          "title": "The stopwatch",
+          "date": "14 August 1996",
+          "puzzle": [
+            "....##....",
+            ".#.####...",
+            "..#....#..",
+            ".#..#..##.",
+            ".#..#...#.",
+            ".#.####.#.",
+            ".#......#.",
+            "..#.#..#..",
+            "...####...",
+            ".........."
+          ],
+          "photo": "photos/r2_k8_kronometre.svg",
+          "hotspots": [
+            {
+              "id": "gol.r2.watch",
+              "x": 150,
+              "y": 220,
+              "r": 50,
+              "kind": "clue",
+              "title": "22 minutes 40 seconds",
+              "body": "A stopwatch in Elif's hand. The time to swim from the jetty to the far shore."
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "They were timing it. Every morning. While I slept."
+          },
+          "search": false
+        },
+        {
+          "number": 9,
+          "title": "The letter",
+          "date": "14 August 1996",
+          "puzzle": [
+            "......#.#.",
+            "......##..",
+            "......#...",
+            "#######...",
+            "#....#...#",
+            "#.##.....#",
+            "#........#",
+            "#.####...#",
+            "#........#",
+            "##########"
+          ],
+          "photo": "photos/r2_k9_mektup.svg",
+          "hotspots": [
+            {
+              "id": "gol.r2.letter",
+              "x": 130,
+              "y": 305,
+              "r": 44,
+              "kind": "clue",
+              "title": "Dear Dad",
+              "body": "Writing at the table at night. Only one word on the page can be read: \"Dear Dad,\""
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "She wrote to me. I never found that letter."
+          },
+          "search": false
+        },
+        {
+          "number": 10,
+          "title": "Deniz's face",
+          "date": "14 August 1996",
+          "puzzle": [
+            "..######..",
+            ".########.",
+            "##.#....##",
+            "#..#..#..#",
+            "#........#",
+            "#...##...#",
+            "#........#",
+            "##.####..#",
+            ".#......#.",
+            "..######.."
+          ],
+          "photo": "photos/r2_k10_deniz_in_yuzu.svg",
+          "hotspots": [
+            {
+              "id": "gol.r2.face",
+              "x": 150,
+              "y": 170,
+              "r": 50,
+              "kind": "person",
+              "title": "Deniz Aksoy",
+              "body": "Looking straight into the camera. Not smiling.",
+              "person": "deniz"
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "Her mother looked at me like that on her last day in hospital. \"I'm not afraid,\" she said."
+          },
+          "search": false
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "The lake",
+      "intro": "\"15 August.\" The last reel. The film got wet inside the camera; there are water marks along the edges.",
+      "question": {
+        "text": "What happened to Deniz?",
+        "options": [
+          {
+            "id": "drowned",
+            "text": "She drowned in the lake",
+            "reply": {
+              "speaker": null,
+              "text": "Someone who drowned doesn't board the 05:30 bus to İzmir."
+            }
+          },
+          {
+            "id": "ran",
+            "text": "She ran away with Elif's help",
+            "reply": {
+              "speaker": null,
+              "text": "She swam across the lake. Elif took the bag over in the boat, then left the boat empty."
+            }
+          },
+          {
+            "id": "taken",
+            "text": "Her father sent her away",
+            "reply": {
+              "speaker": null,
+              "text": "At that hour her father was asleep in his armchair. Deniz had tucked a blanket around him."
+            }
+          }
+        ],
+        "truth": "ran",
+        "truthNote": "Deniz is alive. Right now, you are the only one who knows.",
+        "outro": [
+          {
+            "speaker": null,
+            "text": "At the bottom of the bag, a small piece of paper wrapped in plastic.",
+            "sfx": "letter"
+          },
+          {
+            "speaker": null,
+            "text": "Nermin, please keep these films. If Mr. Turan sees them he'll find her and bring her back; Deniz is only seventeen. One day she'll come for them herself. If she doesn't, no one should have them. — Elif",
+            "style": "letter"
+          },
+          {
+            "speaker": null,
+            "text": "Deniz never came. Neither did Elif."
+          }
+        ]
+      },
+      "frames": [
+        {
+          "number": 1,
+          "title": "The last evening",
+          "date": "15 August 1996",
+          "puzzle": [
+            "....#.....",
+            "...###....",
+            "....#.....",
+            "...###....",
+            "...###....",
+            "...###....",
+            "...###....",
+            "##########",
+            "#........#",
+            "##########"
+          ],
+          "photo": "photos/r3_k1_son_aksam.svg",
+          "hotspots": [
+            {
+              "id": "gol.r3.t2000",
+              "x": 240,
+              "y": 60,
+              "r": 30,
+              "kind": "time",
+              "title": "The last evening",
+              "body": "Dinner, 20:00. Deniz is smiling at her father.",
+              "tag": "20:00"
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "That evening she apologised. For her hair. I thought we had made up."
+          },
+          "search": false
+        },
+        {
+          "number": 2,
+          "title": "Father asleep",
+          "date": "15 August 1996",
+          "puzzle": [
+            "..........",
+            "..######..",
+            ".#......#.",
+            ".#......#.",
+            "##########",
+            "##.####.##",
+            "##......##",
+            "##########",
+            "#.#....#.#",
+            "#........#"
+          ],
+          "photo": "photos/r3_k2_uyuyan_baba.svg",
+          "hotspots": [
+            {
+              "id": "gol.r3.t2340",
+              "x": 60,
+              "y": 60,
+              "r": 28,
+              "kind": "time",
+              "title": "Mr. Turan is asleep",
+              "body": "23:40. Asleep in the armchair, with a blanket tucked over him.",
+              "tag": "23:40"
+            },
+            {
+              "id": "gol.r3.blanket",
+              "x": 150,
+              "y": 290,
+              "r": 40,
+              "kind": "clue",
+              "title": "The blanket",
+              "body": "The blanket has been laid over him carefully, the edges tucked into the chair."
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "She photographed me while I slept. In the morning there was a blanket over me. I never wondered who put it there."
+          },
+          "search": true
+        },
+        {
+          "number": 3,
+          "title": "The empty case",
+          "date": "15 August 1996",
+          "puzzle": [
+            "...####...",
+            "..#....#..",
+            "..#.......",
+            "..#.......",
+            ".########.",
+            ".#......#.",
+            ".#......#.",
+            ".#......#.",
+            ".#......#.",
+            ".########."
+          ],
+          "photo": "photos/r3_k3_bos_kutu.svg",
+          "hotspots": [
+            {
+              "id": "gol.r3.key",
+              "x": 200,
+              "y": 285,
+              "r": 36,
+              "kind": "clue",
+              "title": "Open lock",
+              "body": "The lock is open, the case empty. Next to it, a small brass key."
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "She took the key from my jacket, then put it back. I never opened that case in thirty years. I didn't know it was empty."
+          },
+          "search": true
+        },
+        {
+          "number": 4,
+          "title": "The boat",
+          "date": "15 August 1996",
+          "puzzle": [
+            "......##..",
+            ".....####.",
+            "......##..",
+            "#.........",
+            "#........#",
+            "##########",
+            ".########.",
+            "..######..",
+            "..........",
+            "#.#.#.#.#."
+          ],
+          "photo": "photos/r3_k4_kayik.svg",
+          "hotspots": [
+            {
+              "id": "gol.r3.boat",
+              "x": 150,
+              "y": 290,
+              "r": 50,
+              "kind": "clue",
+              "title": "Empty boat",
+              "body": "The boat is drifting towards the middle of the lake. No one in it, no oars."
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "They pushed the boat out. Empty. Everyone thought she fell. So did I."
+          },
+          "search": false
+        },
+        {
+          "number": 5,
+          "title": "The towel",
+          "date": "15 August 1996",
+          "puzzle": [
+            "..........",
+            "..........",
+            "##########",
+            "#........#",
+            "##########",
+            "#........#",
+            "##########",
+            "..........",
+            "..##..##..",
+            ".###.###.."
+          ],
+          "photo": "photos/r3_k5_havlu.svg",
+          "hotspots": [
+            {
+              "id": "gol.r3.towel",
+              "x": 120,
+              "y": 237,
+              "r": 44,
+              "kind": "clue",
+              "title": "Folded towel",
+              "body": "On the jetty, a towel folded into a neat square. Next to it, sandals side by side."
+            }
+          ],
+          "reaction": {
+            "speaker": "turan",
+            "text": "The gendarmes said, \"She went for a swim.\" There's one thing I never told anyone: Deniz never folded a towel in her life."
+          },
+          "search": false,
+          "scene": {
+            "eyebrow": "TODAY · IN THE SHOP",
+            "title": "A pause",
+            "lines": [
+              {
+                "speaker": null,
+                "text": "Mr. Turan's hand is shaking. He leans on his cane and gets up."
+              },
+              {
+                "speaker": "turan",
+                "text": "My heart. That's enough for today. I'll come back tomorrow morning."
+              },
+              {
+                "speaker": "turan",
+                "text": "You carry on. But look carefully before you tell me anything. I don't want false hope."
+              },
+              {
+                "speaker": null,
+                "text": "The bell rings, the door closes. You're alone in the darkroom.",
+                "sfx": "doorbell"
+              }
+            ]
+          }
+        },
+        {
+          "number": 6,
+          "title": "In the dark",
+          "date": "16 August 1996",
+          "puzzle": [
+            "..........",
+            "....##....",
+            "...####...",
+            "....##....",
+            "......#...",
+            ".##.#..##.",
+            "#..#..#..#",
+            "....##....",
+            "..........",
+            "#.#.#.#.#."
+          ],
+          "photo": "photos/r3_k6_karanlikta.svg",
+          "hotspots": [
+            {
+              "id": "gol.r3.t0450",
+              "x": 90,
+              "y": 318,
+              "r": 30,
+              "kind": "time",
+              "title": "Someone in the dark",
+              "body": "Elif's watch says 04:50. A head in the black water, heading for the far shore.",
+              "tag": "04:50"
+            },
+            {
+              "id": "gol.r3.swim",
+              "x": 170,
+              "y": 230,
+              "r": 28,
+              "kind": "clue",
+              "title": "Swimmer",
+              "body": "Moving towards the far shore. Elif took this from the bank."
+            }
+          ],
+          "reaction": {
+            "speaker": null,
+            "text": "Mr. Turan's chair is empty. A head in the dark water, moving across."
+          },
+          "search": true
+        },
+        {
+          "number": 7,
+          "title": "The far shore",
+          "date": "16 August 1996",
+          "puzzle": [
+            "....##....",
+            "...####...",
+            "....##....",
+            "..######..",
+            ".#######..",
+            ".########.",
+            "..######..",
+            "..##..##..",
+            ".##....##.",
+            "##########"
+          ],
+          "photo": "photos/r3_k7_karsi_kiyi.svg",
+          "hotspots": [
+            {
+              "id": "gol.r3.shore",
+              "x": 175,
+              "y": 285,
+              "r": 44,
+              "kind": "person",
+              "title": "The girl on the shore",
+              "body": "Wrapped in a blanket, shivering. On her back, the bag from the boathouse.",
+              "person": "deniz"
+            }
+          ],
+          "reaction": {
+            "speaker": null,
+            "text": "The far shore. A girl wrapped in a blanket, shivering. A bag on her back."
+          },
+          "search": false
+        },
+        {
+          "number": 8,
+          "title": "The bus",
+          "date": "16 August 1996",
+          "puzzle": [
+            "..........",
+            "##########",
+            "#.##.##.##",
+            "#.##.##.##",
+            "##########",
+            "##########",
+            "#.##...#.#",
+            "##########",
+            ".##....##.",
+            ".##....##."
+          ],
+          "photo": "photos/r3_k8_otobus.svg",
+          "hotspots": [
+            {
+              "id": "gol.r3.bus",
+              "x": 60,
+              "y": 355,
+              "r": 30,
+              "kind": "time",
+              "title": "The 05:30 bus",
+              "body": "The İzmir bus at the stop. Elif's watch says 05:30.",
+              "tag": "05:30"
+            }
+          ],
+          "reaction": {
+            "speaker": null,
+            "text": "The time on the ticket. The bus on the ticket."
+          },
+          "search": true
+        },
+        {
+          "number": 9,
+          "title": "Hand on the glass",
+          "date": "16 August 1996",
+          "puzzle": [
+            "..........",
+            "##########",
+            "#...##...#",
+            "#..####..#",
+            "#...##...#",
+            "#..####.##",
+            "#.######.#",
+            "##########",
+            "#.##..##.#",
+            "##########"
+          ],
+          "photo": "photos/r3_k9_camdaki_el.svg",
+          "hotspots": [
+            {
+              "id": "gol.r3.wave",
+              "x": 150,
+              "y": 165,
+              "r": 50,
+              "kind": "person",
+              "title": "Deniz Aksoy",
+              "body": "A girl with short hair behind the bus window. Crying, waving.",
+              "person": "deniz"
+            }
+          ],
+          "reaction": {
+            "speaker": null,
+            "text": "A girl with short hair waves from behind the glass. She's crying."
+          },
+          "search": false
+        },
+        {
+          "number": 10,
+          "title": "Elif",
+          "date": "16 August 1996",
+          "puzzle": [
+            ".##.....#.",
+            "..#....#..",
+            "..######..",
+            ".##....##.",
+            "##..##..##",
+            "##.#..#.##",
+            "##..##..##",
+            ".##....##.",
+            "..######..",
+            ".........."
+          ],
+          "photo": "photos/r3_k10_elif.svg",
+          "hotspots": [
+            {
+              "id": "gol.r3.elif",
+              "x": 150,
+              "y": 170,
+              "r": 50,
+              "kind": "person",
+              "title": "Elif Tan",
+              "body": "She has turned the camera on herself. The last frame of the reel.",
+              "person": "elif"
+            }
+          ],
+          "reaction": {
+            "speaker": null,
+            "text": "The last frame is Elif's. She has turned the camera on herself. She's crying and smiling."
+          },
+          "search": false
+        }
+      ]
+    }
+  ],
+  "finale": {
+    "eyebrow": "FINAL DECISION",
+    "intro": [
+      {
+        "speaker": null,
+        "text": "The next morning Mr. Turan comes in. He rests his cane against the counter.",
+        "sfx": "doorbell"
+      },
+      {
+        "speaker": "turan",
+        "text": "Is it finished?"
+      },
+      {
+        "speaker": "turan",
+        "text": "I want to ask you something. Not as a judge. As a father."
+      },
+      {
+        "speaker": "turan",
+        "text": "Is she alive?"
+      }
+    ],
+    "question": "Will you show Mr. Turan the last frames?",
+    "hint": "Deniz never got in touch in thirty years. You don't know if that was her choice or her fear.",
+    "options": [
+      {
+        "id": "show",
+        "text": "Show him the last frames",
+        "detail": "He has a right to know before he dies. But you will be the one who breaks Deniz's thirty years of silence.",
+        "ending": [
+          {
+            "speaker": null,
+            "text": "Mr. Turan looks at the bus frame for a long time. He touches the hand on the glass with his finger."
+          },
+          {
+            "speaker": "turan",
+            "text": "She cut her hair. It suits her."
+          },
+          {
+            "speaker": null,
+            "text": "He laughs. Then the laugh changes."
+          },
+          {
+            "speaker": "turan",
+            "text": "I won't ask where she is. I won't look for her either. That's what I should have done thirty years ago."
+          },
+          {
+            "speaker": null,
+            "text": "He takes a small brass key from his pocket and puts it in an envelope. He writes something on the front.",
+            "sfx": "letter"
+          },
+          {
+            "speaker": null,
+            "text": "Deniz, the key to your violin. I carried it in my pocket for thirty years; the case was empty all along. You were right. — Dad",
+            "style": "letter"
+          },
+          {
+            "speaker": "turan",
+            "text": "In case she ever comes."
+          },
+          {
+            "speaker": null,
+            "style": "photo",
+            "image": "assets/case_files/lake_house/photos/end_envelope.svg",
+            "text": "A new envelope on the Undelivered shelf. This time, you're the one waiting."
+          }
+        ]
+      },
+      {
+        "id": "keep",
+        "text": "Don't show him",
+        "detail": "Protect the life Deniz chose. But you will be lying to a dying father.",
+        "ending": [
+          {
+            "speaker": null,
+            "text": "\"There's nothing else on the film,\" you say. \"I'm sorry.\""
+          },
+          {
+            "speaker": null,
+            "text": "Mr. Turan is silent for a long time. Then he picks up his hat."
+          },
+          {
+            "speaker": "turan",
+            "text": "That morning her towel was folded on the jetty. I told you."
+          },
+          {
+            "speaker": "turan",
+            "text": "For thirty years I looked at that towel and hoped. You didn't take my hope away. Thank you."
+          },
+          {
+            "speaker": null,
+            "text": "The door closes. He knew you were lying. Perhaps that's what he wanted."
+          },
+          {
+            "speaker": null,
+            "style": "photo",
+            "image": "assets/case_files/lake_house/photos/end_towel.svg",
+            "text": "A folded towel. Thirty years of hope."
+          }
+        ]
+      }
+    ],
+    "epilogue": [
+      {
+        "speaker": null,
+        "text": "That night the radio is on in the shop. A violin concert is playing."
+      },
+      {
+        "speaker": null,
+        "text": "When it ends, the announcer gives the soloist's name: \"From İzmir, Deniz Tan.\""
+      },
+      {
+        "speaker": null,
+        "text": "Tan. Elif's surname."
+      },
+      {
+        "speaker": null,
+        "style": "photo",
+        "image": "assets/case_files/lake_house/photos/end_radio.svg",
+        "text": "A violin on the radio. Another debt paid."
+      }
+    ]
+  }
+}

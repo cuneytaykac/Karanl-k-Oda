@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R3 K6 · suda bir baş (170, 230); saat 04:50 (90, 318) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1E2030"/>
+      <stop offset="1" stop-color="#2E2E3A"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A3036"/>
+      <stop offset="1" stop-color="#161A1E"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F6E2A8" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#F6E2A8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="url(#sky)" /><path d="M0 120 C60 90 110 106 160 92 C210 80 260 108 300 98 V150 H0 Z" fill="#1E2026"/><rect x="0" y="150" width="300" height="250" fill="url(#water)" /><path d="M20 164 h40 M150 172 h30" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M57 186 h47 M173 194 h41" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M94 208 h54 M196 216 h52" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M41 230 h61 M219 238 h38" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M78 252 h68 M162 260 h49" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M25 274 h45 M185 282 h35" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M62 296 h52 M208 304 h46" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M99 318 h59 M151 326 h32" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M46 340 h66 M174 348 h43" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M83 362 h43 M197 370 h54" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M30 384 h50 M220 392 h40" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><circle cx="60" cy="60" r="28.799999999999997" fill="url(#glow)" opacity="0.35"/><circle cx="60" cy="60" r="12" fill="#E9E2CE"/><circle cx="170" cy="230" r="8" fill="#0E0C0A"/><path d="M150 236 q10 -6 20 0 q10 6 20 0" stroke="#8C9096" stroke-width="2" fill="none"/><rect x="30" y="300" width="110" height="70" fill="#C7A98A" rx="30"/><rect x="70" y="300" width="40" height="34" rx="6" fill="#2A221B"/><text x="90" y="323" text-anchor="middle" font-family="JetBrainsMono" font-size="12" font-weight="700" fill="#8EE08A">04:50</text>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'96 8 16</text>
+</svg>

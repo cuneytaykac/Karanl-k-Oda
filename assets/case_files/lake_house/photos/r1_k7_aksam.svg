@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R1 K7 · Deniz iskelenin ucunda, sırtı dönük (200, 275) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D89A6A"/>
+      <stop offset="1" stop-color="#B8846A"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9A7A66"/>
+      <stop offset="1" stop-color="#5E4E4A"/>
+    </linearGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="url(#sky)" /><path d="M0 200 C60 170 110 186 160 172 C210 160 260 188 300 178 V230 H0 Z" fill="#8E8A72"/><rect x="0" y="230" width="300" height="170" fill="url(#water)" /><path d="M20 244 h40 M150 252 h30" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M57 266 h47 M173 274 h41" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M94 288 h54 M196 296 h52" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M41 310 h61 M219 318 h38" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M78 332 h68 M162 340 h49" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M25 354 h45 M185 362 h35" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M62 376 h52 M208 384 h46" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M99 398 h59 M151 406 h32" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><rect x="110" y="300" width="190" height="22" fill="#5A4430" /><path d="M180 300 C176 270 184 250 200 248 C216 250 224 270 220 300 Z" fill="#7A8A9A"/><circle cx="200" cy="240" r="14" fill="#2A1E16"/><circle cx="150" cy="205" r="22" fill="#E8B070"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'96 8 12</text>
+</svg>

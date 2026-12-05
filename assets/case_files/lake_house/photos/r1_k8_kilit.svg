@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R1 K8 · keman kutusunda asma kilit (140, 213) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#5A4636" /><rect x="20" y="100" width="260" height="10" fill="#3B2E24" /><rect x="20" y="260" width="260" height="10" fill="#3B2E24" /><path d="M50 213.0 C50 170 110.0 170 140.0 185.48 C170.0 170 250 182.9 250 213.0 C250 243.1 170.0 256 140.0 240.51999999999998 C110.0 256 50 256 50 213.0 Z" fill="#2E2A26"/><path d="M131.0 207.0 v-10 a9 9 0 0 1 18 0 v10" stroke="#B9A27A" stroke-width="4" fill="none"/><rect x="127.0" y="207.0" width="26" height="22" rx="3" fill="#C9A34E"/><circle cx="140.0" cy="217.0" r="3" fill="#3B2E1E"/><rect x="30" y="290" width="50" height="70" fill="#6E5E47" /><rect x="200" y="300" width="60" height="60" fill="#7A634B" />
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'96 8 12</text>
+</svg>

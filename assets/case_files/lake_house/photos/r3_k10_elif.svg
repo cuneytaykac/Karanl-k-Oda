@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R3 K10 · Elif kendini çekmiş -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#B8B4BE"/>
+      <stop offset="1" stop-color="#E2C6A0"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8C9096"/>
+      <stop offset="1" stop-color="#4E5660"/>
+    </linearGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="url(#sky)" /><path d="M0 210 C60 180 110 196 160 182 C210 170 260 198 300 188 V240 H0 Z" fill="#8E8A72"/><rect x="0" y="240" width="300" height="160" fill="url(#water)" /><path d="M20 254 h40 M150 262 h30" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M57 276 h47 M173 284 h41" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M94 298 h54 M196 306 h52" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M41 320 h61 M219 328 h38" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M78 342 h68 M162 350 h49" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M25 364 h45 M185 372 h35" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M62 386 h52 M208 394 h46" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M75.60000000000001 410.0 C77.83200000000001 302.0 99.408 249.2 150 242.0 C200.59199999999998 249.2 222.168 302.0 224.39999999999998 410.0 Z" fill="#A86A3A"/><rect x="138.0" y="203.6" width="24.0" height="43.199999999999996" fill="#B8977A"/><ellipse cx="150" cy="170" rx="33.6" ry="40.8" fill="#C7A98A"/><circle cx="118.1" cy="161.8" r="12.1" fill="#6A4A2E"/><circle cx="124.8" cy="139.4" r="14.1" fill="#6A4A2E"/><circle cx="143.3" cy="129.2" r="15.5" fill="#6A4A2E"/><circle cx="161.8" cy="130.0" r="14.8" fill="#6A4A2E"/><circle cx="177.6" cy="142.3" r="13.4" fill="#6A4A2E"/><circle cx="183.6" cy="163.9" r="11.4" fill="#6A4A2E"/><path d="M133.2 174.8 q6.0 3.5999999999999996 10.799999999999999 0 M156.0 174.8 q6.0 3.5999999999999996 10.799999999999999 0" fill="none" stroke="#3B2E24" stroke-width="2.4" stroke-linecap="round"/><path d="M138.0 180.8 q-2.4 9.6 0 14.399999999999999" fill="none" stroke="#8FA3A8" stroke-width="2.4"/><path d="M135.6 198.8 q14.399999999999999 -9.6 28.799999999999997 0" fill="none" stroke="#7A4A3A" stroke-width="2.9" stroke-linecap="round"/><rect x="0" y="360" width="300" height="22" fill="#8A6E50" /><path d="M0 360 V382" stroke="#6E5238" stroke-width="2"/><path d="M18 360 V382" stroke="#6E5238" stroke-width="2"/><path d="M36 360 V382" stroke="#6E5238" stroke-width="2"/><path d="M54 360 V382" stroke="#6E5238" stroke-width="2"/><path d="M72 360 V382" stroke="#6E5238" stroke-width="2"/><path d="M90 360 V382" stroke="#6E5238" stroke-width="2"/><path d="M108 360 V382" stroke="#6E5238" stroke-width="2"/><path d="M126 360 V382" stroke="#6E5238" stroke-width="2"/><path d="M144 360 V382" stroke="#6E5238" stroke-width="2"/><path d="M162 360 V382" stroke="#6E5238" stroke-width="2"/><path d="M180 360 V382" stroke="#6E5238" stroke-width="2"/><path d="M198 360 V382" stroke="#6E5238" stroke-width="2"/><path d="M216 360 V382" stroke="#6E5238" stroke-width="2"/><path d="M234 360 V382" stroke="#6E5238" stroke-width="2"/><path d="M252 360 V382" stroke="#6E5238" stroke-width="2"/><path d="M270 360 V382" stroke="#6E5238" stroke-width="2"/><path d="M288 360 V382" stroke="#6E5238" stroke-width="2"/><rect x="20" y="382" width="10" height="70" fill="#5A4430"/><rect x="110" y="382" width="10" height="70" fill="#5A4430"/><rect x="200" y="382" width="10" height="70" fill="#5A4430"/><rect x="290" y="382" width="10" height="70" fill="#5A4430"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'96 8 16</text>
+</svg>

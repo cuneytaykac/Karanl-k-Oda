@@ -1,0 +1,1421 @@
+{
+ "id": "lake_house",
+ "number": 3,
+ "title": "Göl Evi",
+ "summary": "1996 yazı. On yedi yaşındaki Deniz Aksoy bir gece göl evinden kayboldu; sabah kayığı gölün ortasında boş bulundu. Babası otuz yıldır o yazın filmlerini istiyor.",
+ "reelCount": 3,
+ "tags": [
+  "3 rulo",
+  "30 kare",
+  "Gizem · 12+"
+ ],
+ "timeline": {
+  "title": "16 Ağustos 1996 · Cuma",
+  "date": "16 Ağustos 1996",
+  "events": [
+   {
+    "tag": "06:30",
+    "title": "Kayık boş",
+    "body": "Turan Bey uyandığında Deniz'in yatağı boştu. Kayık gölün ortasında, içinde kimse yok."
+   }
+  ]
+ },
+ "intro": [
+  {
+   "speaker": null,
+   "text": "\"Teslim edilmeyenler\" rafının en altındaki torba. Kâğıdı ıslanıp kurumuş. Etiket: \"Göl Evi · Ağustos 1996 · 3 rulo.\"",
+   "sfx": "bag"
+  },
+  {
+   "speaker": null,
+   "text": "Elif adında bir kız getirdi, sırılsıklam. \"Babası sorarsa vermeyin\" dedi; bir daha gelmedi. Turan Bey üç kez sordu. Vermedim. — N.",
+   "style": "letter"
+  },
+  {
+   "speaker": null,
+   "text": "Öğleden sonra zil çalıyor. Kapıda bastonlu, takım elbiseli yaşlı bir adam.",
+   "sfx": "doorbell"
+  },
+  {
+   "speaker": "turan",
+   "text": "Turan Aksoy. Nermin Hanım bana hep aynı şeyi söyledi. Şimdi dükkân sizin."
+  },
+  {
+   "speaker": "turan",
+   "text": "Kızım Deniz 1996'da göl evinde kayboldu. Sabah kayığı boş bulduk. Cesedi hiç çıkmadı."
+  },
+  {
+   "speaker": "turan",
+   "text": "Doktorlar bana birkaç ay veriyor. Ölmeden onun son yazını görmek istiyorum."
+  }
+ ],
+ "people": [
+  {
+   "id": "turan",
+   "name": "Turan Aksoy",
+   "initial": "T",
+   "role": "Deniz'in babası · 76 · emekli hâkim",
+   "known": true
+  },
+  {
+   "id": "deniz",
+   "name": "Deniz Aksoy",
+   "initial": "D",
+   "role": "1996'da 17 yaşında · gölde kayboldu",
+   "known": true
+  },
+  {
+   "id": "elif",
+   "name": "Elif Tan",
+   "initial": "E",
+   "role": "Deniz'in en yakın arkadaşı · 1996'da 17",
+   "known": false
+  }
+ ],
+ "reels": [
+  {
+   "number": 1,
+   "title": "Son yaz",
+   "intro": "Torbadaki ilk rulo. Kutunun üstünde iki kızın el yazısı: \"D & E · 1.\"",
+   "question": {
+    "text": "Deniz o yaz neden mutsuzdu?",
+    "options": [
+     {
+      "id": "elif",
+      "text": "Elif'le arası bozuktu",
+      "reply": {
+       "speaker": "turan",
+       "text": "Hayır. Bak, her karede yan yana. Arası bozuk olan Elif değilmiş."
+      }
+     },
+     {
+      "id": "father",
+      "text": "Babası hayallerini elinden almıştı",
+      "reply": {
+       "speaker": "turan",
+       "text": "Otuz yıl hâkimlik yaptım. İlk kez sanık sandalyesindeyim."
+      }
+     },
+     {
+      "id": "school",
+      "text": "Okul bitti diye üzgündü",
+      "reply": {
+       "speaker": "turan",
+       "text": "Ben de kendime öyle demiştim. Kolay bir cevaptı."
+      }
+     }
+    ],
+    "truth": "father",
+    "truthNote": "Rulo 2 gösterecek: Deniz o yaz bir çıkış yolu arıyordu.",
+    "outro": [
+     {
+      "speaker": null,
+      "text": "İkinci rulonun etiketi: \"D & E · 2.\" Altına biri küçük harflerle eklemiş: \"gizli.\"",
+      "sfx": "bag"
+     },
+     {
+      "speaker": "turan",
+      "text": "İki gün sonra saçını kestirdi. Bağırdım. Ertesi akşama kadar konuşmadık."
+     }
+    ]
+   },
+   "frames": [
+    {
+     "number": 1,
+     "title": "Göl evi",
+     "date": "12 Ağustos 1996",
+     "puzzle": [
+      "..#..",
+      ".###.",
+      "#####",
+      ".#.#.",
+      ".###."
+     ],
+     "photo": "photos/r1_k1_gol_evi.svg",
+     "hotspots": [
+      {
+       "id": "gol.r1.deniz",
+       "x": 150,
+       "y": 255,
+       "r": 34,
+       "kind": "person",
+       "title": "Deniz Aksoy",
+       "body": "On yedi yaşında. Verandadan makineye el sallıyor.",
+       "person": "deniz"
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Göl evini Deniz doğduğu yıl aldım. Annesi öldükten sonra her ağustos ikimiz gelirdik."
+     },
+     "search": false
+    },
+    {
+     "number": 2,
+     "title": "İskelede",
+     "date": "12 Ağustos 1996",
+     "puzzle": [
+      "......",
+      "..##..",
+      ".####.",
+      "######",
+      "#.##.#",
+      "#.##.#"
+     ],
+     "photo": "photos/r1_k2_iskelede.svg",
+     "hotspots": [
+      {
+       "id": "gol.r1.laugh",
+       "x": 150,
+       "y": 180,
+       "r": 44,
+       "kind": "clue",
+       "title": "Kahkaha",
+       "body": "Kulağında walkman, kahkahayla gülüyor. Kareyi Elif çekmiş."
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Bak nasıl gülüyor. O yaz hiç gülmediğini sanıyordum."
+     },
+     "search": false
+    },
+    {
+     "number": 3,
+     "title": "Elif",
+     "date": "12 Ağustos 1996",
+     "puzzle": [
+      ".......",
+      "..##...",
+      "#######",
+      "#..#..#",
+      "#.###.#",
+      "#..#..#",
+      "#######"
+     ],
+     "photo": "photos/r1_k3_elif.svg",
+     "hotspots": [
+      {
+       "id": "gol.r1.elif",
+       "x": 150,
+       "y": 170,
+       "r": 40,
+       "kind": "person",
+       "title": "Elif Tan",
+       "body": "Deniz'in sınıf arkadaşı. Makine onun; bu kareyi Deniz çekmiş.",
+       "person": "elif"
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Elif. Hiç sevmedim o kızı; Deniz'in kafasını o dolduruyor sanırdım. Filmler onun makinesinden."
+     },
+     "search": false
+    },
+    {
+     "number": 4,
+     "title": "Keman",
+     "date": "12 Ağustos 1996",
+     "puzzle": [
+      "...#....",
+      "...#....",
+      "..###...",
+      ".#####..",
+      "..###...",
+      ".#####..",
+      ".#####..",
+      "..###..."
+     ],
+     "photo": "photos/r1_k4_keman.svg",
+     "hotspots": [
+      {
+       "id": "gol.r1.exam",
+       "x": 230,
+       "y": 190,
+       "r": 38,
+       "kind": "clue",
+       "title": "Sınav notası",
+       "body": "Nota sehpasında el yazısıyla: \"Sınav · 2 Eylül.\""
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Keman çalardı. Ben ona hep \"hobi\" dedim. Hobi."
+     },
+     "search": false
+    },
+    {
+     "number": 5,
+     "title": "Kahvaltı",
+     "date": "12 Ağustos 1996",
+     "puzzle": [
+      "...####.#.",
+      ".##....##.",
+      ".#..#...#.",
+      "#...#....#",
+      "#...###..#",
+      "#........#",
+      ".#..#...#.",
+      ".##....##.",
+      "...####...",
+      ".........."
+     ],
+     "photo": "photos/r1_k5_kahvalti.svg",
+     "hotspots": [
+      {
+       "id": "gol.r1.t0830",
+       "x": 70,
+       "y": 70,
+       "r": 32,
+       "kind": "time",
+       "title": "Kahvaltı",
+       "body": "Saat 08:30. Masada iki tabak; biri dokunulmamış.",
+       "tag": "08:30"
+      },
+      {
+       "id": "gol.r1.turan",
+       "x": 205,
+       "y": 205,
+       "r": 40,
+       "kind": "person",
+       "title": "Turan Aksoy",
+       "body": "Kırk altı yaşında, hâkim. Gazetesinin ardından çıkmıyor.",
+       "person": "turan"
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Benim evimde kahvaltı sekiz buçuktaydı. Tatilde bile. Kızımın tabağına hiç bakmamışım."
+     },
+     "search": true
+    },
+    {
+     "number": 6,
+     "title": "Çöp kutusu",
+     "date": "12 Ağustos 1996",
+     "puzzle": [
+      "..........",
+      "##########",
+      "##......##",
+      "#.#....#.#",
+      "#.##.##..#",
+      "#...##...#",
+      "#........#",
+      "##########",
+      "...#..#...",
+      "..#....#.."
+     ],
+     "photo": "photos/r1_k6_cop_kutusu.svg",
+     "hotspots": [
+      {
+       "id": "gol.r1.letter",
+       "x": 110,
+       "y": 140,
+       "r": 52,
+       "kind": "clue",
+       "title": "Yırtık mektup",
+       "body": "Konservatuvardan: \"Ön elemeyi geçtiniz.\" İkiye yırtılıp çöpe atılmış."
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Onu ben yırttım. On yedi yaşında bir kız İstanbul'da tek başına ne yapacaktı? Onun iyiliği içindi."
+     },
+     "search": true
+    },
+    {
+     "number": 7,
+     "title": "Akşam",
+     "date": "12 Ağustos 1996",
+     "puzzle": [
+      "....##....",
+      "...####...",
+      "...####...",
+      "....##....",
+      "..######..",
+      ".########.",
+      ".##.##.##.",
+      "...####...",
+      "..######..",
+      "##########"
+     ],
+     "photo": "photos/r1_k7_aksam.svg",
+     "hotspots": [
+      {
+       "id": "gol.r1.alone",
+       "x": 200,
+       "y": 275,
+       "r": 36,
+       "kind": "clue",
+       "title": "Yalnız",
+       "body": "Gün batımı. Deniz iskelenin ucunda, sırtı eve dönük."
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Bu kareyi Elif çekmiş. Ben o akşam içeride haberleri izliyordum."
+     },
+     "search": false
+    },
+    {
+     "number": 8,
+     "title": "Kilit",
+     "date": "12 Ağustos 1996",
+     "puzzle": [
+      "...####...",
+      "..#....#..",
+      "..#....#..",
+      "..#....#..",
+      ".########.",
+      ".########.",
+      ".###..###.",
+      ".####.###.",
+      ".########.",
+      ".########."
+     ],
+     "photo": "photos/r1_k8_kilit.svg",
+     "hotspots": [
+      {
+       "id": "gol.r1.lock",
+       "x": 140,
+       "y": 210,
+       "r": 34,
+       "kind": "clue",
+       "title": "Kilitli kutu",
+       "body": "Keman kutusunda pirinç bir asma kilit. Kutu dolabın en üst rafında."
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Kemanı kilitledim. Okul başlayana kadar, dedim. Anahtarı ceketimin cebinde taşıdım."
+     },
+     "search": true
+    },
+    {
+     "number": 9,
+     "title": "Takvim",
+     "date": "12 Ağustos 1996",
+     "puzzle": [
+      "#.#....#.#",
+      "##########",
+      "#........#",
+      "#.#.#.#..#",
+      "#........#",
+      "#.#.#..###",
+      "#.....#..#",
+      "#.#.#..###",
+      "#........#",
+      "##########"
+     ],
+     "photo": "photos/r1_k9_takvim.svg",
+     "hotspots": [
+      {
+       "id": "gol.r1.cal16",
+       "x": 150,
+       "y": 175,
+       "r": 60,
+       "kind": "clue",
+       "title": "16 Ağustos",
+       "body": "Mutfak takviminde 16 Ağustos, Cuma, kırmızı kalemle daire içine alınmış."
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Bu daireyi hiç görmedim. Ya da gördüm de sormadım."
+     },
+     "search": true
+    },
+    {
+     "number": 10,
+     "title": "Söz",
+     "date": "12 Ağustos 1996",
+     "puzzle": [
+      ".##....##.",
+      ".##....##.",
+      "..#....#..",
+      ".###..###.",
+      "#.######.#",
+      "..##..##..",
+      "..##..##..",
+      "..#....#..",
+      "..#....#..",
+      "##########"
+     ],
+     "photo": "photos/r1_k10_soz.svg",
+     "hotspots": [
+      {
+       "id": "gol.r1.promise",
+       "x": 150,
+       "y": 262,
+       "r": 34,
+       "kind": "clue",
+       "title": "Serçe parmak sözü",
+       "body": "Deniz ile Elif serçe parmaklarını kenetlemiş. Makine iskele direğinde, zamanlayıcıyla."
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Bir şeye söz veriyorlar. Aynı evde yaşıyorduk; nasıl görmedim?"
+     },
+     "search": false
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Hazırlık",
+   "intro": "\"D & E · 2 · gizli.\" İki gün. Kareler sabahın çok erken saatlerinde başlıyor.",
+   "question": {
+    "text": "Deniz ne planlıyordu?",
+    "options": [
+     {
+      "id": "run",
+      "text": "Gölü yüzerek geçip kaçmayı",
+      "reply": {
+       "speaker": "turan",
+       "text": "Yüzerek. Benden kaçmak için bir gölü yüzmüş. Benim kızım."
+      }
+     },
+     {
+      "id": "exam",
+      "text": "Gizlice sınava gitmeyi",
+      "reply": {
+       "speaker": "turan",
+       "text": "Sınava gidip dönecek biri tek yön bilet almaz."
+      }
+     },
+     {
+      "id": "scare",
+      "text": "Babasını korkutmayı",
+      "reply": {
+       "speaker": "turan",
+       "text": "Beni korkutmak isteseydi ortada bırakırdı. Her şeyi saklamış."
+      }
+     }
+    ],
+    "truth": "run",
+    "truthNote": "Ama sabah kayık boş bulundu. Başardı mı?",
+    "outro": [
+     {
+      "speaker": "turan",
+      "text": "O sabah kayık gölün ortasındaydı. İskelede havlusu. Jandarma iki hafta aradı."
+     },
+     {
+      "speaker": "turan",
+      "text": "Bu çanta, bu bilet… Hiçbiri bulunmadı. Ya karşıya geçerken boğulduysa?"
+     },
+     {
+      "speaker": null,
+      "text": "Son rulonun etiketinde yalnızca bir tarih var: \"15 Ağustos.\"",
+      "sfx": "bag"
+     }
+    ]
+   },
+   "frames": [
+    {
+     "number": 1,
+     "title": "Şafak",
+     "date": "13 Ağustos 1996",
+     "puzzle": [
+      "..##..",
+      ".####.",
+      "..##..",
+      "......",
+      "#.##.#",
+      ".#..#."
+     ],
+     "photo": "photos/r2_k1_safak.svg",
+     "hotspots": [
+      {
+       "id": "gol.r2.t0610",
+       "x": 230,
+       "y": 150,
+       "r": 26,
+       "kind": "time",
+       "title": "Sabah yüzüşü",
+       "body": "Karşı kıyıdaki saat kulesi 06:10. Gölün ortasında yüzen biri.",
+       "tag": "06:10"
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Deniz sabahları yüzerdi, biliyordum. Bu kadar açılması yasaktı."
+     },
+     "search": true
+    },
+    {
+     "number": 2,
+     "title": "Karşı kıyı",
+     "date": "13 Ağustos 1996",
+     "puzzle": [
+      "...#.##...",
+      "..#....#..",
+      "..#.##.#..",
+      "..#....#..",
+      "...####...",
+      ".....#....",
+      ".....#....",
+      ".....#....",
+      "....###...",
+      "##########"
+     ],
+     "photo": "photos/r2_k2_karsi_kiyi.svg",
+     "hotspots": [
+      {
+       "id": "gol.r2.stop",
+       "x": 200,
+       "y": 140,
+       "r": 34,
+       "kind": "clue",
+       "title": "Durak",
+       "body": "Gölün karşı kıyısında, yol kenarında bir otobüs durağı."
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Karşı kıyıdan İzmir otobüsü geçer. Bunu hiç düşünmemiştim."
+     },
+     "search": true
+    },
+    {
+     "number": 3,
+     "title": "Kayıkhane",
+     "date": "13 Ağustos 1996",
+     "puzzle": [
+      "..####..",
+      ".#....#.",
+      "########",
+      "#......#",
+      "#.####.#",
+      "#.#..#.#",
+      "#......#",
+      "########"
+     ],
+     "photo": "photos/r2_k3_kayikhane.svg",
+     "hotspots": [
+      {
+       "id": "gol.r2.bag",
+       "x": 175,
+       "y": 220,
+       "r": 44,
+       "kind": "clue",
+       "title": "Saklanmış çanta",
+       "body": "Küreklerin ardında, muşambaya sarılı bir sırt çantası."
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Kayıkhaneye hiç girmezdim. Orası Deniz'in yeriydi."
+     },
+     "search": true
+    },
+    {
+     "number": 4,
+     "title": "Kumbara",
+     "date": "13 Ağustos 1996",
+     "puzzle": [
+      "..........",
+      "##########",
+      "#........#",
+      "#.##..##.#",
+      "#.##..##.#",
+      "#........#",
+      "#..####..#",
+      "#........#",
+      "##########",
+      ".........."
+     ],
+     "photo": "photos/r2_k4_kumbara.svg",
+     "hotspots": [
+      {
+       "id": "gol.r2.money",
+       "x": 150,
+       "y": 210,
+       "r": 50,
+       "kind": "clue",
+       "title": "Biriken para",
+       "body": "Bozuk paralar, katlanmış banknotlar. Kapağın içinde: \"Ders paraları · 1995–96.\""
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Köyün çocuklarına keman dersi verirdi. Parayı ne yaptığını hiç sormadım."
+     },
+     "search": false
+    },
+    {
+     "number": 5,
+     "title": "Saç",
+     "date": "14 Ağustos 1996",
+     "puzzle": [
+      "#.#..#.#..",
+      ".#....#...",
+      "..#..#....",
+      "...##.....",
+      "...##.....",
+      "..##.#....",
+      ".##..##...",
+      "#.####.#..",
+      "#..##..#..",
+      ".##..##..."
+     ],
+     "photo": "photos/r2_k5_sac.svg",
+     "hotspots": [
+      {
+       "id": "gol.r2.hair",
+       "x": 120,
+       "y": 160,
+       "r": 44,
+       "kind": "person",
+       "title": "Kısa saç",
+       "body": "Deniz'in uzun saçları yerde. Elif'in elinde makas.",
+       "person": "deniz"
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Saçını annesi gibi uzatırdı. Kesince bağırdım. Meğer tanınmamak içinmiş."
+     },
+     "search": false
+    },
+    {
+     "number": 6,
+     "title": "Bilet",
+     "date": "14 Ağustos 1996",
+     "puzzle": [
+      "..........",
+      "##########",
+      "#....#...#",
+      "#.##.#.#.#",
+      "#....#...#",
+      "#.##.#.#.#",
+      "#....#...#",
+      "##########",
+      "..........",
+      ".........."
+     ],
+     "photo": "photos/r2_k6_bilet.svg",
+     "hotspots": [
+      {
+       "id": "gol.r2.t0530",
+       "x": 140,
+       "y": 195,
+       "r": 50,
+       "kind": "time",
+       "title": "İlk otobüs",
+       "body": "Tek yön bilet: Gölköy – İzmir, 16 Ağustos, 05:30.",
+       "tag": "05:30"
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Tek yön."
+     },
+     "search": true
+    },
+    {
+     "number": 7,
+     "title": "Pencereden",
+     "date": "14 Ağustos 1996",
+     "puzzle": [
+      "##########",
+      "#...##...#",
+      "#..#..#..#",
+      "#...##...#",
+      "#..####..#",
+      "#.#.##.#.#",
+      "#...##...#",
+      "#..#..#..#",
+      "#..#..#..#",
+      "##########"
+     ],
+     "photo": "photos/r2_k7_pencereden.svg",
+     "hotspots": [
+      {
+       "id": "gol.r2.shout",
+       "x": 100,
+       "y": 170,
+       "r": 44,
+       "kind": "person",
+       "title": "Turan Aksoy",
+       "body": "Kare camın ardından çekilmiş. Ağzı açık, eli havada.",
+       "person": "turan"
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Bu benim. Böyle mi görünüyordum? Kendi sesimi hiç duymamışım."
+     },
+     "search": false
+    },
+    {
+     "number": 8,
+     "title": "Kronometre",
+     "date": "14 Ağustos 1996",
+     "puzzle": [
+      "....##....",
+      ".#.####...",
+      "..#....#..",
+      ".#..#..##.",
+      ".#..#...#.",
+      ".#.####.#.",
+      ".#......#.",
+      "..#.#..#..",
+      "...####...",
+      ".........."
+     ],
+     "photo": "photos/r2_k8_kronometre.svg",
+     "hotspots": [
+      {
+       "id": "gol.r2.watch",
+       "x": 150,
+       "y": 220,
+       "r": 50,
+       "kind": "clue",
+       "title": "22 dakika 40 saniye",
+       "body": "Elif'in elinde kronometre. İskeleden karşı kıyıya yüzüş süresi."
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Ölçüyorlarmış. Her sabah. Ben uyurken."
+     },
+     "search": false
+    },
+    {
+     "number": 9,
+     "title": "Mektup",
+     "date": "14 Ağustos 1996",
+     "puzzle": [
+      "......#.#.",
+      "......##..",
+      "......#...",
+      "#######...",
+      "#....#...#",
+      "#.##.....#",
+      "#........#",
+      "#.####...#",
+      "#........#",
+      "##########"
+     ],
+     "photo": "photos/r2_k9_mektup.svg",
+     "hotspots": [
+      {
+       "id": "gol.r2.letter",
+       "x": 130,
+       "y": 305,
+       "r": 44,
+       "kind": "clue",
+       "title": "Babacığım",
+       "body": "Gece masada yazıyor. Kâğıdın başında tek kelime okunuyor: \"Babacığım,\""
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Bana yazmış. Bu mektubu hiç bulmadım."
+     },
+     "search": false
+    },
+    {
+     "number": 10,
+     "title": "Deniz'in yüzü",
+     "date": "14 Ağustos 1996",
+     "puzzle": [
+      "..######..",
+      ".########.",
+      "##.#....##",
+      "#..#..#..#",
+      "#........#",
+      "#...##...#",
+      "#........#",
+      "##.####..#",
+      ".#......#.",
+      "..######.."
+     ],
+     "photo": "photos/r2_k10_deniz_in_yuzu.svg",
+     "hotspots": [
+      {
+       "id": "gol.r2.face",
+       "x": 150,
+       "y": 170,
+       "r": 50,
+       "kind": "person",
+       "title": "Deniz Aksoy",
+       "body": "Doğrudan makineye bakıyor. Gülmüyor.",
+       "person": "deniz"
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Annesi hastanedeki son gün bana böyle bakmıştı. \"Korkmuyorum\" demişti."
+     },
+     "search": false
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Göl",
+   "intro": "\"15 Ağustos.\" Son rulo. Film makinede ıslanmış; kenarlarında su izleri.",
+   "question": {
+    "text": "Deniz'e ne oldu?",
+    "options": [
+     {
+      "id": "drowned",
+      "text": "Gölde boğuldu",
+      "reply": {
+       "speaker": null,
+       "text": "Boğulan biri 05:30 İzmir otobüsüne binmez."
+      }
+     },
+     {
+      "id": "ran",
+      "text": "Elif'in yardımıyla kaçtı",
+      "reply": {
+       "speaker": null,
+       "text": "Gölü yüzerek geçti. Elif çantayı kayıkla karşıya taşıdı, sonra kayığı boş bıraktı."
+      }
+     },
+     {
+      "id": "taken",
+      "text": "Babası onu uzaklaştırdı",
+      "reply": {
+       "speaker": null,
+       "text": "Babası o saatte koltuğunda uyuyordu. Battaniyesini Deniz örtmüştü."
+      }
+     }
+    ],
+    "truth": "ran",
+    "truthNote": "Deniz yaşıyor. Bunu şimdi bir tek sen biliyorsun.",
+    "outro": [
+     {
+      "speaker": null,
+      "text": "Torbanın dibinde, naylona sarılmış küçük bir kâğıt.",
+      "sfx": "letter"
+     },
+     {
+      "speaker": null,
+      "text": "Nermin Abla, bu filmleri saklayın. Turan Bey görürse onu bulur, geri getirir; Deniz daha on yedi yaşında. Bir gün kendisi gelip alır. Gelmezse kimse almasın. — Elif",
+      "style": "letter"
+     },
+     {
+      "speaker": null,
+      "text": "Deniz hiç gelmedi. Elif de."
+     }
+    ]
+   },
+   "frames": [
+    {
+     "number": 1,
+     "title": "Son akşam",
+     "date": "15 Ağustos 1996",
+     "puzzle": [
+      "....#.....",
+      "...###....",
+      "....#.....",
+      "...###....",
+      "...###....",
+      "...###....",
+      "...###....",
+      "##########",
+      "#........#",
+      "##########"
+     ],
+     "photo": "photos/r3_k1_son_aksam.svg",
+     "hotspots": [
+      {
+       "id": "gol.r3.t2000",
+       "x": 240,
+       "y": 60,
+       "r": 30,
+       "kind": "time",
+       "title": "Son akşam",
+       "body": "Akşam yemeği, saat 20:00. Deniz babasına gülümsüyor.",
+       "tag": "20:00"
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "O akşam özür diledi. Saçı için. Barıştık sandım."
+     },
+     "search": false
+    },
+    {
+     "number": 2,
+     "title": "Uyuyan baba",
+     "date": "15 Ağustos 1996",
+     "puzzle": [
+      "..........",
+      "..######..",
+      ".#......#.",
+      ".#......#.",
+      "##########",
+      "##.####.##",
+      "##......##",
+      "##########",
+      "#.#....#.#",
+      "#........#"
+     ],
+     "photo": "photos/r3_k2_uyuyan_baba.svg",
+     "hotspots": [
+      {
+       "id": "gol.r3.t2340",
+       "x": 60,
+       "y": 60,
+       "r": 28,
+       "kind": "time",
+       "title": "Turan Bey uyuyor",
+       "body": "Saat 23:40. Koltukta uyuyakalmış; üstüne bir battaniye örtülmüş.",
+       "tag": "23:40"
+      },
+      {
+       "id": "gol.r3.blanket",
+       "x": 150,
+       "y": 290,
+       "r": 40,
+       "kind": "clue",
+       "title": "Battaniye",
+       "body": "Battaniye özenle örtülmüş, kenarları koltuğa sıkıştırılmış."
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Beni uyurken çekmiş. Sabah üstümde bir battaniye vardı. Kimin örttüğünü hiç düşünmedim."
+     },
+     "search": true
+    },
+    {
+     "number": 3,
+     "title": "Boş kutu",
+     "date": "15 Ağustos 1996",
+     "puzzle": [
+      "...####...",
+      "..#....#..",
+      "..#.......",
+      "..#.......",
+      ".########.",
+      ".#......#.",
+      ".#......#.",
+      ".#......#.",
+      ".#......#.",
+      ".########."
+     ],
+     "photo": "photos/r3_k3_bos_kutu.svg",
+     "hotspots": [
+      {
+       "id": "gol.r3.key",
+       "x": 200,
+       "y": 285,
+       "r": 36,
+       "kind": "clue",
+       "title": "Açık kilit",
+       "body": "Kilit açık, kutu boş. Yanında küçük pirinç bir anahtar."
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Anahtarı ceketimden almış, sonra geri koymuş. O kutuyu otuz yıl hiç açmadım. Boş olduğunu bilmiyordum."
+     },
+     "search": true
+    },
+    {
+     "number": 4,
+     "title": "Kayık",
+     "date": "15 Ağustos 1996",
+     "puzzle": [
+      "......##..",
+      ".....####.",
+      "......##..",
+      "#.........",
+      "#........#",
+      "##########",
+      ".########.",
+      "..######..",
+      "..........",
+      "#.#.#.#.#."
+     ],
+     "photo": "photos/r3_k4_kayik.svg",
+     "hotspots": [
+      {
+       "id": "gol.r3.boat",
+       "x": 150,
+       "y": 290,
+       "r": 50,
+       "kind": "clue",
+       "title": "Boş kayık",
+       "body": "Kayık gölün ortasına doğru sürükleniyor. İçinde kimse yok, kürekler yok."
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Kayığı onlar itmiş. Boş. Herkes düştü sandı. Ben de."
+     },
+     "search": false
+    },
+    {
+     "number": 5,
+     "title": "Havlu",
+     "date": "15 Ağustos 1996",
+     "puzzle": [
+      "..........",
+      "..........",
+      "##########",
+      "#........#",
+      "##########",
+      "#........#",
+      "##########",
+      "..........",
+      "..##..##..",
+      ".###.###.."
+     ],
+     "photo": "photos/r3_k5_havlu.svg",
+     "hotspots": [
+      {
+       "id": "gol.r3.towel",
+       "x": 120,
+       "y": 237,
+       "r": 44,
+       "kind": "clue",
+       "title": "Katlanmış havlu",
+       "body": "İskelede dört köşe katlanmış bir havlu. Yanında sandaletler, yan yana."
+      }
+     ],
+     "reaction": {
+      "speaker": "turan",
+      "text": "Jandarma \"yüzmeye girmiş\" dedi. Bir şeyi kimseye söylemedim: Deniz havlusunu hayatında bir kez katlamadı."
+     },
+     "search": false,
+     "scene": {
+      "eyebrow": "BUGÜN · DÜKKÂNDA",
+      "title": "Mola",
+      "lines": [
+       {
+        "speaker": null,
+        "text": "Turan Bey'in eli titriyor. Bastonuna dayanıp kalkıyor."
+       },
+       {
+        "speaker": "turan",
+        "text": "Kalbim. Bugünlük bu kadar. Yarın sabah gelirim."
+       },
+       {
+        "speaker": "turan",
+        "text": "Siz devam edin. Ama bana söylemeden önce iyice bakın. Yanlış bir umut istemiyorum."
+       },
+       {
+        "speaker": null,
+        "text": "Zil çalıyor, kapı kapanıyor. Karanlık odada yalnızsın.",
+        "sfx": "doorbell"
+       }
+      ]
+     }
+    },
+    {
+     "number": 6,
+     "title": "Karanlıkta",
+     "date": "16 Ağustos 1996",
+     "puzzle": [
+      "..........",
+      "....##....",
+      "...####...",
+      "....##....",
+      "......#...",
+      ".##.#..##.",
+      "#..#..#..#",
+      "....##....",
+      "..........",
+      "#.#.#.#.#."
+     ],
+     "photo": "photos/r3_k6_karanlikta.svg",
+     "hotspots": [
+      {
+       "id": "gol.r3.t0450",
+       "x": 90,
+       "y": 318,
+       "r": 30,
+       "kind": "time",
+       "title": "Karanlıkta biri",
+       "body": "Elif'in saati 04:50. Kara suda bir baş, karşı kıyıya doğru.",
+       "tag": "04:50"
+      },
+      {
+       "id": "gol.r3.swim",
+       "x": 170,
+       "y": 230,
+       "r": 28,
+       "kind": "clue",
+       "title": "Yüzen",
+       "body": "Karşı kıyıya doğru ilerliyor. Elif kıyıdan çekmiş."
+      }
+     ],
+     "reaction": {
+      "speaker": null,
+      "text": "Turan Bey'in sandalyesi boş. Karanlık suda bir baş, karşıya doğru ilerliyor."
+     },
+     "search": true
+    },
+    {
+     "number": 7,
+     "title": "Karşı kıyı",
+     "date": "16 Ağustos 1996",
+     "puzzle": [
+      "....##....",
+      "...####...",
+      "....##....",
+      "..######..",
+      ".#######..",
+      ".########.",
+      "..######..",
+      "..##..##..",
+      ".##....##.",
+      "##########"
+     ],
+     "photo": "photos/r3_k7_karsi_kiyi.svg",
+     "hotspots": [
+      {
+       "id": "gol.r3.shore",
+       "x": 175,
+       "y": 285,
+       "r": 44,
+       "kind": "person",
+       "title": "Kıyıdaki kız",
+       "body": "Battaniyeye sarılmış, titriyor. Sırtında kayıkhanedeki çanta.",
+       "person": "deniz"
+      }
+     ],
+     "reaction": {
+      "speaker": null,
+      "text": "Karşı kıyı. Battaniyeye sarılmış, titreyen bir kız. Sırtında çanta."
+     },
+     "search": false
+    },
+    {
+     "number": 8,
+     "title": "Otobüs",
+     "date": "16 Ağustos 1996",
+     "puzzle": [
+      "..........",
+      "##########",
+      "#.##.##.##",
+      "#.##.##.##",
+      "##########",
+      "##########",
+      "#.##...#.#",
+      "##########",
+      ".##....##.",
+      ".##....##."
+     ],
+     "photo": "photos/r3_k8_otobus.svg",
+     "hotspots": [
+      {
+       "id": "gol.r3.bus",
+       "x": 60,
+       "y": 355,
+       "r": 30,
+       "kind": "time",
+       "title": "05:30 otobüsü",
+       "body": "Durakta İzmir otobüsü. Elif'in saatinde 05:30.",
+       "tag": "05:30"
+      }
+     ],
+     "reaction": {
+      "speaker": null,
+      "text": "Biletteki saat. Biletteki otobüs."
+     },
+     "search": true
+    },
+    {
+     "number": 9,
+     "title": "Camdaki el",
+     "date": "16 Ağustos 1996",
+     "puzzle": [
+      "..........",
+      "##########",
+      "#...##...#",
+      "#..####..#",
+      "#...##...#",
+      "#..####.##",
+      "#.######.#",
+      "##########",
+      "#.##..##.#",
+      "##########"
+     ],
+     "photo": "photos/r3_k9_camdaki_el.svg",
+     "hotspots": [
+      {
+       "id": "gol.r3.wave",
+       "x": 150,
+       "y": 165,
+       "r": 50,
+       "kind": "person",
+       "title": "Deniz Aksoy",
+       "body": "Otobüs camının ardında kısa saçlı bir kız. Ağlıyor, el sallıyor.",
+       "person": "deniz"
+      }
+     ],
+     "reaction": {
+      "speaker": null,
+      "text": "Kısa saçlı bir kız camın ardından el sallıyor. Ağlıyor."
+     },
+     "search": false
+    },
+    {
+     "number": 10,
+     "title": "Elif",
+     "date": "16 Ağustos 1996",
+     "puzzle": [
+      ".##.....#.",
+      "..#....#..",
+      "..######..",
+      ".##....##.",
+      "##..##..##",
+      "##.#..#.##",
+      "##..##..##",
+      ".##....##.",
+      "..######..",
+      ".........."
+     ],
+     "photo": "photos/r3_k10_elif.svg",
+     "hotspots": [
+      {
+       "id": "gol.r3.elif",
+       "x": 150,
+       "y": 170,
+       "r": 50,
+       "kind": "person",
+       "title": "Elif Tan",
+       "body": "Makineyi kendine çevirmiş. Rulonun son karesi.",
+       "person": "elif"
+      }
+     ],
+     "reaction": {
+      "speaker": null,
+      "text": "Son kare Elif'in. Makineyi kendine çevirmiş. Ağlıyor ve gülüyor."
+     },
+     "search": false
+    }
+   ]
+  }
+ ],
+ "finale": {
+  "eyebrow": "SON KARAR",
+  "intro": [
+   {
+    "speaker": null,
+    "text": "Ertesi sabah Turan Bey geliyor. Bastonunu tezgâha dayıyor.",
+    "sfx": "doorbell"
+   },
+   {
+    "speaker": "turan",
+    "text": "Bitti mi?"
+   },
+   {
+    "speaker": "turan",
+    "text": "Bir şey soracağım. Hâkim olarak değil, baba olarak."
+   },
+   {
+    "speaker": "turan",
+    "text": "Yaşıyor mu?"
+   }
+  ],
+  "question": "Son kareleri Turan Bey'e gösterecek misin?",
+  "hint": "Deniz otuz yıl hiç aramadı. Bu onun seçimi mi, korkusu mu, bilmiyorsun.",
+  "options": [
+   {
+    "id": "show",
+    "text": "Son kareleri göster",
+    "detail": "Ölmeden bilmeye hakkı var. Ama Deniz'in otuz yıllık sessizliğini sen bozacaksın.",
+    "ending": [
+     {
+      "speaker": null,
+      "text": "Turan Bey otobüs karesine uzun uzun bakıyor. Parmağıyla camdaki ele dokunuyor."
+     },
+     {
+      "speaker": "turan",
+      "text": "Saçını kestirmiş. Yakışmış."
+     },
+     {
+      "speaker": null,
+      "text": "Gülüyor. Sonra gülüşü değişiyor."
+     },
+     {
+      "speaker": "turan",
+      "text": "Nerede olduğunu sormayacağım. Aramayacağım da. Otuz yıl önce yapmam gereken buydu."
+     },
+     {
+      "speaker": null,
+      "text": "Cebinden küçük pirinç bir anahtar çıkarıp bir zarfa koyuyor. Zarfın üstüne bir şey yazıyor.",
+      "sfx": "letter"
+     },
+     {
+      "speaker": null,
+      "text": "Deniz, kemanının anahtarı. Otuz yıl cebimde taşıdım; kutu çoktan boşmuş. Sen haklıydın. — Baban",
+      "style": "letter"
+     },
+     {
+      "speaker": "turan",
+      "text": "Bir gün gelirse."
+     },
+     {
+      "speaker": null,
+      "style": "photo",
+      "image": "assets/case_files/lake_house/photos/end_envelope.svg",
+      "text": "Teslim edilmeyenler rafında yeni bir zarf. Bu kez sen bekliyorsun."
+     }
+    ]
+   },
+   {
+    "id": "keep",
+    "text": "Gösterme",
+    "detail": "Deniz'in seçtiği hayatı koru. Ama ölmek üzere olan bir babaya yalan söyleyeceksin.",
+    "ending": [
+     {
+      "speaker": null,
+      "text": "\"Filmde başka bir şey yok\" diyorsun. \"Üzgünüm.\""
+     },
+     {
+      "speaker": null,
+      "text": "Turan Bey uzun süre susuyor. Sonra şapkasını alıyor."
+     },
+     {
+      "speaker": "turan",
+      "text": "O sabah iskelede havlusu katlıydı. Size söylemiştim."
+     },
+     {
+      "speaker": "turan",
+      "text": "Otuz yıl o havluya bakıp umut ettim. Umudumu elimden almadınız. Teşekkür ederim."
+     },
+     {
+      "speaker": null,
+      "text": "Kapı kapanıyor. Yalan söylediğini biliyordu. Belki de bunu istedi."
+     },
+     {
+      "speaker": null,
+      "style": "photo",
+      "image": "assets/case_files/lake_house/photos/end_towel.svg",
+      "text": "Katlanmış bir havlu. Otuz yıllık bir umut."
+     }
+    ]
+   }
+  ],
+  "epilogue": [
+   {
+    "speaker": null,
+    "text": "O gece dükkânda radyo açık. Bir keman konseri çalıyor."
+   },
+   {
+    "speaker": null,
+    "text": "Konser bitince spiker solistin adını söylüyor: \"İzmir'den, Deniz Tan.\""
+   },
+   {
+    "speaker": null,
+    "text": "Tan. Elif'in soyadı."
+   },
+   {
+    "speaker": null,
+    "style": "photo",
+    "image": "assets/case_files/lake_house/photos/end_radio.svg",
+    "text": "Radyoda bir keman. Bir borç daha ödendi."
+   }
+  ]
+ }
+}

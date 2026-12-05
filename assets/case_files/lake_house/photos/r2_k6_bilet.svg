@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R2 K6 · bilet 16.08.96 05:30 (150, 195) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#5B4836" /><g transform="rotate(-5 150 210)"><rect x="40" y="150" width="220" height="90" fill="#E8D6A0" stroke="#8C7A5E" stroke-width="2"/><path d="M210 150 V240" stroke="#8C7A5E" stroke-width="2" stroke-dasharray="4 4"/><text x="54" y="180" font-family="JetBrainsMono" font-size="14" font-weight="700" fill="#2A221B">GÖLKÖY → İZMİR</text><text x="54" y="200" font-family="JetBrainsMono" font-size="12" font-weight="700" fill="#2A221B">16.08.96   05:30</text><text x="54" y="220" font-family="JetBrainsMono" font-size="12" font-weight="700" fill="#2A221B">TEK YÖN · KOLTUK 7</text></g>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'96 8 14</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- Kapanış · rafta zarf -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F6E2A8" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#F6E2A8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#3E3228" /><rect x="10" y="150" width="280" height="10" fill="#4A3B2E" /><rect x="10" y="300" width="280" height="10" fill="#4A3B2E" /><g transform="rotate(-4 150.0 235.0)"><rect x="80" y="190" width="140" height="90" fill="#E6DCC4" stroke="#B8A88A"/><path d="M80 190 L150.0 239.5 L220 190" fill="none" stroke="#B8A88A" stroke-width="1.5"/><text x="150.0" y="262.0" text-anchor="middle" font-family="Caveat" font-size="20" fill="#2A221B">Deniz'e</text></g><g transform="rotate(-20 200 120)"><circle cx="200" cy="120" r="10.0" fill="none" stroke="#C9A34E" stroke-width="4.0"/><path d="M210.0 120 H250.0 M240.0 120 v8.0 M248.0 120 v6.0" stroke="#C9A34E" stroke-width="4.0" fill="none"/></g><circle cx="240" cy="30" r="140" fill="url(#glow)" opacity="0.4"/><path d="M222 24 L230 6 H250 L258 24 Z" fill="#3B3128"/><circle cx="240" cy="28" r="6" fill="#F6E8C2"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'26 8 16</text>
+</svg>

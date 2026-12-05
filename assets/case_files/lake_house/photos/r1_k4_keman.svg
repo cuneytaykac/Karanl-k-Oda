@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R1 K4 · Deniz keman çalıyor, sehpada nota (230, 190) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#9A7A58" /><rect x="0" y="300" width="300" height="100" fill="#6E5238" /><path d="M54.199999999999996 330.0 C55.873999999999995 249.0 72.056 209.4 110 204.0 C147.94400000000002 209.4 164.126 249.0 165.8 330.0 Z" fill="#7A8A9A"/><rect x="101.0" y="175.2" width="18.0" height="32.4" fill="#B8977A"/><ellipse cx="110" cy="150" rx="25.2" ry="30.6" fill="#C7A98A"/><path d="M83.53999999999999 156.12 C81.02000000000001 113.28 138.98 113.28 136.46 156.12 C130.16 131.028 89.84 131.028 83.53999999999999 156.12 Z" fill="#2A1E16"/><path d="M132.68 140.82 C150.32 156.12 147.8 189.78 137.72 202.02" stroke="#2A1E16" stroke-width="10.6" fill="none" stroke-linecap="round"/><path d="M97.4 153.6 q4.5 2.7 8.1 0 M114.5 153.6 q4.5 2.7 8.1 0" fill="none" stroke="#3B2E24" stroke-width="1.8" stroke-linecap="round"/><path d="M99.2 171.6 q10.8 -6.3 21.6 0" fill="none" stroke="#7A4A3A" stroke-width="2.2" stroke-linecap="round"/><g transform="rotate(-60 150 190)"><path d="M150 151.5 C168.7 151.5 170.9 173.5 162.1 183.4 C172.0 193.3 174.2 223.0 150 225.2 C125.8 223.0 128.0 193.3 137.9 183.4 C129.1 173.5 131.3 151.5 150 151.5 Z" fill="#8A4A22"/><rect x="147.25" y="113.0" width="5.5" height="66.0" fill="#2A1E16"/><circle cx="150" cy="109.69999999999999" r="4.95" fill="#5A3418"/><path d="M143.4 186.7 q-6 12 0 22 M156.6 186.7 q6 12 0 22" stroke="#2A1E16" stroke-width="1.7" fill="none"/><rect x="142.3" y="206.5" width="15.400000000000002" height="3.3000000000000003" fill="#2A1E16"/></g><path d="M60 150 L200 110" stroke="#C8B897" stroke-width="3"/><path d="M230 230 V390 M200 390 L230 360 L260 390" stroke="#2A221B" stroke-width="4" fill="none"/><rect x="180" y="160" width="100" height="70" fill="#2A221B" /><g transform="rotate(0 230.0 194.0)"><rect x="186" y="164" width="88" height="60" fill="#F1E8D6" stroke="#B8A88A"/><text x="196" y="186.0" font-family="Caveat" font-size="12" fill="#2A221B">Sınav</text><text x="196" y="201.0" font-family="Caveat" font-size="12" fill="#2A221B">2 Eylül</text></g>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'96 8 12</text>
+</svg>

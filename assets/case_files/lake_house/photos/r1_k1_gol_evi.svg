@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R1 K1 · göl evi, verandada Deniz (150, 250) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D6C6A6"/>
+      <stop offset="1" stop-color="#C8B897"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8C9488"/>
+      <stop offset="1" stop-color="#5E6A62"/>
+    </linearGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="url(#sky)" /><path d="M0 200 C60 170 110 186 160 172 C210 160 260 188 300 178 V230 H0 Z" fill="#8E8A72"/><rect x="0" y="230" width="300" height="170" fill="url(#water)" /><path d="M20 244 h40 M150 252 h30" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M57 266 h47 M173 274 h41" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M94 288 h54 M196 296 h52" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M41 310 h61 M219 318 h38" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M78 332 h68 M162 340 h49" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M25 354 h45 M185 362 h35" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M62 376 h52 M208 384 h46" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M99 398 h59 M151 406 h32" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M0 300 C80 290 200 312 300 296 V400 H0 Z" fill="#6E6A4E"/><path d="M36 170 L150.0 90 L264 170 Z" fill="#5A3E2E"/><rect x="50" y="170" width="200" height="130" fill="#9A7A58" /><path d="M50 186 H250" stroke="#7A5E44" stroke-width="2"/><path d="M50 202 H250" stroke="#7A5E44" stroke-width="2"/><path d="M50 218 H250" stroke="#7A5E44" stroke-width="2"/><path d="M50 234 H250" stroke="#7A5E44" stroke-width="2"/><path d="M50 250 H250" stroke="#7A5E44" stroke-width="2"/><path d="M50 266 H250" stroke="#7A5E44" stroke-width="2"/><path d="M50 282 H250" stroke="#7A5E44" stroke-width="2"/><path d="M50 298 H250" stroke="#7A5E44" stroke-width="2"/><rect x="74" y="200" width="50" height="50" fill="#5E5446" stroke="#2A221B" stroke-width="4"/><rect x="176" y="200" width="50" height="50" fill="#5E5446" stroke="#2A221B" stroke-width="4"/><rect x="128.0" y="220" width="44" height="80" fill="#4A3424" stroke="#2A221B" stroke-width="3"/><rect x="30" y="300" width="240" height="12" fill="#6E5238" /><path d="M36 300 v-50" stroke="#6E5238" stroke-width="5"/><path d="M66 300 v-50" stroke="#6E5238" stroke-width="5"/><path d="M96 300 v-50" stroke="#6E5238" stroke-width="5"/><path d="M126 300 v-50" stroke="#6E5238" stroke-width="5"/><path d="M156 300 v-50" stroke="#6E5238" stroke-width="5"/><path d="M186 300 v-50" stroke="#6E5238" stroke-width="5"/><path d="M216 300 v-50" stroke="#6E5238" stroke-width="5"/><path d="M246 300 v-50" stroke="#6E5238" stroke-width="5"/><path d="M148.04 270.6 L144.12 300" stroke="#7A8A9A" stroke-width="6.9" stroke-linecap="round"/><path d="M151.96 270.6 L155.88 300" stroke="#7A8A9A" stroke-width="6.9" stroke-linecap="round"/><path d="M140.2 270.6 L142.16 244.0 Q150 239.8 157.84 244.0 L159.8 270.6 Z" fill="#7A8A9A"/><circle cx="150" cy="237.0" r="7.0" fill="#C7A98A"/><path d="M156 240 l16 -22" stroke="#C7A98A" stroke-width="6" stroke-linecap="round"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'96 8 12</text>
+</svg>

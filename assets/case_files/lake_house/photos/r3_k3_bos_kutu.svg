@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R3 K3 · açık kilit (140, 160), boş kutu, anahtar (210, 290) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#5A4636" /><rect x="0" y="300" width="300" height="100" fill="#3B2E24" /><path d="M50 213.0 C50 170 110.0 170 140.0 185.48 C170.0 170 250 182.9 250 213.0 C250 243.1 170.0 256 140.0 240.51999999999998 C110.0 256 50 256 50 213.0 Z" fill="#2E2A26"/><path d="M60 213.0 C60 182 110.0 182 140.0 192.36 C170.0 182 240 187.2 240 213.0 C240 238.8 170.0 244 140.0 233.64 C110.0 244 60 244 60 213.0 Z" fill="#6A2E3A"/><path d="M131 150 v-10 a9 9 0 0 1 18 0" stroke="#B9A27A" stroke-width="4" fill="none"/><rect x="127" y="150" width="26" height="22" rx="3" fill="#C9A34E"/><g transform="rotate(-20 190 290)"><circle cx="190" cy="290" r="12.0" fill="none" stroke="#C9A34E" stroke-width="4.8"/><path d="M202.0 290 H250.0 M238.0 290 v9.6 M247.6 290 v7.199999999999999" stroke="#C9A34E" stroke-width="4.8" fill="none"/></g><rect x="0" y="0" width="300" height="400" fill="#14100D" opacity="0.2"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'96 8 15</text>
+</svg>
