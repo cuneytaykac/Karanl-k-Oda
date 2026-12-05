@@ -15,7 +15,7 @@ class CaseJsonDataSource {
   final String language;
 
   /// Pakette bulunan Dosyalar. Yeni Dosya eklenince buraya kimliği yazılır.
-  static const bundledCaseIds = ['wrong_man'];
+  static const bundledCaseIds = ['wrong_man', 'room_214'];
 
   /// Asıl metnin dili.
   static const sourceLanguage = 'tr';

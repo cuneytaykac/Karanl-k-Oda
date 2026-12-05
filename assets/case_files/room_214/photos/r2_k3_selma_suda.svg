@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R2 K3 · Selma gülüyor -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D6C6A6"/>
+      <stop offset="1" stop-color="#C8B897"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8C9488"/>
+      <stop offset="1" stop-color="#5E6A62"/>
+    </linearGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="url(#sky)" /><path d="M0 200 C60 170 110 186 160 172 C210 160 260 188 300 178 V230 H0 Z" fill="#8E8A72"/><rect x="0" y="230" width="300" height="170" fill="url(#water)" /><path d="M20 244 h40 M150 252 h30" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M57 266 h47 M173 274 h41" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M94 288 h54 M196 296 h52" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M41 310 h61 M219 318 h38" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M78 332 h68 M162 340 h49" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M25 354 h45 M185 362 h35" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M62 376 h52 M208 384 h46" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M99 398 h59 M151 406 h32" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M0 250 C80 240 200 262 300 246 V400 H0 Z" fill="#8A7A5C"/><path d="M94.19999999999999 350.0 C95.874 269.0 112.056 229.4 150 224.0 C187.94400000000002 229.4 204.126 269.0 205.8 350.0 Z" fill="#9A6A3A"/><rect x="141.0" y="195.2" width="18.0" height="32.4" fill="#B8977A"/><ellipse cx="150" cy="170" rx="25.2" ry="30.6" fill="#C7A98A"/><path d="M122.28 211.31 C115.97999999999999 157.76 127.32 132.668 150 134.504 C172.68 132.668 184.02 157.76 177.72 211.31 L171.672 211.31 C174.192 170 170.16 151.028 150 150.416 C129.84 151.028 125.80799999999999 170 128.328 211.31 Z" fill="#3A2A1E"/><path d="M136.5 171.8 q4.5 -3.6 9.0 0 M154.5 171.8 q4.5 -3.6 9.0 0" fill="none" stroke="#3B2E24" stroke-width="1.8" stroke-linecap="round"/><path d="M139.2 191.6 q10.8 14.4 21.6 0" fill="#5A2E24" stroke="#5A2E24" stroke-width="2.2" stroke-linecap="round"/><circle cx="250" cy="50" r="22" fill="#F1E8D6" opacity="0.8"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 13</text>
+</svg>

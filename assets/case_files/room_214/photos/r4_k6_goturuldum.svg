@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R4 K6 · GÖTÜRÜLDÜM. — Y.; aynada Yusuf -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#8C9490" /><rect x="22" y="32" width="256" height="316" fill="#8C7A5E" /><rect x="30" y="40" width="240" height="300" fill="#9AA4A2" /><path d="M50 340 L174.0 40" stroke="#E2E6E2" stroke-width="16" opacity="0.18"/><path d="M94.19999999999999 410.0 C95.874 329.0 112.056 289.4 150 284.0 C187.94400000000002 289.4 204.126 329.0 205.8 410.0 Z" fill="#6E5A3E"/><rect x="141.0" y="255.2" width="18.0" height="32.4" fill="#B8977A"/><ellipse cx="150" cy="230" rx="25.2" ry="30.6" fill="#C7A98A"/><path d="M122.78399999999999 240.71 C119.76 191.75 180.24 191.75 177.216 240.71 L173.184 236.12 C170.16 213.17 129.84 213.17 126.816 236.12 Z" fill="#2A1F18"/><path d="M138.66 245.912 Q150 239.18 161.34 245.912 Q150 243.464 138.66 245.912 Z" fill="#2A1F18"/><path d="M137.4 233.6 q4.5 2.7 8.1 0 M154.5 233.6 q4.5 2.7 8.1 0" fill="none" stroke="#3B2E24" stroke-width="1.8" stroke-linecap="round"/><path d="M139.2 251.6 q10.8 -6.3 21.6 0" fill="none" stroke="#7A4A3A" stroke-width="2.2" stroke-linecap="round"/><rect x="122" y="250" width="56" height="34" rx="4" fill="#1C1714"/><circle cx="150" cy="267" r="11" fill="#5A524A"/><rect x="30" y="40" width="240" height="300" fill="#E2E2DC" opacity="0.55"/><text x="150" y="110" text-anchor="middle" font-family="Caveat" font-size="30" fill="#6E7A7C">GÖTÜRÜLDÜM.</text><text x="210" y="150" text-anchor="middle" font-family="Caveat" font-size="30" fill="#6E7A7C">— Y.</text>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 15</text>
+</svg>

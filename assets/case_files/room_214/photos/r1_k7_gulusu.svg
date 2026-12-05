@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R1 K7 · Selma ve buket (210, 290) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D6C6A6"/>
+      <stop offset="1" stop-color="#C8B897"/>
+    </linearGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="url(#sky)" /><rect x="0" y="250" width="300" height="150" fill="#A8966E" /><path d="M88.0 350.0 C89.86 260.0 107.84 216.0 150 210.0 C192.16 216.0 210.14 260.0 212.0 350.0 Z" fill="#9A6A3A"/><rect x="140.0" y="178.0" width="20.0" height="36.0" fill="#B8977A"/><ellipse cx="150" cy="150" rx="28.0" ry="34.0" fill="#C7A98A"/><path d="M119.19999999999999 195.9 C112.19999999999999 136.4 124.8 108.52000000000001 150 110.56 C175.2 108.52000000000001 187.8 136.4 180.8 195.9 L174.07999999999998 195.9 C176.88 150 172.4 128.92000000000002 150 128.24 C127.6 128.92000000000002 123.12 150 125.92 195.9 Z" fill="#3A2A1E"/><path d="M135.0 152.0 q5.0 -4.0 10.0 0 M155.0 152.0 q5.0 -4.0 10.0 0" fill="none" stroke="#3B2E24" stroke-width="2.0" stroke-linecap="round"/><path d="M138.0 174.0 q12.0 16.0 24.0 0" fill="#5A2E24" stroke="#5A2E24" stroke-width="2.4" stroke-linecap="round"/><path d="M210 362.0 L201.0 290 M210 362.0 L219.0 290 M210 362.0 L210 284.6" stroke="#4E5A3A" stroke-width="2.7"/><circle cx="190.2" cy="282.8" r="10.8" fill="#F1E8D6"/><circle cx="190.2" cy="282.8" r="3.6" fill="#D8B04A"/><circle cx="210.0" cy="272.0" r="10.8" fill="#F1E8D6"/><circle cx="210.0" cy="272.0" r="3.6" fill="#D8B04A"/><circle cx="229.8" cy="282.8" r="10.8" fill="#F1E8D6"/><circle cx="229.8" cy="282.8" r="3.6" fill="#D8B04A"/><circle cx="199.2" cy="299.0" r="10.8" fill="#F1E8D6"/><circle cx="199.2" cy="299.0" r="3.6" fill="#D8B04A"/><circle cx="220.8" cy="299.0" r="10.8" fill="#F1E8D6"/><circle cx="220.8" cy="299.0" r="3.6" fill="#D8B04A"/><rect x="0" y="330" width="300" height="8" fill="#1C1714" /><rect x="0" y="390" width="300" height="10" fill="#1C1714" /><path d="M10 330 V390" stroke="#1C1714" stroke-width="5"/><path d="M36 330 V390" stroke="#1C1714" stroke-width="5"/><path d="M62 330 V390" stroke="#1C1714" stroke-width="5"/><path d="M88 330 V390" stroke="#1C1714" stroke-width="5"/><path d="M114 330 V390" stroke="#1C1714" stroke-width="5"/><path d="M140 330 V390" stroke="#1C1714" stroke-width="5"/><path d="M166 330 V390" stroke="#1C1714" stroke-width="5"/><path d="M192 330 V390" stroke="#1C1714" stroke-width="5"/><path d="M218 330 V390" stroke="#1C1714" stroke-width="5"/><path d="M244 330 V390" stroke="#1C1714" stroke-width="5"/><path d="M270 330 V390" stroke="#1C1714" stroke-width="5"/><path d="M296 330 V390" stroke="#1C1714" stroke-width="5"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 12</text>
+</svg>

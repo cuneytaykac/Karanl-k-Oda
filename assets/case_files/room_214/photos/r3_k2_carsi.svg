@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R3 K2 · camda şapkalı yansıma (240, 220) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#8C7A5E" /><rect x="20" y="30" width="260" height="300" fill="#B8B49A" stroke="#3B3128" stroke-width="8"/><path d="M236.64 249.6 L229.92 300" stroke="#4A443E" stroke-width="11.8" stroke-linecap="round"/><path d="M243.36 249.6 L250.08 300" stroke="#4A443E" stroke-width="11.8" stroke-linecap="round"/><path d="M223.2 249.6 L226.56 204.0 Q240 196.8 253.44 204.0 L256.8 249.6 Z" fill="#4A443E"/><circle cx="240" cy="192.0" r="12.0" fill="#C7A98A"/><path d="M228.78 183.60000000000002 L230.496 171.06000000000003 Q240 168.42000000000002 249.504 171.06000000000003 L251.22 183.60000000000002 Z" fill="#2E2822"/><rect x="228.9" y="179.6" width="22.2" height="2.9" fill="#141210"/><ellipse cx="240" cy="183.60000000000002" rx="20.5" ry="2.1" fill="#2E2822"/><path d="M64.19999999999999 340.0 C65.874 259.0 82.056 219.4 120 214.0 C157.94400000000002 219.4 174.126 259.0 175.8 340.0 Z" fill="#9A6A3A"/><rect x="111.0" y="185.2" width="18.0" height="32.4" fill="#B8977A"/><ellipse cx="120" cy="160" rx="25.2" ry="30.6" fill="#C7A98A"/><path d="M92.28 201.31 C85.97999999999999 147.76 97.32 122.668 120 124.50399999999999 C142.68 122.668 154.02 147.76 147.72 201.31 L141.672 201.31 C144.192 160 140.16 141.028 120 140.416 C99.84 141.028 95.80799999999999 160 98.328 201.31 Z" fill="#3A2A1E"/><path d="M106.5 161.8 q4.5 -3.6 9.0 0 M124.5 161.8 q4.5 -3.6 9.0 0" fill="none" stroke="#3B2E24" stroke-width="1.8" stroke-linecap="round"/><path d="M109.2 181.6 q10.8 14.4 21.6 0" fill="#5A2E24" stroke="#5A2E24" stroke-width="2.2" stroke-linecap="round"/><path d="M80 200 Q120 240 170 200 L176 270 L150 250 L130 290 Z" fill="#A8392E" opacity="0.85"/><path d="M30 0 L-40 400 M90 0 L20 400" stroke="#F1E8D6" stroke-width="14" opacity="0.12"/><rect x="4" y="4" width="292" height="392" fill="none" stroke="#2A221B" stroke-width="14"/><path d="M150.0 0 V400" stroke="#2A221B" stroke-width="9"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 14</text>
+</svg>

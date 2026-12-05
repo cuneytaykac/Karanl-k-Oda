@@ -89,7 +89,7 @@ void main() {
       test('İngilizce dosya oyuna yüklenebiliyor', () {
         final file = CaseFileMapper.fromJson(en);
         expect(file.title, isNot(CaseFileMapper.fromJson(tr).title));
-        expect(file.reels.length, 7);
+        expect(file.reels.length, CaseFileMapper.fromJson(tr).reels.length);
       });
     });
   }

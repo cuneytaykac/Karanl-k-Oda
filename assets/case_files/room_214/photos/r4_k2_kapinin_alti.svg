@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R4 K2 · kapı altında iki gölge (150, 338) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#3E3228" /><rect x="60" y="30" width="180" height="300" fill="#5A4636" stroke="#2A221B" stroke-width="4"/><rect x="72" y="46" width="156" height="108.0" fill="#4E3C2E" /><rect x="72" y="180.0" width="156" height="126.0" fill="#4E3C2E" /><circle cx="224" cy="186.0" r="5" fill="#C9A34E"/><rect x="0" y="335" width="300" height="65" fill="#2E2620" /><path d="M120 335 h22 l-6 6 h-10 z M158 335 h22 l-6 6 h-10 z" fill="#14100D"/><rect x="0" y="0" width="300" height="400" fill="#14100D" opacity="0.25"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 15</text>
+</svg>

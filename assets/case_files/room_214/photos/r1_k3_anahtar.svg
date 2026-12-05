@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R1 K3 · 214 anahtarı, saat 14:40 (220, 80) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#8C7A5E" /><circle cx="220" cy="80" r="33" fill="#3B3128"/><circle cx="220" cy="80" r="30" fill="#E2D6BC"/><path d="M220.0 53.0 L220.0 57.8" stroke="#2A221B" stroke-width="1.6"/><path d="M233.5 56.6 L232.3 58.7" stroke="#2A221B" stroke-width="1"/><path d="M243.4 66.5 L241.3 67.7" stroke="#2A221B" stroke-width="1"/><path d="M247.0 80.0 L242.2 80.0" stroke="#2A221B" stroke-width="1.6"/><path d="M243.4 93.5 L241.3 92.3" stroke="#2A221B" stroke-width="1"/><path d="M233.5 103.4 L232.3 101.3" stroke="#2A221B" stroke-width="1"/><path d="M220.0 107.0 L220.0 102.2" stroke="#2A221B" stroke-width="1.6"/><path d="M206.5 103.4 L207.7 101.3" stroke="#2A221B" stroke-width="1"/><path d="M196.6 93.5 L198.7 92.3" stroke="#2A221B" stroke-width="1"/><path d="M193.0 80.0 L197.8 80.0" stroke="#2A221B" stroke-width="1.6"/><path d="M196.6 66.5 L198.7 67.7" stroke="#2A221B" stroke-width="1"/><path d="M206.5 56.6 L207.7 58.7" stroke="#2A221B" stroke-width="1"/><path d="M220.0 80.0 L234.8 77.4" stroke="#2A221B" stroke-width="4.2" stroke-linecap="round"/><path d="M220.0 80.0 L199.7 91.7" stroke="#2A221B" stroke-width="3.3" stroke-linecap="round"/><circle cx="220" cy="80" r="2.7" fill="#2A221B"/><rect x="0" y="250" width="300" height="150" fill="#5B4836" /><rect x="0" y="240" width="300" height="14" fill="#7A634B" /><circle cx="120" cy="190" r="19.2" fill="none" stroke="#B9A27A" stroke-width="6.0"/><path d="M139.2 190 H228.0 M204.0 190 v16.8 M218.39999999999998 190 v12.0" stroke="#B9A27A" stroke-width="7.2" fill="none"/><path d="M103.2 199.6 L84.0 238.0" stroke="#8C7A5E" stroke-width="2.4"/><g transform="rotate(-12 72.0 274.0)"><rect x="40.8" y="238.0" width="62.4" height="76.8" rx="9.6" fill="#8A5A2B"/><text x="72.0" y="288.4" text-anchor="middle" font-family="Lora" font-size="24" font-weight="600" fill="#F1E8D6">214</text></g>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 12</text>
+</svg>

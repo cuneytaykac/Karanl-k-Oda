@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R1 K8 · saat 22:30 (60, 90); arabada sigara (196, 262) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A2A34"/>
+      <stop offset="1" stop-color="#3E3A3A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F6E2A8" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#F6E2A8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="url(#sky)" /><rect x="0" y="140" width="300" height="260" fill="#2E2A26" /><circle cx="60" cy="90" r="25" fill="#3B3128"/><circle cx="60" cy="90" r="22" fill="#C8BC9E"/><path d="M60.0 70.2 L60.0 73.7" stroke="#2A221B" stroke-width="1.6"/><path d="M69.9 72.9 L69.0 74.4" stroke="#2A221B" stroke-width="1"/><path d="M77.1 80.1 L75.6 81.0" stroke="#2A221B" stroke-width="1"/><path d="M79.8 90.0 L76.3 90.0" stroke="#2A221B" stroke-width="1.6"/><path d="M77.1 99.9 L75.6 99.0" stroke="#2A221B" stroke-width="1"/><path d="M69.9 107.1 L69.0 105.6" stroke="#2A221B" stroke-width="1"/><path d="M60.0 109.8 L60.0 106.3" stroke="#2A221B" stroke-width="1.6"/><path d="M50.1 107.1 L51.0 105.6" stroke="#2A221B" stroke-width="1"/><path d="M42.9 99.9 L44.4 99.0" stroke="#2A221B" stroke-width="1"/><path d="M40.2 90.0 L43.7 90.0" stroke="#2A221B" stroke-width="1.6"/><path d="M42.9 80.1 L44.4 81.0" stroke="#2A221B" stroke-width="1"/><path d="M50.1 72.9 L51.0 74.4" stroke="#2A221B" stroke-width="1"/><path d="M60.0 90.0 L52.2 82.2" stroke="#2A221B" stroke-width="3.1" stroke-linecap="round"/><path d="M60.0 90.0 L60.0 107.2" stroke="#2A221B" stroke-width="2.4" stroke-linecap="round"/><circle cx="60" cy="90" r="2.0" fill="#2A221B"/><circle cx="52" cy="144" r="80" fill="url(#glow)" opacity="0.7"/><path d="M30 300 V130 q0 -10 14 -10 h8" stroke="#1C1714" stroke-width="5" fill="none"/><path d="M42 128 L62 128 L58 142 L46 142 Z" fill="#2A221B"/><circle cx="52" cy="140" r="4" fill="#F6E8C2"/><path d="M110.0 282.6 C112.5 267.8 126.1 264.0 146.0 262.8 L163.3 243.0 C170.8 236.8 219.1 236.8 227.8 243.0 L247.6 262.8 C263.8 265.3 272.4 270.2 273.7 282.6 V293.8 H110.0 Z" fill="#2E2A26"/><path d="M167.0 245.4 L154.6 261.6 H193.1 261.6 V193.1 244.2 Z" fill="#4E5456"/><path d="M198.0 244.2 V198.0 261.6 H241.4 261.6 L225.3 245.4 Z" fill="#4E5456"/><circle cx="143.5" cy="295.0" r="12.4" fill="#141210"/><circle cx="240.2" cy="295.0" r="12.4" fill="#141210"/><circle cx="143.5" cy="295.0" r="4.3" fill="#7A7268"/><circle cx="240.2" cy="295.0" r="4.3" fill="#7A7268"/><circle cx="196" cy="262" r="3" fill="#F2A040"/><rect x="0" y="0" width="300" height="400" fill="#14100D" opacity="0.35"/><rect x="0" y="340" width="300" height="8" fill="#1C1714" /><rect x="0" y="400" width="300" height="10" fill="#1C1714" /><path d="M10 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M36 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M62 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M88 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M114 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M140 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M166 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M192 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M218 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M244 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M270 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M296 340 V400" stroke="#1C1714" stroke-width="5"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 12</text>
+</svg>

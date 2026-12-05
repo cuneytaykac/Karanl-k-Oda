@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R1 K2 · otel cephesi, 214 balkonu (238, 164) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D6C6A6"/>
+      <stop offset="1" stop-color="#C8B897"/>
+    </linearGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="url(#sky)" /><rect x="30" y="40" width="240" height="300" fill="#B8A486" /><rect x="30" y="40" width="240" height="14" fill="#8C7A5E" /><rect x="70" y="62" width="160" height="30" fill="#3B3128" /><text x="150.0" y="83" text-anchor="middle" font-family="Lora" font-size="18" font-weight="600" fill="#E9DFC9">PALAS OTEL</text><rect x="48" y="110" width="36" height="46" fill="#5E5446" stroke="#2A221B" stroke-width="3"/><rect x="104" y="110" width="36" height="46" fill="#5E5446" stroke="#2A221B" stroke-width="3"/><rect x="160" y="110" width="36" height="46" fill="#5E5446" stroke="#2A221B" stroke-width="3"/><rect x="216" y="110" width="36" height="46" fill="#5E5446" stroke="#2A221B" stroke-width="3"/><rect x="48" y="180" width="36" height="46" fill="#5E5446" stroke="#2A221B" stroke-width="3"/><rect x="104" y="180" width="36" height="46" fill="#5E5446" stroke="#2A221B" stroke-width="3"/><rect x="160" y="180" width="36" height="46" fill="#5E5446" stroke="#2A221B" stroke-width="3"/><rect x="216" y="180" width="36" height="46" fill="#5E5446" stroke="#2A221B" stroke-width="3"/><rect x="48" y="250" width="36" height="46" fill="#5E5446" stroke="#2A221B" stroke-width="3"/><rect x="104" y="250" width="36" height="46" fill="#5E5446" stroke="#2A221B" stroke-width="3"/><rect x="160" y="250" width="36" height="46" fill="#5E5446" stroke="#2A221B" stroke-width="3"/><rect x="216" y="250" width="36" height="46" fill="#5E5446" stroke="#2A221B" stroke-width="3"/><rect x="210" y="226" width="48" height="6" fill="#3B3128" /><path d="M214 226 v-16" stroke="#3B3128" stroke-width="2"/><path d="M222 226 v-16" stroke="#3B3128" stroke-width="2"/><path d="M230 226 v-16" stroke="#3B3128" stroke-width="2"/><path d="M238 226 v-16" stroke="#3B3128" stroke-width="2"/><path d="M246 226 v-16" stroke="#3B3128" stroke-width="2"/><path d="M254 226 v-16" stroke="#3B3128" stroke-width="2"/><rect x="210" y="208" width="48" height="3" fill="#3B3128" /><circle cx="234" cy="204" r="34" fill="none" stroke="#F1E8D6" stroke-width="1.5" stroke-dasharray="4 4" opacity="0.6"/><rect x="128.0" y="280" width="44" height="60" fill="#4A3B2E" stroke="#2A221B" stroke-width="3"/><rect x="0" y="340" width="300" height="60" fill="#7A6A52" />
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 12</text>
+</svg>

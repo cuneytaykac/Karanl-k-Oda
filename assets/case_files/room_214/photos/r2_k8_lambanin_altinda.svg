@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R2 K8 · lambanın altında adam (200, 260) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A2A34"/>
+      <stop offset="1" stop-color="#3E3A3A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F6E2A8" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#F6E2A8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="url(#sky)" /><rect x="0" y="0" width="300" height="400" fill="url(#sky)" /><rect x="0" y="150" width="300" height="250" fill="#3A342E" /><path d="M0 170 H300" stroke="#2A2622" stroke-width="2" opacity="0.6"/><path d="M0 194 H300" stroke="#2A2622" stroke-width="2" opacity="0.6"/><path d="M0 218 H300" stroke="#2A2622" stroke-width="2" opacity="0.6"/><path d="M0 242 H300" stroke="#2A2622" stroke-width="2" opacity="0.6"/><path d="M0 266 H300" stroke="#2A2622" stroke-width="2" opacity="0.6"/><path d="M0 290 H300" stroke="#2A2622" stroke-width="2" opacity="0.6"/><path d="M0 314 H300" stroke="#2A2622" stroke-width="2" opacity="0.6"/><path d="M0 338 H300" stroke="#2A2622" stroke-width="2" opacity="0.6"/><path d="M0 362 H300" stroke="#2A2622" stroke-width="2" opacity="0.6"/><path d="M0 386 H300" stroke="#2A2622" stroke-width="2" opacity="0.6"/><circle cx="172" cy="114" r="80" fill="url(#glow)" opacity="0.7"/><path d="M150 330 V100 q0 -10 14 -10 h8" stroke="#1C1714" stroke-width="5" fill="none"/><path d="M162 98 L182 98 L178 112 L166 112 Z" fill="#2A221B"/><circle cx="172" cy="110" r="4" fill="#F6E8C2"/><path d="M196.92 283.8 L190.76 330" stroke="#2E2A26" stroke-width="10.8" stroke-linecap="round"/><path d="M203.08 283.8 L209.24 330" stroke="#2E2A26" stroke-width="10.8" stroke-linecap="round"/><path d="M184.6 283.8 L187.68 242.0 Q200 235.4 212.32 242.0 L215.4 283.8 Z" fill="#2E2A26"/><circle cx="200" cy="231.0" r="11.0" fill="#C7A98A"/><path d="M189.715 223.3 L191.288 211.805 Q200 209.38500000000002 208.712 211.805 L210.285 223.3 Z" fill="#2E2822"/><rect x="189.8" y="219.7" width="20.3" height="2.7" fill="#141210"/><ellipse cx="200" cy="223.3" rx="18.8" ry="1.9" fill="#2E2822"/><rect x="0" y="0" width="300" height="400" fill="#14100D" opacity="0.3"/><rect x="0" y="340" width="300" height="8" fill="#1C1714" /><rect x="0" y="400" width="300" height="10" fill="#1C1714" /><path d="M10 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M36 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M62 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M88 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M114 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M140 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M166 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M192 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M218 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M244 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M270 340 V400" stroke="#1C1714" stroke-width="5"/><path d="M296 340 V400" stroke="#1C1714" stroke-width="5"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 13</text>
+</svg>

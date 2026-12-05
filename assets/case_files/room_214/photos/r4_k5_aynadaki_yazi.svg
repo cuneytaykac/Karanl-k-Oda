@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R4 K5 · aynada parmakla: SELMA, GİTMEDİM. -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#8C9490" /><rect x="22" y="32" width="256" height="316" fill="#8C7A5E" /><rect x="30" y="40" width="240" height="300" fill="#9AA4A2" /><path d="M50 340 L174.0 40" stroke="#E2E6E2" stroke-width="16" opacity="0.18"/><rect x="30" y="40" width="240" height="300" fill="#E2E2DC" opacity="0.6"/><text x="150.0" y="136.0" text-anchor="middle" font-family="Caveat" font-size="34" fill="#6E7A7C" opacity="0.95">SELMA,</text><text x="150.0" y="180.2" text-anchor="middle" font-family="Caveat" font-size="34" fill="#6E7A7C" opacity="0.95">GİTMEDİM.</text>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 15</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R3 K10 · yastıkta alyans (220, 216) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#2A2622" /><rect x="0" y="200" width="300" height="200" fill="#6A5440" /><rect x="0" y="210" width="300" height="120" fill="#E2D6BC" /><ellipse cx="80" cy="220" rx="62" ry="22" fill="#F1E8D6"/><ellipse cx="220" cy="220" rx="62" ry="22" fill="#F1E8D6"/><path d="M30 218 C40 186 120 186 130 218 Z" fill="#3A2A1E"/><ellipse cx="84" cy="216" rx="26" ry="18" fill="#C7A98A"/><path d="M70 216 q6 4 12 0 M88 216 q6 4 12 0" stroke="#3B2E24" stroke-width="2" fill="none"/><path d="M0 240 C80 230 160 260 300 244 V400 H0 Z" fill="#C8BC9E"/><circle cx="220" cy="216" r="9" fill="none" stroke="#C9A34E" stroke-width="2.5"/><rect x="0" y="0" width="300" height="400" fill="#14100D" opacity="0.2"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 15</text>
+</svg>

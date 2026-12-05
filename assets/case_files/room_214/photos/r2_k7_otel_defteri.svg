@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R2 K7 · defterde 116 K. U. (82, 158) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#5B4836" /><rect x="20" y="80" width="260" height="220" fill="#E6DCC4" stroke="#2A221B" stroke-width="3"/><path d="M150.0 80 V300" stroke="#8C7A5E" stroke-width="3"/><text x="30" y="110" font-family="Caveat" font-size="17" fill="#2A221B">108 · M. Er</text><text x="160.0" y="110" font-family="Caveat" font-size="17" fill="#2A221B">Ankara</text><path d="M26 116 H274" stroke="#C8BC9E" stroke-width="1"/><text x="30" y="136" font-family="Caveat" font-size="17" fill="#2A221B">112 · Ail. Tan</text><text x="160.0" y="136" font-family="Caveat" font-size="17" fill="#2A221B">Bursa</text><path d="M26 142 H274" stroke="#C8BC9E" stroke-width="1"/><text x="30" y="162" font-family="Caveat" font-size="17" fill="#2A221B">116 · K. U.</text><text x="160.0" y="162" font-family="Caveat" font-size="17" fill="#2A221B">İstanbul</text><path d="M26 168 H274" stroke="#C8BC9E" stroke-width="1"/><text x="30" y="188" font-family="Caveat" font-size="17" fill="#2A221B">214 · Y. Kaya</text><text x="160.0" y="188" font-family="Caveat" font-size="17" fill="#2A221B">İstanbul</text><path d="M26 194 H274" stroke="#C8BC9E" stroke-width="1"/><text x="30" y="214" font-family="Caveat" font-size="17" fill="#2A221B">220 · R. Sezer</text><text x="160.0" y="214" font-family="Caveat" font-size="17" fill="#2A221B">İzmir</text><path d="M26 220 H274" stroke="#C8BC9E" stroke-width="1"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 13</text>
+</svg>

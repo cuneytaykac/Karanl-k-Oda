@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R1 K9 · plaka 34 KU 112 (150, 230) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F6E2A8" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#F6E2A8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#2E2A26" /><rect x="20" y="120" width="260" height="170" fill="#24201C" rx="20"/><rect x="30" y="140" width="40" height="24" fill="#A8392E"/><rect x="230" y="140" width="40" height="24" fill="#A8392E"/><rect x="75" y="210" width="150" height="40" fill="#E9DFC9" stroke="#2A221B" stroke-width="4" rx="4"/><text x="150.0" y="238.8" text-anchor="middle" font-family="JetBrainsMono" font-size="24" font-weight="700" fill="#2A221B">34 KU 112</text><circle cx="282" cy="294" r="80" fill="url(#glow)" opacity="0.7"/><path d="M260 400 V280 q0 -10 14 -10 h8" stroke="#1C1714" stroke-width="5" fill="none"/><path d="M272 278 L292 278 L288 292 L276 292 Z" fill="#2A221B"/><circle cx="282" cy="290" r="4" fill="#F6E8C2"/><rect x="0" y="0" width="300" height="400" fill="#14100D" opacity="0.25"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 12</text>
+</svg>

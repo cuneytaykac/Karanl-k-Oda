@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R3 K7 · zarf uzatılıyor, el itiyor; yüzük (70, 242) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F6E2A8" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#F6E2A8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#2A2622" /><circle cx="150" cy="10" r="220" fill="url(#glow)" opacity="0.5"/><path d="M132 4 L140 -14 H160 L168 4 Z" fill="#3B3128"/><circle cx="150" cy="8" r="6" fill="#F6E8C2"/><rect x="40" y="210" width="110" height="50" fill="#8EA07A" stroke="#5E6E4E" stroke-width="2" rx="3"/><rect x="46" y="204" width="110" height="50" fill="#8EA07A" stroke="#5E6E4E" stroke-width="2" rx="3"/><rect x="52" y="198" width="110" height="50" fill="#8EA07A" stroke="#5E6E4E" stroke-width="2" rx="3"/><path d="M0 260 C60 250 90 240 130 236" stroke="#2E2A26" stroke-width="40" stroke-linecap="round" fill="none"/><circle cx="70" cy="250" r="9" fill="none" stroke="#C9A34E" stroke-width="2.5"/><rect x="63.7" y="234.2" width="12.6" height="9.9" rx="1.3" fill="#C9A34E"/><rect x="65.3" y="235.6" width="9.4" height="7.2" fill="#3B2E1E"/><text x="70" y="241.4" text-anchor="middle" font-family="Lora" font-size="6.3" font-weight="700" fill="#C9A34E">K</text><path d="M300 220 C250 214 220 220 186 230" stroke="#6E5A3E" stroke-width="40" stroke-linecap="round" fill="none"/><ellipse cx="176" cy="230" rx="22" ry="26" fill="#C7A98A"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'79 7 15</text>
+</svg>

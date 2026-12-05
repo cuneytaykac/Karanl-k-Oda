@@ -1,0 +1,1953 @@
+{
+ "id": "room_214",
+ "number": 2,
+ "title": "Oda 214",
+ "summary": "1979 yazı. Yusuf Kaya balayının üçüncü sabahı Oda 214'ten bir notla kayboldu: \"Beni arama. Affet.\" Karısı Selma kırk yedi yıl terk edildiğine inandı. Balayı filmleri hâlâ senin dükkânında.",
+ "reelCount": 4,
+ "tags": [
+  "4 rulo",
+  "40 kare",
+  "Gizem · 12+"
+ ],
+ "timeline": {
+  "title": "15 Temmuz 1979 · Pazar",
+  "date": "15 Temmuz 1979",
+  "events": [
+   {
+    "tag": "07:00",
+    "title": "Yusuf yok",
+    "body": "Selma uyandığında Yusuf da valizi de yoktu. Yastıkta bir not ve alyans."
+   }
+  ]
+ },
+ "intro": [
+  {
+   "speaker": null,
+   "text": "\"Teslim edilmeyenler\" dolabında bir torba: dört rulo film. Etiket: \"S. Kaya · Oda 214 · Temmuz 1979.\"",
+   "sfx": "bag"
+  },
+  {
+   "speaker": null,
+   "text": "Selma Hanım'a üç kez yazdım; gelmedi. Film onun, izinsiz banyo edemem. Bu filmlere bakmadan onu ne affetsin ne suçlasın. — N.",
+   "style": "letter"
+  },
+  {
+   "speaker": null,
+   "text": "Ertesi sabah dükkânın zili çalıyor. Kapıda, elinde bir zarfla yaşlı bir kadın.",
+   "sfx": "doorbell"
+  },
+  {
+   "speaker": "selma",
+   "text": "Nermin Hanım ölmeden önce bana bir mektup yazmış. Filmlerim hâlâ buradaymış."
+  },
+  {
+   "speaker": "selma",
+   "text": "1979 yazı. Balayımızın üçüncü sabahı uyandım; kocam yoktu. Yastıkta bir not: \"Beni arama. Affet.\""
+  },
+  {
+   "speaker": "selma",
+   "text": "Kırk yedi yıl o filmlere bakmadım. Bugün bakmak istiyorum. Neden gittiğini görmek istiyorum."
+  }
+ ],
+ "people": [
+  {
+   "id": "selma",
+   "name": "Selma Kaya",
+   "initial": "S",
+   "role": "Yusuf'un karısı · 69 · emekli terzi",
+   "known": true
+  },
+  {
+   "id": "yusuf",
+   "name": "Yusuf Kaya",
+   "initial": "Y",
+   "role": "İlkokul öğretmeni · 1979'da kayboldu",
+   "known": true
+  },
+  {
+   "id": "kemal",
+   "name": "Kemal Uslu",
+   "initial": "K",
+   "role": "Selma'nın ağabeyi · 1979'da 31 yaşında",
+   "known": false
+  }
+ ],
+ "reels": [
+  {
+   "number": 1,
+   "title": "Balayı",
+   "intro": "Torbadaki ilk film. Etikette Yusuf'un el yazısı: \"Balayı · 1.\"",
+   "question": {
+    "text": "Yusuf o gün mutlu muydu?",
+    "options": [
+     {
+      "id": "happy",
+      "text": "Çok mutluydu",
+      "reply": {
+       "speaker": "selma",
+       "text": "Ben de öyle hatırlıyorum. Ama son kareye bakınca… bilemiyorum artık."
+      }
+     },
+     {
+      "id": "worried",
+      "text": "Bir şeyden endişeliydi",
+      "reply": {
+       "speaker": "selma",
+       "text": "Endişe mi? Balayının ilk gecesi? Belki de gitmeyi o gece düşünmeye başlamıştı."
+      }
+     },
+     {
+      "id": "regret",
+      "text": "Evlendiğine pişmandı",
+      "reply": {
+       "speaker": "selma",
+       "text": "Kırk yedi yıl ben de bunu düşündüm. Senin ağzından duymak daha da acıttı."
+      }
+     }
+    ],
+    "truth": "worried",
+    "truthNote": "Rulo 2 gösterecek: Yusuf şapkalı adamın peşlerinde olduğunu fark etmişti.",
+    "outro": [
+     {
+      "speaker": null,
+      "text": "Torbadaki ikinci rulonun etiketinde yine Yusuf'un yazısı: \"Balayı · 2.\"",
+      "sfx": "bag"
+     },
+     {
+      "speaker": "selma",
+      "text": "Ertesi gün göle gittik. Bütün gün tekne çekti. Ben sıkılmıştım, ona kızmıştım."
+     }
+    ]
+   },
+   "frames": [
+    {
+     "number": 1,
+     "title": "İstasyon",
+     "date": "12 Temmuz 1979",
+     "puzzle": [
+      ".###.",
+      "#####",
+      "#.#.#",
+      "#####",
+      "#...#"
+     ],
+     "photo": "photos/r1_k1_istasyon.svg",
+     "hotspots": [
+      {
+       "id": "r214.r1.selma",
+       "x": 214,
+       "y": 250,
+       "r": 40,
+       "kind": "person",
+       "title": "Selma Kaya",
+       "body": "Yirmi iki yaşında; üç günlük gelin. Elbisesini annesi dikmiş.",
+       "person": "selma"
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "O elbiseyi annem dikmişti. Trenden iner inmez Yusuf bu kareyi çekti; \"Kasabaya ilk adım\" dedi."
+     },
+     "search": false
+    },
+    {
+     "number": 2,
+     "title": "Palas Otel",
+     "date": "12 Temmuz 1979",
+     "puzzle": [
+      "..##..",
+      ".####.",
+      "######",
+      "#.##.#",
+      "######",
+      "##..##"
+     ],
+     "photo": "photos/r1_k2_palas_otel.svg",
+     "hotspots": [
+      {
+       "id": "r214.r1.room",
+       "x": 238,
+       "y": 168,
+       "r": 36,
+       "kind": "clue",
+       "title": "Oda 214",
+       "body": "İkinci kat, köşedeki balkon. Gar meydanına bakıyor."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Kasabanın en iyi oteliydi. Yusuf üç aylık maaşını vermişti. \"Balayı bir kere olur\" dedi."
+     },
+     "search": false
+    },
+    {
+     "number": 3,
+     "title": "Anahtar",
+     "date": "12 Temmuz 1979",
+     "puzzle": [
+      "..###..",
+      ".##..#.",
+      ".#...#.",
+      "..###..",
+      "...#...",
+      "...##..",
+      "...##.."
+     ],
+     "photo": "photos/r1_k3_anahtar.svg",
+     "hotspots": [
+      {
+       "id": "r214.r1.t1440",
+       "x": 220,
+       "y": 80,
+       "r": 34,
+       "kind": "time",
+       "title": "Odaya yerleştiler",
+       "body": "Resepsiyondaki saat 14:40. Anahtar 214'ün.",
+       "tag": "14:40"
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Anahtarı ben almak istemiştim. Resepsiyondaki çocuk \"Gelin hanım yük taşımaz\" deyip Yusuf'a verdi."
+     },
+     "search": true
+    },
+    {
+     "number": 4,
+     "title": "Yusuf",
+     "date": "12 Temmuz 1979",
+     "puzzle": [
+      "..##....",
+      "########",
+      "#..##..#",
+      "#.#..#.#",
+      "#.#..#.#",
+      "#..##..#",
+      "########",
+      "........"
+     ],
+     "photo": "photos/r1_k4_yusuf.svg",
+     "hotspots": [
+      {
+       "id": "r214.r1.yusuf",
+       "x": 150,
+       "y": 170,
+       "r": 40,
+       "kind": "person",
+       "title": "Yusuf Kaya",
+       "body": "Yirmi yedi yaşında, ilkokul öğretmeni. Makinesini düğünden bir hafta önce almış.",
+       "person": "yusuf"
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Bu kareyi ben çektim. Makineyi ilk kez tutuyordum; bak, biraz eğri. Yusuf bana gülüyordu."
+     },
+     "search": false,
+     "scene": {
+      "eyebrow": "BUGÜN · DÜKKÂNDA",
+      "title": "Not",
+      "lines": [
+       {
+        "speaker": null,
+        "text": "Selma çantasından katlanmış, sararmış bir kâğıt çıkarıyor.",
+        "sfx": "letter"
+       },
+       {
+        "speaker": null,
+        "text": "Beni arama. Affet. — Y.",
+        "style": "letter"
+       },
+       {
+        "speaker": "selma",
+        "text": "Kırk yedi yıl cüzdanımda taşıdım. Neden atamadım, bilmiyorum."
+       },
+       {
+        "speaker": "selma",
+        "text": "El yazısı onun. Ama Yusuf bana her yazdığında \"Selma'm\" diye başlardı. Bu notta adım bile yok."
+       }
+      ]
+     }
+    },
+    {
+     "number": 5,
+     "title": "Meydan",
+     "date": "12 Temmuz 1979",
+     "puzzle": [
+      "..........",
+      "...####...",
+      "...####...",
+      "...####...",
+      ".########.",
+      "....##....",
+      "...####...",
+      "..######..",
+      "..######..",
+      "..######.."
+     ],
+     "photo": "photos/r1_k5_meydan.svg",
+     "hotspots": [
+      {
+       "id": "r214.r1.hatman",
+       "x": 240,
+       "y": 268,
+       "r": 30,
+       "kind": "clue",
+       "title": "Şapkalı adam",
+       "body": "Meydanda, koyu renk bir arabanın yanında şapkalı bir adam. Yüzü otele, yukarıya dönük."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Meydan… Bu adamı hiç fark etmemiştim. Herhalde birini bekliyordur."
+     },
+     "search": true
+    },
+    {
+     "number": 6,
+     "title": "Akşam yemeği",
+     "date": "12 Temmuz 1979",
+     "puzzle": [
+      "..........",
+      ".########.",
+      ".########.",
+      "..######..",
+      "...####...",
+      "....##....",
+      "....##....",
+      "....##....",
+      "..######..",
+      ".........."
+     ],
+     "photo": "photos/r1_k6_aksam_yemegi.svg",
+     "hotspots": [
+      {
+       "id": "r214.r1.t2015",
+       "x": 60,
+       "y": 70,
+       "r": 30,
+       "kind": "time",
+       "title": "Akşam yemeği",
+       "body": "Otelin lokantası, saat 20:15.",
+       "tag": "20:15"
+      },
+      {
+       "id": "r214.r1.mirror",
+       "x": 222,
+       "y": 110,
+       "r": 36,
+       "kind": "clue",
+       "title": "Aynada biri",
+       "body": "Duvardaki aynada, barda tek başına oturan şapkalı bir adam. Masaya bakıyor."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Garson bize şarap getirdi, \"Otelin hediyesi\" dedi. Yusuf \"Kimden?\" diye sordu. Garson omuz silkti."
+     },
+     "search": false
+    },
+    {
+     "number": 7,
+     "title": "Gülüşü",
+     "date": "12 Temmuz 1979",
+     "puzzle": [
+      "..##..##..",
+      ".####.###.",
+      ".####.###.",
+      "..##.##...",
+      "....####..",
+      "....###...",
+      ".....#....",
+      "....###...",
+      "...#.#.#..",
+      ".....#...."
+     ],
+     "photo": "photos/r1_k7_gulusu.svg",
+     "hotspots": [
+      {
+       "id": "r214.r1.bouquet",
+       "x": 210,
+       "y": 290,
+       "r": 34,
+       "kind": "clue",
+       "title": "Gelin çiçeği",
+       "body": "Selma düğün buketini otele kadar getirmiş. Papatya."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Bu benim. Bir daha hiç böyle gülmedim."
+     },
+     "search": false
+    },
+    {
+     "number": 8,
+     "title": "Gece",
+     "date": "12 Temmuz 1979",
+     "puzzle": [
+      "..........",
+      "...####...",
+      "..#....#..",
+      ".##....##.",
+      "##########",
+      "##########",
+      "##########",
+      ".##....##.",
+      ".##....##.",
+      ".........."
+     ],
+     "photo": "photos/r1_k8_gece.svg",
+     "hotspots": [
+      {
+       "id": "r214.r1.t2230",
+       "x": 60,
+       "y": 90,
+       "r": 28,
+       "kind": "time",
+       "title": "Araba hâlâ orada",
+       "body": "İstasyon saati 22:30. Koyu araba meydandan hiç ayrılmamış.",
+       "tag": "22:30"
+      },
+      {
+       "id": "r214.r1.cigarette",
+       "x": 196,
+       "y": 262,
+       "r": 26,
+       "kind": "clue",
+       "title": "Sigara ateşi",
+       "body": "Arabanın içinde biri sigara içiyor. Bekliyor."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Yusuf gece balkona çıkıp sigara içerdi diye bilirdim. Meğer fotoğraf çekiyormuş."
+     },
+     "search": true
+    },
+    {
+     "number": 9,
+     "title": "Plaka",
+     "date": "12 Temmuz 1979",
+     "puzzle": [
+      "##########",
+      "#........#",
+      "#.##.#.#.#",
+      "#..#.#.#.#",
+      "#.##.###.#",
+      "#..#...#.#",
+      "#.##...#.#",
+      "#........#",
+      "##########",
+      ".........."
+     ],
+     "photo": "photos/r1_k9_plaka.svg",
+     "hotspots": [
+      {
+       "id": "r214.r1.plate",
+       "x": 150,
+       "y": 230,
+       "r": 44,
+       "kind": "clue",
+       "title": "İstanbul plakası",
+       "body": "Plaka 34 ile başlıyor. Kasabada İstanbul plakalı araba pek görülmez."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Biz İstanbul'dan trenle geldik. Peşimizden arabayla gelen kim olabilir ki?"
+     },
+     "search": true
+    },
+    {
+     "number": 10,
+     "title": "Yusuf'un yüzü",
+     "date": "12 Temmuz 1979",
+     "puzzle": [
+      "..######..",
+      ".##.....#.",
+      "#..#..#..#",
+      "#.###.##.#",
+      "#........#",
+      "#...##...#",
+      "#........#",
+      "#..#####.#",
+      ".#......#.",
+      "..######.."
+     ],
+     "photo": "photos/r1_k10_yusuf_un_yuzu.svg",
+     "hotspots": [
+      {
+       "id": "r214.r1.worry",
+       "x": 150,
+       "y": 170,
+       "r": 44,
+       "kind": "clue",
+       "title": "Endişe",
+       "body": "Selma onu habersiz çekmiş. Yusuf pencereden aşağı bakıyor, kaşları çatık."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "\"Ne oldu?\" diye sormuştum. \"Hiç, yoruldum\" dedi. Ben de inandım."
+     },
+     "search": false
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Gölge",
+   "intro": "Etikette: \"Balayı · 2.\" Göl günü. Selma, Yusuf'un bütün gün tekne çektiğini sanıyor.",
+   "question": {
+    "text": "Şapkalı adam kim?",
+    "options": [
+     {
+      "id": "stranger",
+      "text": "Otelde kalan bir yabancı",
+      "reply": {
+       "speaker": "selma",
+       "text": "Bir yabancı bizi iki gün takip etmez. Trenden göle, gölden otele."
+      }
+     },
+     {
+      "id": "yusuf_past",
+      "text": "Yusuf'un geçmişinden biri",
+      "reply": {
+       "speaker": "selma",
+       "text": "Yusuf'un kimsesi yoktu. Annesiyle babası o küçükken ölmüş. Borcu da, düşmanı da yoktu."
+      }
+     },
+     {
+      "id": "selma_known",
+      "text": "Selma'nın tanıdığı biri",
+      "reply": {
+       "speaker": "selma",
+       "text": "…Evet."
+      }
+     }
+    ],
+    "truth": "selma_known",
+    "truthNote": "Mühür yüzüğü ve otel defterindeki K. U.: Selma'nın ağabeyi Kemal Uslu.",
+    "outro": [
+     {
+      "speaker": "selma",
+      "text": "Bu yüzük babamındı. Öldüğünde ağabeyime kaldı. Kemal'e."
+     },
+     {
+      "speaker": "selma",
+      "text": "Kemal o hafta İstanbul'daydı. Bana öyle söyledi. Kırk yedi yıl öyle söyledi."
+     },
+     {
+      "speaker": null,
+      "text": "Selma uzun süre susuyor. Sonra çantasını alıp kalkıyor."
+     },
+     {
+      "speaker": "selma",
+      "text": "Üçüncü ruloyu banyo et. Yarın gelirim."
+     },
+     {
+      "speaker": null,
+      "text": "Etikette yine Yusuf'un yazısı, ama bu kez aceleyle yazılmış: \"Balayı · 3.\"",
+      "sfx": "bag"
+     }
+    ]
+   },
+   "frames": [
+    {
+     "number": 1,
+     "title": "Göl",
+     "date": "13 Temmuz 1979",
+     "puzzle": [
+      "....##....",
+      "...####...",
+      "...#..#...",
+      "...####...",
+      "...####...",
+      "...####...",
+      "..........",
+      "##.##.##.#",
+      ".##.##.##.",
+      ".........."
+     ],
+     "photo": "photos/r2_k1_gol.svg",
+     "hotspots": [
+      {
+       "id": "r214.r2.t1030",
+       "x": 232,
+       "y": 128,
+       "r": 30,
+       "kind": "time",
+       "title": "Göle vardılar",
+       "body": "Karşı kıyıdaki saat kulesi 10:30'u gösteriyor.",
+       "tag": "10:30"
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Saat kulesi… Kasabanın gölü. O yazdan sonra hiç gitmedim."
+     },
+     "search": false
+    },
+    {
+     "number": 2,
+     "title": "Tekneler",
+     "date": "13 Temmuz 1979",
+     "puzzle": [
+      "....#.....",
+      "....##....",
+      "....###...",
+      "....####..",
+      "....#.....",
+      "##########",
+      ".########.",
+      "..######..",
+      "..........",
+      "#.#.#.#.#."
+     ],
+     "photo": "photos/r2_k2_tekneler.svg",
+     "hotspots": [
+      {
+       "id": "r214.r2.pier",
+       "x": 270,
+       "y": 216,
+       "r": 28,
+       "kind": "clue",
+       "title": "İskelede",
+       "body": "İskelenin ucunda şapkalı bir adam. Meydandakiyle aynı şapka."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Yusuf bu kareyi çekerken \"Tekneler ne güzel\" demişti. Teknelere hiç bakmıyormuş."
+     },
+     "search": true
+    },
+    {
+     "number": 3,
+     "title": "Selma suda",
+     "date": "13 Temmuz 1979",
+     "puzzle": [
+      "#.##.#",
+      ".####.",
+      "######",
+      "######",
+      ".####.",
+      "#.##.#"
+     ],
+     "photo": "photos/r2_k3_selma_suda.svg",
+     "hotspots": [
+      {
+       "id": "r214.r2.sun",
+       "x": 150,
+       "y": 170,
+       "r": 40,
+       "kind": "clue",
+       "title": "Güneşli bir gün",
+       "body": "Selma gölde, ayakları suda. Kareyi Yusuf çekmiş; makine titrememiş."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Bu karede hâlâ hiçbir şeyden haberim yok. Keşke orada kalsaydım."
+     },
+     "search": false,
+     "scene": {
+      "eyebrow": "BUGÜN · ÖĞLEDEN SONRA",
+      "title": "Ağabey",
+      "lines": [
+       {
+        "speaker": null,
+        "text": "Selma bir kutu kurabiyeyle geliyor. Tezgâha bırakıp oturuyor.",
+        "sfx": "doorbell"
+       },
+       {
+        "speaker": "selma",
+        "text": "O sabah ağabeyim Kemal beni almaya geldi. Babam öldükten sonra bana hep o baktı."
+       },
+       {
+        "speaker": "selma",
+        "text": "\"Seni bırakan adama gözyaşı dökme\" dedi. Bavulumu taşıdı, beni İstanbul'a geri götürdü."
+       },
+       {
+        "speaker": "selma",
+        "text": "Yusuf'u zaten hiç sevmemişti. \"Bir öğretmen sana ne verebilir?\" derdi."
+       }
+      ]
+     }
+    },
+    {
+     "number": 4,
+     "title": "Kahvede",
+     "date": "13 Temmuz 1979",
+     "puzzle": [
+      "...#.#....",
+      "..#.#.....",
+      "...#.#....",
+      "..........",
+      "########..",
+      "#########.",
+      "########.#",
+      "#########.",
+      ".######...",
+      "##########"
+     ],
+     "photo": "photos/r2_k4_kahvede.svg",
+     "hotspots": [
+      {
+       "id": "r214.r2.t1210",
+       "x": 60,
+       "y": 70,
+       "r": 30,
+       "kind": "time",
+       "title": "Kahvede",
+       "body": "Göl kıyısındaki kahve, saat 12:10.",
+       "tag": "12:10"
+      },
+      {
+       "id": "r214.r2.window",
+       "x": 214,
+       "y": 140,
+       "r": 40,
+       "kind": "clue",
+       "title": "Camın ardında",
+       "body": "Dışarıda, pencerenin önünde gazete okuyan şapkalı bir adam. Gazeteyi hiç çevirmiyor."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "O kahvede limonata içtik. Yusuf sürekli kapıya bakıyordu. Ben garsonu bekliyor sandım."
+     },
+     "search": true
+    },
+    {
+     "number": 5,
+     "title": "Gazete",
+     "date": "13 Temmuz 1979",
+     "puzzle": [
+      "..#####...",
+      "..#....#..",
+      "..#.##.#..",
+      "..#.##.#..",
+      "..######..",
+      ".##....##.",
+      "##......##",
+      "##......##",
+      ".##....##.",
+      "..######.."
+     ],
+     "photo": "photos/r2_k5_gazete.svg",
+     "hotspots": [
+      {
+       "id": "r214.r2.ring",
+       "x": 214,
+       "y": 290,
+       "r": 30,
+       "kind": "clue",
+       "title": "Mühür yüzüğü",
+       "body": "Gazeteyi tutan elde kare taşlı bir mühür yüzüğü. Taşın üstünde bir harf: K."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Bu yüzüğü bir yerden tanıyor gibiyim… Yok. Devam et."
+     },
+     "search": true
+    },
+    {
+     "number": 6,
+     "title": "Arkamızda",
+     "date": "13 Temmuz 1979",
+     "puzzle": [
+      "....##....",
+      "....##....",
+      "...#..#...",
+      "...#..#...",
+      "..#.##.#..",
+      "#.#.##.#.#",
+      ".#..##..#.",
+      ".#..##..#.",
+      "#...##...#",
+      "#...##...#"
+     ],
+     "photo": "photos/r2_k6_arkamizda.svg",
+     "hotspots": [
+      {
+       "id": "r214.r2.follow",
+       "x": 152,
+       "y": 262,
+       "r": 30,
+       "kind": "clue",
+       "title": "Arkamızda",
+       "body": "Dolmuşun arka camından: aynı koyu araba, aynı mesafede, peşlerinde."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Dönüşte dolmuşa bindik. Yusuf yol boyu arka camdan baktı. \"Manzara\" dedi."
+     },
+     "search": false
+    },
+    {
+     "number": 7,
+     "title": "Otel defteri",
+     "date": "13 Temmuz 1979",
+     "puzzle": [
+      "########",
+      "#..##..#",
+      "#.#..#.#",
+      "#..##..#",
+      "#.#..#.#",
+      "#..##..#",
+      "########",
+      "...##..."
+     ],
+     "photo": "photos/r2_k7_otel_defteri.svg",
+     "hotspots": [
+      {
+       "id": "r214.r2.register",
+       "x": 82,
+       "y": 160,
+       "r": 34,
+       "kind": "clue",
+       "title": "116 · K. U.",
+       "body": "Yusuf otel defterini fotoğraflamış. 116 numaralı odada İstanbul'dan biri kalıyor: K. U."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "K. U.… Uslu benim kızlık soyadım. Hayır. Bir sürü Uslu var."
+     },
+     "search": false
+    },
+    {
+     "number": 8,
+     "title": "Lambanın altında",
+     "date": "13 Temmuz 1979",
+     "puzzle": [
+      ".######...",
+      "......#...",
+      "......#...",
+      ".....###..",
+      "......#...",
+      "..##..#...",
+      ".####.#...",
+      "..##..#...",
+      ".####.#...",
+      "######.###"
+     ],
+     "photo": "photos/r2_k8_lambanin_altinda.svg",
+     "hotspots": [
+      {
+       "id": "r214.r2.lamp",
+       "x": 200,
+       "y": 262,
+       "r": 40,
+       "kind": "clue",
+       "title": "Yukarı bakıyor",
+       "body": "Gece, lambanın altında aynı adam. Başını kaldırmış, 214'ün balkonuna bakıyor."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Bizim balkona bakıyor. Ben o saatte uyuyordum. Yusuf uyumamış."
+     },
+     "search": false
+    },
+    {
+     "number": 9,
+     "title": "116",
+     "date": "13 Temmuz 1979",
+     "puzzle": [
+      ".########.",
+      ".#......#.",
+      ".#.#.##.#.",
+      ".#......#.",
+      ".#......#.",
+      ".#.....##.",
+      ".#......#.",
+      ".#......#.",
+      ".#......#.",
+      "##########"
+     ],
+     "photo": "photos/r2_k9_116.svg",
+     "hotspots": [
+      {
+       "id": "r214.r2.door116",
+       "x": 150,
+       "y": 120,
+       "r": 40,
+       "kind": "clue",
+       "title": "Uyumayan oda",
+       "body": "Gece yarısı. 116'nın kapısının altından ışık sızıyor. Yusuf koridora çıkıp çekmiş."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Yusuf koridora mı çıkmış? Gece yarısı, pijamayla? Hiç uyanmadım."
+     },
+     "search": true
+    },
+    {
+     "number": 10,
+     "title": "Yüz",
+     "date": "13 Temmuz 1979",
+     "puzzle": [
+      "...####...",
+      "...####...",
+      ".########.",
+      "..######..",
+      "..#.##.#..",
+      "..######..",
+      "..#....#..",
+      "..######..",
+      "...####...",
+      ".########."
+     ],
+     "photo": "photos/r2_k10_yuz.svg",
+     "hotspots": [
+      {
+       "id": "r214.r2.kemal",
+       "x": 150,
+       "y": 200,
+       "r": 44,
+       "kind": "person",
+       "title": "Şapkalı adam",
+       "body": "Yusuf'un yakından çekebildiği tek kare. Adam doğrudan makineye bakıyor; fotoğraflandığını biliyor.",
+       "person": "kemal"
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "…"
+     },
+     "search": false
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "Son gece",
+   "intro": "Etikette, aceleyle: \"Balayı · 3.\" 14 Temmuz, Cumartesi. Son gün.",
+   "question": {
+    "text": "Yusuf o notu neden yazdı?",
+    "options": [
+     {
+      "id": "money",
+      "text": "Parayı kabul etti",
+      "reply": {
+       "speaker": "selma",
+       "text": "Hayır. Fotoğrafta zarfı geri itiyor. Para almadı."
+      }
+     },
+     {
+      "id": "protect",
+      "text": "Selma'yı korumak için",
+      "reply": {
+       "speaker": "selma",
+       "text": "Kemal beni gösterdi. Ne dediyse benimle ilgiliydi. Yusuf beni korumak için gitti."
+      }
+     },
+     {
+      "id": "wanted",
+      "text": "Gerçekten gitmek istiyordu",
+      "reply": {
+       "speaker": "selma",
+       "text": "Gitmek isteyen adam, uyuyan karısını fotoğraflamaz. Bunu artık biliyorum."
+      }
+     }
+    ],
+    "truth": "protect",
+    "truthNote": "Rulo 4'teki aynadaki yazı ve 1986 mektubu gösterecek.",
+    "outro": [
+     {
+      "speaker": null,
+      "text": "Son rulonun etiketi farklı. Yusuf'un değil, Nermin Hanım'ın yazısı: \"Makinede kalan film. 15 Temmuz 1979.\"",
+      "sfx": "bag"
+     },
+     {
+      "speaker": "selma",
+      "text": "Makine odada kalmıştı. İçindeki filmi hiç açmadan Nermin Hanım'a götürdüm. Bakmaya dayanamadım."
+     }
+    ]
+   },
+   "frames": [
+    {
+     "number": 1,
+     "title": "Kahvaltı",
+     "date": "14 Temmuz 1979",
+     "puzzle": [
+      "..........",
+      "..######..",
+      "...####...",
+      "...####...",
+      "....##....",
+      "...####...",
+      "..######..",
+      "..######..",
+      ".########.",
+      ".........."
+     ],
+     "photo": "photos/r3_k1_kahvalti.svg",
+     "hotspots": [
+      {
+       "id": "r214.r3.t0915",
+       "x": 240,
+       "y": 60,
+       "r": 30,
+       "kind": "time",
+       "title": "Kahvaltı",
+       "body": "Otelin lokantası, saat 09:15. Son sabahları.",
+       "tag": "09:15"
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Bu sabahı hatırlıyorum. Yusuf hiçbir şey yemedi. \"Midem bulanıyor\" dedi."
+     },
+     "search": false
+    },
+    {
+     "number": 2,
+     "title": "Çarşı",
+     "date": "14 Temmuz 1979",
+     "puzzle": [
+      "###...##",
+      ".##..##.",
+      "..####..",
+      "...##...",
+      "..####..",
+      ".##..##.",
+      "##....##",
+      "#......#"
+     ],
+     "photo": "photos/r3_k2_carsi.svg",
+     "hotspots": [
+      {
+       "id": "r214.r3.reflection",
+       "x": 238,
+       "y": 220,
+       "r": 40,
+       "kind": "clue",
+       "title": "Camdaki yansıma",
+       "body": "Vitrinin camında, Selma'nın arkasında şapkalı bir adamın yansıması."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Bu kırmızı eşarbı Yusuf almıştı. Hâlâ dolabımda. Arkamdaki adamı hiç görmemişim."
+     },
+     "search": true
+    },
+    {
+     "number": 3,
+     "title": "Kapının altından",
+     "date": "14 Temmuz 1979",
+     "puzzle": [
+      "..........",
+      "##########",
+      "##....#.##",
+      "#.#.#..#.#",
+      "#..#..#..#",
+      "#...##...#",
+      "#........#",
+      "#........#",
+      "##########",
+      ".........."
+     ],
+     "photo": "photos/r3_k3_kapinin_altindan.svg",
+     "hotspots": [
+      {
+       "id": "r214.r3.envelope",
+       "x": 154,
+       "y": 300,
+       "r": 44,
+       "kind": "clue",
+       "title": "Kapının altından",
+       "body": "Biri 214'ün kapısının altından bir zarf atmış. Üstünde: \"Yusuf Kaya'ya.\""
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Akşam yemekten dönünce Yusuf ayakkabısını çıkarırken bir şey cebine soktu. Mendil sandım."
+     },
+     "search": true
+    },
+    {
+     "number": 4,
+     "title": "Not",
+     "date": "14 Temmuz 1979",
+     "puzzle": [
+      ".########.",
+      ".#......#.",
+      ".#.#..#.#.",
+      ".#.#.#..#.",
+      ".#.##.#.#.",
+      ".#.#.#..#.",
+      ".#.#..#.#.",
+      ".#......#.",
+      ".########.",
+      ".........."
+     ],
+     "photo": "photos/r3_k4_not.svg",
+     "hotspots": [
+      {
+       "id": "r214.r3.note",
+       "x": 150,
+       "y": 190,
+       "r": 46,
+       "kind": "clue",
+       "title": "\"Yalnız gel\"",
+       "body": "\"Bu gece saat 2'de meydanda. Yalnız gel. — K.\" Yusuf notu fotoğraflayıp saklamış."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Bu ağabeyimin el yazısı. \"K\"yi hep böyle, kuyruklu yazar. Bayram kartlarında hep görürdüm."
+     },
+     "search": false
+    },
+    {
+     "number": 5,
+     "title": "Uyuyor",
+     "date": "15 Temmuz 1979",
+     "puzzle": [
+      "....#.##..",
+      ".....##...",
+      ".....##...",
+      "......##..",
+      "..........",
+      "##........",
+      "##.######.",
+      "##########",
+      "#........#",
+      "#........#"
+     ],
+     "photo": "photos/r3_k5_uyuyor.svg",
+     "hotspots": [
+      {
+       "id": "r214.r3.t0140",
+       "x": 60,
+       "y": 170,
+       "r": 28,
+       "kind": "time",
+       "title": "Son bakış",
+       "body": "Saat 01:40. Selma uyuyor. Yusuf onu son kez çekmiş.",
+       "tag": "01:40"
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Uyuyormuşum. Beni uyandırmamış. Bir şey söylemek istemiş olmalı… ya da söyleyememiş."
+     },
+     "search": false
+    },
+    {
+     "number": 6,
+     "title": "Meydan, 02:00",
+     "date": "15 Temmuz 1979",
+     "puzzle": [
+      "..##....##",
+      "..##....##",
+      ".####..###",
+      "######.###",
+      "#.##.#.###",
+      "..##...###",
+      "..##...#.#",
+      ".####..#.#",
+      ".#..#..#.#",
+      ".#..#..#.#"
+     ],
+     "photo": "photos/r3_k6_meydan_02_00.svg",
+     "hotspots": [
+      {
+       "id": "r214.r3.t0200",
+       "x": 260,
+       "y": 60,
+       "r": 26,
+       "kind": "time",
+       "title": "Meydanda buluşma",
+       "body": "İstasyon saati 02:00. Lambanın altında iki adam.",
+       "tag": "02:00"
+      },
+      {
+       "id": "r214.r3.timer",
+       "x": 192,
+       "y": 270,
+       "r": 44,
+       "kind": "clue",
+       "title": "Kareyi kim çekti?",
+       "body": "Adamlardan biri Yusuf. Makineyi balkonun demirine sabitleyip zamanlayıcıyla aşağı inmiş. Kendini de belgelemiş."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Yusuf kendini mi çekmiş? Biri bir gün görsün diye mi?"
+     },
+     "search": true
+    },
+    {
+     "number": 7,
+     "title": "Para",
+     "date": "15 Temmuz 1979",
+     "puzzle": [
+      "##########",
+      "#.#....#.#",
+      "#..####..#",
+      "#.#.##.#.#",
+      "#.#.##.#.#",
+      "#..####..#",
+      "#.#....#.#",
+      "##########",
+      "..........",
+      ".........."
+     ],
+     "photo": "photos/r3_k7_para.svg",
+     "hotspots": [
+      {
+       "id": "r214.r3.money",
+       "x": 110,
+       "y": 220,
+       "r": 44,
+       "kind": "clue",
+       "title": "Geri itilen para",
+       "body": "Mühür yüzüklü el bir deste para uzatıyor. Diğer el onu geri itiyor."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Para… Beni satın almaya çalışmış. Yusuf almamış. Bak, eli geri itiyor."
+     },
+     "search": false,
+     "scene": {
+      "eyebrow": "BUGÜN · AKŞAM",
+      "title": "Tutanak",
+      "lines": [
+       {
+        "speaker": null,
+        "text": "Selma, avukat yeğeninden 1979 tutanağının bir kopyasını almış.",
+        "sfx": "folder"
+       },
+       {
+        "speaker": null,
+        "text": "TUTANAK · 15 Temmuz 1979. Kayınbirader K. Uslu'nun beyanına göre Yusuf Kaya düğünden önce de evlilikten vazgeçmek istediğini söylemiştir. Şahsın kendi isteğiyle ayrıldığı kanaatine varılmıştır.",
+        "style": "paper",
+        "sfx": "newspaper"
+       },
+       {
+        "speaker": "selma",
+        "text": "Polis Yusuf'u hiç aramamış. Çünkü ağabeyim \"Zaten gidecekti\" demiş."
+       },
+       {
+        "speaker": "selma",
+        "text": "Yusuf bana bir kez bile vazgeçmekten söz etmedi. Bir kez bile."
+       }
+      ]
+     }
+    },
+    {
+     "number": 8,
+     "title": "Pencere",
+     "date": "15 Temmuz 1979",
+     "puzzle": [
+      "######....",
+      "#.##.#....",
+      "######....",
+      "#.##.#....",
+      "######..#.",
+      ".......##.",
+      "......###.",
+      ".....####.",
+      "....#####.",
+      "....#####."
+     ],
+     "photo": "photos/r3_k8_pencere.svg",
+     "hotspots": [
+      {
+       "id": "r214.r3.point",
+       "x": 236,
+       "y": 186,
+       "r": 40,
+       "kind": "clue",
+       "title": "Işığı yanan pencere",
+       "body": "Kemal'in parmağı otelin tek ışığı yanan penceresini gösteriyor: 214. Selma'nın uyuduğu oda."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Beni gösteriyor. Ona ne dedi? \"Gitmezsen onu…\" Ne?"
+     },
+     "search": false
+    },
+    {
+     "number": 9,
+     "title": "Not yazılıyor",
+     "date": "15 Temmuz 1979",
+     "puzzle": [
+      "........##",
+      ".......###",
+      "......###.",
+      ".....###..",
+      "....###...",
+      "...###....",
+      "..###.....",
+      ".###......",
+      ".#........",
+      "##########"
+     ],
+     "photo": "photos/r3_k9_not_yaziliyor.svg",
+     "hotspots": [
+      {
+       "id": "r214.r3.t0310",
+       "x": 240,
+       "y": 70,
+       "r": 30,
+       "kind": "time",
+       "title": "Not yazıldı",
+       "body": "Saat 03:10. \"Beni arama. Affet.\" Meydandan döndükten bir saat sonra.",
+       "tag": "03:10"
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Aynı kâğıt. Aynı not. Ama bak ellerine. Titriyor."
+     },
+     "search": true
+    },
+    {
+     "number": 10,
+     "title": "Alyans",
+     "date": "15 Temmuz 1979",
+     "puzzle": [
+      "..........",
+      "..#####...",
+      "..#....##.",
+      ".#......#.",
+      ".#......#.",
+      "..#....#..",
+      "...####...",
+      "..#.......",
+      "##########",
+      "##########"
+     ],
+     "photo": "photos/r3_k10_alyans.svg",
+     "hotspots": [
+      {
+       "id": "r214.r3.ring",
+       "x": 220,
+       "y": 216,
+       "r": 30,
+       "kind": "clue",
+       "title": "Alyans",
+       "body": "Yusuf alyansını Selma'nın yastığına bırakmış. Selma hâlâ uyuyor."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Alyansı ben de yastıkta bulmuştum. Bırakıp gitti sandım. Bırakmak zorunda kalmış."
+     },
+     "search": false
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "Aynadaki yazı",
+   "intro": "Nermin Hanım'ın etiketi: \"Makinede kalan film. 15 Temmuz 1979.\" Torbadaki son rulo.",
+   "question": {
+    "text": "Yusuf makineyi neden odada bıraktı?",
+    "options": [
+     {
+      "id": "forgot",
+      "text": "Aceleyle unuttu",
+      "reply": {
+       "speaker": "selma",
+       "text": "Aynaya yazıp fotoğrafını çeken adam makinesini unutmaz. Bıraktı."
+      }
+     },
+     {
+      "id": "message",
+      "text": "Selma'ya mesaj bırakmak için",
+      "reply": {
+       "speaker": "selma",
+       "text": "Bana söyleyemediğini filme söyledi. Ben de o filmi kırk yedi yıl açmadım."
+      }
+     },
+     {
+      "id": "kemal",
+      "text": "Kemal almasın diye",
+      "reply": {
+       "speaker": "selma",
+       "text": "Belki o da. Ama aynaya \"Selma\" yazmış. Bana yazmış."
+      }
+     }
+    ],
+    "truth": "message",
+    "truthNote": "Aynadaki yazı yalnızca filmde kaldı.",
+    "outro": [
+     {
+      "speaker": null,
+      "text": "Selma fotoğrafları çantasına koymadan gidiyor. \"Yarın\" diyor yalnızca."
+     },
+     {
+      "speaker": null,
+      "text": "Torbayı katlarken dibinde bir şey hışırdıyor: pulu solmuş bir zarf. Damga: İzmir, 1986.",
+      "sfx": "letter"
+     },
+     {
+      "speaker": null,
+      "text": "Nermin Hanım, 1979 Temmuzunda Palas Otel'den size bir film gelmiş olmalı. Lütfen onu Selma'ya ulaştırın. Ben gitmedim; götürüldüm. Kemal beni o sabah arabasıyla İzmir'e bıraktı. \"Dönersen seni hırsızlıkla ihbar ederim, kardeşimi de İstanbul'a kapatırım\" dedi. Bir yıl sonra döndüm; kapıda o karşıladı: \"Selma seni görmek istemiyor.\" Mektuplarım geri geldi. Belki fotoğraflar söyler. — Yusuf Kaya",
+      "style": "letter"
+     },
+     {
+      "speaker": null,
+      "text": "Zarfın arkasında bir adres. Ve Nermin Hanım'ın kurşun kalemle düştüğü not: \"Selma Hanım'a üç kez yazdım.\""
+     }
+    ]
+   },
+   "frames": [
+    {
+     "number": 1,
+     "title": "Valiz",
+     "date": "15 Temmuz 1979",
+     "puzzle": [
+      "...####...",
+      "...#..#...",
+      "##########",
+      "#........#",
+      "#.##..##.#",
+      "##########",
+      "#........#",
+      "#........#",
+      "##########",
+      ".#......#."
+     ],
+     "photo": "photos/r4_k1_valiz.svg",
+     "hotspots": [
+      {
+       "id": "r214.r4.t0520",
+       "x": 230,
+       "y": 70,
+       "r": 30,
+       "kind": "time",
+       "title": "Valiz hazır",
+       "body": "Saat 05:20. Yusuf'un valizi kapının yanında, kapalı.",
+       "tag": "05:20"
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Bu kareleri hiç görmedim. Makinedeki son film bu. Banyo ettiğin ilk kişi sensin."
+     },
+     "search": false
+    },
+    {
+     "number": 2,
+     "title": "Kapının altı",
+     "date": "15 Temmuz 1979",
+     "puzzle": [
+      ".########.",
+      ".#......#.",
+      ".#......#.",
+      ".#......#.",
+      ".#.....##.",
+      ".#......#.",
+      ".#......#.",
+      ".#......#.",
+      ".########.",
+      "##########"
+     ],
+     "photo": "photos/r4_k2_kapinin_alti.svg",
+     "hotspots": [
+      {
+       "id": "r214.r4.shadow",
+       "x": 150,
+       "y": 334,
+       "r": 34,
+       "kind": "clue",
+       "title": "Kapıda biri",
+       "body": "Kapının altındaki ışık çizgisini iki ayak kesiyor. Koridorda biri bekliyor."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Kapının önünde beklemiş. Ben içeride uyurken."
+     },
+     "search": false
+    },
+    {
+     "number": 3,
+     "title": "Bekleyen araba",
+     "date": "15 Temmuz 1979",
+     "puzzle": [
+      "..........",
+      "..#####...",
+      "..######..",
+      ".########.",
+      "##########",
+      "##########",
+      ".##....##.",
+      "#.......#.",
+      "..........",
+      ".........."
+     ],
+     "photo": "photos/r4_k3_bekleyen_araba.svg",
+     "hotspots": [
+      {
+       "id": "r214.r4.t0540",
+       "x": 60,
+       "y": 80,
+       "r": 28,
+       "kind": "time",
+       "title": "Motor çalışıyor",
+       "body": "İstasyon saati 05:40. Koyu arabanın egzozundan duman çıkıyor; şoför yerinde biri var.",
+       "tag": "05:40"
+      },
+      {
+       "id": "r214.r4.car",
+       "x": 150,
+       "y": 270,
+       "r": 44,
+       "kind": "clue",
+       "title": "Aynı araba",
+       "body": "İstanbul plakalı koyu araba. Üç gündür meydandaydı; bu sabah kapıya yanaşmış."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Yusuf'u trene bindirmediler. Arabaya bindirdiler."
+     },
+     "search": true
+    },
+    {
+     "number": 4,
+     "title": "Buğu",
+     "date": "15 Temmuz 1979",
+     "puzzle": [
+      ".#.##.",
+      "#....#",
+      "#.##.#",
+      "#.##.#",
+      "#....#",
+      ".####."
+     ],
+     "photo": "photos/r4_k4_bugu.svg",
+     "hotspots": [
+      {
+       "id": "r214.r4.fog",
+       "x": 150,
+       "y": 180,
+       "r": 44,
+       "kind": "clue",
+       "title": "Buğu",
+       "body": "Yusuf banyoda sıcak suyu açmış. Ayna buğulanmış. Neden fotoğraflamış?"
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Banyonun aynası. Neden aynayı çeksin ki?"
+     },
+     "search": false
+    },
+    {
+     "number": 5,
+     "title": "Aynadaki yazı",
+     "date": "15 Temmuz 1979",
+     "puzzle": [
+      "..######..",
+      ".########.",
+      ".##.......",
+      ".##.......",
+      ".#######..",
+      "..#######.",
+      ".......##.",
+      ".......##.",
+      ".########.",
+      "..######.."
+     ],
+     "photo": "photos/r4_k5_aynadaki_yazi.svg",
+     "hotspots": [
+      {
+       "id": "r214.r4.words1",
+       "x": 150,
+       "y": 170,
+       "r": 50,
+       "kind": "clue",
+       "title": "\"Selma, gitmedim.\"",
+       "body": "Buğulu aynaya parmakla yazılmış. Birkaç dakika sonra silinecek bir yazı. Onu yalnızca film gördü."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "\"Selma, gitmedim.\" Kırk yedi yıl… Kırk yedi yıl bu cümle bir rulonun içinde bekledi."
+     },
+     "search": true
+    },
+    {
+     "number": 6,
+     "title": "Götürüldüm",
+     "date": "15 Temmuz 1979",
+     "puzzle": [
+      "##..#...##",
+      ".##....##.",
+      "..##..##..",
+      "...####...",
+      "....##....",
+      "....##....",
+      "....##....",
+      "....##....",
+      "....##....",
+      "...####..."
+     ],
+     "photo": "photos/r4_k6_goturuldum.svg",
+     "hotspots": [
+      {
+       "id": "r214.r4.words2",
+       "x": 150,
+       "y": 110,
+       "r": 46,
+       "kind": "clue",
+       "title": "\"Götürüldüm.\"",
+       "body": "Yazının devamı: \"Götürüldüm. — Y.\" Gitmedi; götürüldü."
+      },
+      {
+       "id": "r214.r4.reflection",
+       "x": 150,
+       "y": 260,
+       "r": 40,
+       "kind": "person",
+       "title": "Aynadaki Yusuf",
+       "body": "Buğunun ardında, makineyi göğsünde tutan Yusuf'un silik yansıması. Son portresi.",
+       "person": "yusuf"
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Bunu bana bırakmış. Ben de filmi açmadan bir dolaba bıraktım."
+     },
+     "search": true
+    },
+    {
+     "number": 7,
+     "title": "Son kare",
+     "date": "15 Temmuz 1979",
+     "puzzle": [
+      ".########.",
+      ".#......#.",
+      "#...#....#",
+      "#...#....#",
+      "#.#.####.#",
+      "#........#",
+      ".#......#.",
+      "..######..",
+      ".##....##.",
+      ".........."
+     ],
+     "photo": "photos/r4_k7_son_kare.svg",
+     "hotspots": [
+      {
+       "id": "r214.r4.t0555",
+       "x": 60,
+       "y": 120,
+       "r": 28,
+       "kind": "time",
+       "title": "Yusuf'un son karesi",
+       "body": "Komodindeki saat 05:55. Yusuf makineyi buraya bırakıp çıkmış.",
+       "tag": "05:55"
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Makineyi bilerek bırakmış. Göreceğimi sanmış. Ben bakmadım."
+     },
+     "search": false
+    },
+    {
+     "number": 8,
+     "title": "Boş oda",
+     "date": "15 Temmuz 1979",
+     "puzzle": [
+      "##........",
+      "##..####..",
+      "##.######.",
+      "##########",
+      "##########",
+      "#........#",
+      "#........#",
+      "..........",
+      "..........",
+      ".........."
+     ],
+     "photo": "photos/r4_k8_bos_oda.svg",
+     "hotspots": [
+      {
+       "id": "r214.r4.t0710",
+       "x": 60,
+       "y": 90,
+       "r": 30,
+       "kind": "time",
+       "title": "Selma uyandı",
+       "body": "Saat 07:10. Boş yatak, yastıkta not. Bu kareyi Selma çekmiş.",
+       "tag": "07:10"
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Bunu ben mi çektim? …Evet. Neden çektiğimi bilmiyorum. Belki inanmak için."
+     },
+     "search": false,
+     "scene": {
+      "eyebrow": "BUGÜN · DÜKKÂNDA",
+      "title": "Alyans",
+      "lines": [
+       {
+        "speaker": null,
+        "text": "Selma avucunu açıyor: incecik bir altın yüzük."
+       },
+       {
+        "speaker": "selma",
+        "text": "Yastıkta bulduğum alyans. İçinde tarih yazılı: 9 Temmuz 1979."
+       },
+       {
+        "speaker": "selma",
+        "text": "Kırk yedi yıl takamadım. Atamadım da."
+       },
+       {
+        "speaker": "selma",
+        "text": "Son kareleri ben çekmişim. Unutmuşum bile. Devam et; o sabahı bir kez de senin gözünle göreyim."
+       }
+      ]
+     }
+    },
+    {
+     "number": 9,
+     "title": "Telefon",
+     "date": "15 Temmuz 1979",
+     "puzzle": [
+      "##########",
+      "##......##",
+      "###....###",
+      "...####...",
+      "..######..",
+      ".##.##.##.",
+      ".########.",
+      ".##.##.##.",
+      ".########.",
+      ".........."
+     ],
+     "photo": "photos/r4_k9_telefon.svg",
+     "hotspots": [
+      {
+       "id": "r214.r4.t0730",
+       "x": 220,
+       "y": 70,
+       "r": 30,
+       "kind": "time",
+       "title": "İstanbul'u aradı",
+       "body": "Resepsiyondaki saat 07:30. Selma İstanbul'daki eve telefon ediyor.",
+       "tag": "07:30"
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Eve, İstanbul'a telefon ettim. Yengem açtı. \"Kemal'e haber veririm, hemen yola çıkar\" dedi."
+     },
+     "search": false
+    },
+    {
+     "number": 10,
+     "title": "Ağabey",
+     "date": "15 Temmuz 1979",
+     "puzzle": [
+      "..........",
+      "...####...",
+      "...####...",
+      "...####...",
+      ".########.",
+      "##########",
+      "..........",
+      "...##.....",
+      "..####....",
+      "..####...."
+     ],
+     "photo": "photos/r4_k10_agabey.svg",
+     "hotspots": [
+      {
+       "id": "r214.r4.t0900",
+       "x": 240,
+       "y": 60,
+       "r": 28,
+       "kind": "time",
+       "title": "Kemal geldi",
+       "body": "Otelin saati 09:00. Kemal kapıda.",
+       "tag": "09:00"
+      },
+      {
+       "id": "r214.r4.twohours",
+       "x": 120,
+       "y": 180,
+       "r": 44,
+       "kind": "clue",
+       "title": "İstanbul'dan bir buçuk saatte",
+       "body": "Selma 07:30'da İstanbul'u aradı. Kemal 09:00'da kapıda. İstanbul'dan buraya arabayla en az altı saat."
+      }
+     ],
+     "reaction": {
+      "speaker": "selma",
+      "text": "Bir buçuk saatte gelmiş. İstanbul'dan. Kırk yedi yıl bunu bir kez bile düşünmedim."
+     },
+     "search": true
+    }
+   ]
+  }
+ ],
+ "finale": {
+  "eyebrow": "SON KARAR",
+  "intro": [
+   {
+    "speaker": null,
+    "text": "Ertesi sabah Selma geliyor. Fotoğraflar tezgâhta. Mektup senin cebinde.",
+    "sfx": "doorbell"
+   },
+   {
+    "speaker": "selma",
+    "text": "Kemal yan evde oturuyor. Kırk yedi yıl her bayram elini öptüm."
+   },
+   {
+    "speaker": "selma",
+    "text": "Bir şey daha var mı? Yüzünden anlıyorum, bir şey daha var."
+   }
+  ],
+  "question": "Yusuf'un mektubunu Selma'ya verecek misin?",
+  "hint": "Doğru cevabı yok. Adres kırk yıllık; kapıda ne çıkacağını bilmiyorsun.",
+  "options": [
+   {
+    "id": "letter",
+    "text": "Mektubu da ver",
+    "detail": "Her şeyi bilsin. Adres eski; kapıda ne bulacağını kimse bilmiyor.",
+    "ending": [
+     {
+      "speaker": null,
+      "text": "Selma mektubu iki kez okuyor. Sonra katlayıp alyansın yanına koyuyor."
+     },
+     {
+      "speaker": null,
+      "text": "Bir hafta sonra telefon çalıyor. Selma İzmir'den arıyor; sesi sakin.",
+      "sfx": "phone"
+     },
+     {
+      "speaker": "selma",
+      "text": "Adres eski bir apartmanmış. Kapıyı komşusu açtı. Yusuf Hoca yedi yıl önce ölmüş."
+     },
+     {
+      "speaker": "selma",
+      "text": "Hiç evlenmemiş. Mahallenin çocuklarına parasız ders verirmiş."
+     },
+     {
+      "speaker": null,
+      "text": "Komşu Selma'ya bir teneke kutu vermiş. Kapağında Yusuf'un yazısı: \"Selma diye biri gelirse.\""
+     },
+     {
+      "speaker": null,
+      "text": "Kutuda kırk mektup var. Her yıl 15 Temmuz'da bir tane. Hiçbiri postalanmamış."
+     },
+     {
+      "speaker": null,
+      "text": "Selma, bu yıl da gelmedin. Belki fotoğraflar hâlâ banyo edilmedi. Ben beklerim. — Y.",
+      "style": "letter"
+     },
+     {
+      "speaker": null,
+      "style": "photo",
+      "image": "assets/case_files/room_214/photos/end_grave.svg",
+      "text": "İzmir. Bir mezar taşı, bir avuç papatya."
+     },
+     {
+      "speaker": "selma",
+      "text": "Dönüşte Kemal'in kapısını çaldım. Hiçbir şey demedim. Aynanın fotoğrafını eline verdim ve çıktım."
+     },
+     {
+      "speaker": "selma",
+      "text": "Kırk yedi yıl ona kızdım. Meğer o da beni bekliyormuş."
+     }
+    ]
+   },
+   {
+    "id": "photos",
+    "text": "Sadece fotoğrafları ver",
+    "detail": "Sevildiğini bilsin. Kırk yedi yıllık yarayı bir adresle yeniden açma.",
+    "ending": [
+     {
+      "speaker": null,
+      "text": "Selma fotoğrafları alıyor. Aynadaki yazıyı çerçeveletecek."
+     },
+     {
+      "speaker": "selma",
+      "text": "Gitmemiş. Bu bana yeter. Gerisini bilmek istemiyorum."
+     },
+     {
+      "speaker": null,
+      "text": "Mektup çekmecende kalıyor. Bir akşam dükkânın zili çalıyor.",
+      "sfx": "doorbell"
+     },
+     {
+      "speaker": null,
+      "text": "Kapıda bastonlu, yaşlı bir adam. Elinde eski bir fötr şapka."
+     },
+     {
+      "speaker": "kemal",
+      "text": "Selma'ya ne gösterdin?"
+     },
+     {
+      "speaker": null,
+      "text": "Cevap vermiyorsun. Kemal tezgâha, sonra sana bakıyor."
+     },
+     {
+      "speaker": "kemal",
+      "text": "Doğru olanı yaptığımı sandım. Bir öğretmen ona ne verebilirdi?"
+     },
+     {
+      "speaker": "kemal",
+      "text": "Kırk yedi yıl her sabah o aynayı düşündüm. Ne yazdığını hiç bilmedim."
+     },
+     {
+      "speaker": null,
+      "text": "Gidiyor. Çekmeceyi açıp mektuba bakıyorsun. İzmir'deki adres hâlâ orada."
+     },
+     {
+      "speaker": null,
+      "style": "photo",
+      "image": "assets/case_files/room_214/photos/end_drawer.svg",
+      "text": "Çekmecede bir mektup. Artık senin borcun."
+     },
+     {
+      "speaker": null,
+      "text": "Nermin Hanım'ın neden sustuğunu ilk kez anlıyorsun."
+     }
+    ]
+   }
+  ],
+  "epilogue": [
+   {
+    "speaker": null,
+    "text": "O gece dükkânda yalnızsın. Banyodaki musluk damlıyor.",
+    "sfx": "drip"
+   },
+   {
+    "speaker": null,
+    "text": "Torbanın boşalan yerine bir etiket yapıştırıyorsun: \"S. Kaya · teslim edildi.\""
+   },
+   {
+    "speaker": null,
+    "text": "Rafın en alt katında, ıslanıp kurumuş bir torba gözüne takılıyor. Etiketi göl suyuyla solmuş: \"Göl Evi, Ağustos 1996.\"",
+    "sfx": "bag"
+   },
+   {
+    "speaker": null,
+    "style": "photo",
+    "image": "assets/case_files/room_214/photos/end_shelf.svg",
+    "text": "Teslim edilmeyenler. Bir borç daha ödendi."
+   }
+  ]
+ }
+}
