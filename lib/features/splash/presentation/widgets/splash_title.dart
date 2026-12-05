@@ -5,10 +5,14 @@ import '../../../../l10n/l10n.dart';
 
 /// "KARANLIK ODA" ve alt yazı. [title] ve [tagline] 0–1 arası belirme oranı.
 class SplashTitle extends StatelessWidget {
-  const SplashTitle({super.key, required this.title, required this.tagline});
+  const SplashTitle(
+      {super.key, required this.title, required this.tagline, this.glow = 0});
 
   final double title;
   final double tagline;
+
+  /// 0–1: "ODA" güvenlik lambası gibi kırmızı parlar.
+  final double glow;
 
   @override
   Widget build(BuildContext context) {
@@ -27,7 +31,17 @@ class SplashTitle extends StatelessWidget {
                 TextSpan(text: l10n.brandDark),
                 TextSpan(
                     text: l10n.brandRoom,
-                    style: const TextStyle(color: KoColor.redText)),
+                    style: TextStyle(
+                      color: KoColor.redText,
+                      shadows: [
+                        if (glow > 0)
+                          Shadow(
+                            color: KoColor.safelight
+                                .withValues(alpha: 0.75 * glow),
+                            blurRadius: 18,
+                          ),
+                      ],
+                    )),
               ],
             ),
             textAlign: TextAlign.center,
