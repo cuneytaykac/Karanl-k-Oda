@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R1 K2 · Deniz iskelede gülüyor -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D6C6A6"/>
+      <stop offset="1" stop-color="#C8B897"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8C9488"/>
+      <stop offset="1" stop-color="#5E6A62"/>
+    </linearGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="url(#sky)" /><path d="M0 170 C60 140 110 156 160 142 C210 130 260 158 300 148 V200 H0 Z" fill="#8E8A72"/><rect x="0" y="200" width="300" height="200" fill="url(#water)" /><path d="M20 214 h40 M150 222 h30" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M57 236 h47 M173 244 h41" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M94 258 h54 M196 266 h52" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M41 280 h61 M219 288 h38" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M78 302 h68 M162 310 h49" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M25 324 h45 M185 332 h35" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M62 346 h52 M208 354 h46" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M99 368 h59 M151 376 h32" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M46 390 h66 M174 398 h43" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M88.0 370.0 C89.86 280.0 107.84 236.0 150 230.0 C192.16 236.0 210.14 280.0 212.0 370.0 Z" fill="#7A8A9A"/><rect x="140.0" y="198.0" width="20.0" height="36.0" fill="#B8977A"/><ellipse cx="150" cy="170" rx="28.0" ry="34.0" fill="#C7A98A"/><path d="M120.6 176.8 C117.80000000000001 129.2 182.2 129.2 179.4 176.8 C172.4 148.92000000000002 127.6 148.92000000000002 120.6 176.8 Z" fill="#2A1E16"/><path d="M175.2 159.8 C194.8 176.8 192.0 214.2 180.8 227.8" stroke="#2A1E16" stroke-width="11.8" fill="none" stroke-linecap="round"/><path d="M135.0 172.0 q5.0 -4.0 10.0 0 M155.0 172.0 q5.0 -4.0 10.0 0" fill="none" stroke="#3B2E24" stroke-width="2.0" stroke-linecap="round"/><path d="M138.0 194.0 q12.0 16.0 24.0 0" fill="#5A2E24" stroke="#5A2E24" stroke-width="2.4" stroke-linecap="round"/><path d="M118 160 C118 120 182 120 182 160" stroke="#2A221B" stroke-width="5" fill="none"/><rect x="110" y="152" width="14" height="22" rx="4" fill="#2A221B"/><rect x="176" y="152" width="14" height="22" rx="4" fill="#2A221B"/><rect x="0" y="330" width="300" height="22" fill="#8A6E50" /><path d="M0 330 V352" stroke="#6E5238" stroke-width="2"/><path d="M18 330 V352" stroke="#6E5238" stroke-width="2"/><path d="M36 330 V352" stroke="#6E5238" stroke-width="2"/><path d="M54 330 V352" stroke="#6E5238" stroke-width="2"/><path d="M72 330 V352" stroke="#6E5238" stroke-width="2"/><path d="M90 330 V352" stroke="#6E5238" stroke-width="2"/><path d="M108 330 V352" stroke="#6E5238" stroke-width="2"/><path d="M126 330 V352" stroke="#6E5238" stroke-width="2"/><path d="M144 330 V352" stroke="#6E5238" stroke-width="2"/><path d="M162 330 V352" stroke="#6E5238" stroke-width="2"/><path d="M180 330 V352" stroke="#6E5238" stroke-width="2"/><path d="M198 330 V352" stroke="#6E5238" stroke-width="2"/><path d="M216 330 V352" stroke="#6E5238" stroke-width="2"/><path d="M234 330 V352" stroke="#6E5238" stroke-width="2"/><path d="M252 330 V352" stroke="#6E5238" stroke-width="2"/><path d="M270 330 V352" stroke="#6E5238" stroke-width="2"/><path d="M288 330 V352" stroke="#6E5238" stroke-width="2"/><rect x="20" y="352" width="10" height="70" fill="#5A4430"/><rect x="110" y="352" width="10" height="70" fill="#5A4430"/><rect x="200" y="352" width="10" height="70" fill="#5A4430"/><rect x="290" y="352" width="10" height="70" fill="#5A4430"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'96 8 12</text>
+</svg>

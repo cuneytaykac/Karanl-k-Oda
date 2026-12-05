@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R2 K4 · teneke kutuda para (150, 210) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#6E5238" /><rect x="70" y="160" width="160" height="100" fill="#7A2E2A" rx="8" stroke="#4A1E1A" stroke-width="3"/><rect x="78" y="168" width="144" height="84" fill="#3B2E24" rx="4"/><circle cx="94" cy="186" r="10" fill="#C9A34E" stroke="#8C7030" stroke-width="2"/><circle cx="123" cy="203" r="10" fill="#C9A34E" stroke="#8C7030" stroke-width="2"/><circle cx="152" cy="220" r="10" fill="#C9A34E" stroke="#8C7030" stroke-width="2"/><circle cx="181" cy="237" r="10" fill="#C9A34E" stroke="#8C7030" stroke-width="2"/><circle cx="210" cy="200" r="10" fill="#C9A34E" stroke="#8C7030" stroke-width="2"/><circle cx="119" cy="217" r="10" fill="#C9A34E" stroke="#8C7030" stroke-width="2"/><circle cx="148" cy="234" r="10" fill="#C9A34E" stroke="#8C7030" stroke-width="2"/><circle cx="177" cy="197" r="10" fill="#C9A34E" stroke="#8C7030" stroke-width="2"/><circle cx="206" cy="214" r="10" fill="#C9A34E" stroke="#8C7030" stroke-width="2"/><rect x="84" y="226" width="60" height="22" fill="#8EA07A" stroke="#5E6E4E" stroke-width="2" rx="2"/><rect x="92" y="222" width="60" height="22" fill="#8EA07A" stroke="#5E6E4E" stroke-width="2" rx="2"/><rect x="100" y="218" width="60" height="22" fill="#8EA07A" stroke="#5E6E4E" stroke-width="2" rx="2"/><g transform="rotate(-3 150.0 117.0)"><rect x="90" y="100" width="120" height="34" fill="#F1E8D6" stroke="#B8A88A"/><text x="100" y="122.0" font-family="Caveat" font-size="15" fill="#2A221B">Ders paraları</text></g>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'96 8 13</text>
+</svg>

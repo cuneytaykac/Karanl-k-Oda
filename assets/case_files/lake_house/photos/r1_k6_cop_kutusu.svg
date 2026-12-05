@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R1 K6 · yırtık mektup (110, 140) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#7A6A52" /><rect x="0" y="320" width="300" height="80" fill="#5B4836" /><path d="M90 200 H210 L198 340 H102 Z" fill="#5E5A52"/><path d="M108 210 V332" stroke="#4A463E" stroke-width="3"/><path d="M126 210 V332" stroke="#4A463E" stroke-width="3"/><path d="M144 210 V332" stroke="#4A463E" stroke-width="3"/><path d="M162 210 V332" stroke="#4A463E" stroke-width="3"/><path d="M180 210 V332" stroke="#4A463E" stroke-width="3"/><g transform="rotate(-6 110 140)"><path d="M40 90 H180 L172 120 L182 150 L168 190 H40 Z" fill="#E9DFC9" stroke="#B8A88A"/><text x="52" y="116" font-family="Lora" font-size="12" fill="#2A221B">İST. KONSERVATUVARI</text><text x="52" y="132" font-family="Lora" font-size="12" fill="#2A221B">Sayın Deniz Aksoy,</text><text x="52" y="148" font-family="Lora" font-size="12" fill="#2A221B">ön elemeyi geçtiniz.</text></g><g transform="rotate(14 240 170)"><path d="M200 120 L280 124 V220 H204 L212 180 Z" fill="#E2D6BC" stroke="#B8A88A"/></g>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'96 8 12</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R2 K3 · saklanmış çanta (175, 220) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#4A3B2E" /><path d="M20 0 V400" stroke="#3B2E24" stroke-width="3"/><path d="M60 0 V400" stroke="#3B2E24" stroke-width="3"/><path d="M100 0 V400" stroke="#3B2E24" stroke-width="3"/><path d="M140 0 V400" stroke="#3B2E24" stroke-width="3"/><path d="M180 0 V400" stroke="#3B2E24" stroke-width="3"/><path d="M220 0 V400" stroke="#3B2E24" stroke-width="3"/><path d="M260 0 V400" stroke="#3B2E24" stroke-width="3"/><rect x="0" y="320" width="300" height="80" fill="#2E3436" /><rect x="120" y="150" width="110" height="140" fill="#5E6A4E" rx="16"/><rect x="140" y="190" width="70" height="40" fill="#4E5A3E" rx="6"/><path d="M60 60 L110 330 M90 50 L130 330" stroke="#B8977A" stroke-width="10"/><path d="M78.0 350 Q150 391.4 222.0 350 Z" fill="#7A4A32"/><path d="M78.0 350 H222.0" stroke="#4A2E1E" stroke-width="4.5"/><path d="M123.0 350 v16.2 M177.0 350 v16.2" stroke="#4A2E1E" stroke-width="3.6"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'96 8 13</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R2 K10 · Deniz makineye bakıyor -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#8C7A5E" /><path d="M69.39999999999999 430.0 C71.818 313.0 95.192 255.8 150 248.0 C204.808 255.8 228.18200000000002 313.0 230.60000000000002 430.0 Z" fill="#5E6A74"/><rect x="137.0" y="206.4" width="26.0" height="46.800000000000004" fill="#B8977A"/><ellipse cx="150" cy="170" rx="36.4" ry="44.2" fill="#C7A98A"/><path d="M109.96000000000001 189.89 C104.5 114.75 195.5 114.75 190.04 189.89 L182.76 189.89 C180.94 147.9 119.06 147.9 117.24000000000001 189.89 Z" fill="#2A1E16"/><path d="M131.8 171.3 h11.700000000000001 M156.5 171.3 h11.700000000000001" stroke="#3B2E24" stroke-width="2.9" stroke-linecap="round"/><path d="M137.0 201.2 h26.0" fill="none" stroke="#7A4A3A" stroke-width="3.1" stroke-linecap="round"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'96 8 14</text>
+</svg>

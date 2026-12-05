@@ -54,6 +54,8 @@ flutter:
     - assets/case_files/wrong_man/photos/
     - assets/case_files/room_214/
     - assets/case_files/room_214/photos/
+    - assets/case_files/lake_house/
+    - assets/case_files/lake_house/photos/
 
   fonts:
     - family: Lora

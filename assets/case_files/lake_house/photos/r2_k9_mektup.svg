@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R2 K9 · "Babacığım," (130, 305) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F6E2A8" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#F6E2A8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="#3E3228" /><circle cx="70" cy="60" r="150" fill="url(#glow)" opacity="0.55"/><path d="M52 54 L60 36 H80 L88 54 Z" fill="#3B3128"/><circle cx="70" cy="58" r="6" fill="#F6E8C2"/><path d="M100.4 290.0 C101.888 218.0 116.27199999999999 182.8 150 178.0 C183.728 182.8 198.112 218.0 199.6 290.0 Z" fill="#5E6A74"/><rect x="142.0" y="152.4" width="16.0" height="28.8" fill="#B8977A"/><ellipse cx="150" cy="130" rx="22.400000000000002" ry="27.200000000000003" fill="#C7A98A"/><path d="M125.36 142.24 C122.0 96.0 178.0 96.0 174.64000000000001 142.24 L170.16 142.24 C169.04 116.4 130.96 116.4 129.84 142.24 Z" fill="#2A1E16"/><path d="M138.8 133.2 q4.0 2.4000000000000004 7.2 0 M154.0 133.2 q4.0 2.4000000000000004 7.2 0" fill="none" stroke="#3B2E24" stroke-width="1.6" stroke-linecap="round"/><path d="M140.4 149.2 q9.600000000000001 -5.6000000000000005 19.200000000000003 0" fill="none" stroke="#7A4A3A" stroke-width="1.9" stroke-linecap="round"/><rect x="0" y="260" width="300" height="140" fill="#5B4836" /><g transform="rotate(-2 150.0 325.0)"><rect x="70" y="280" width="160" height="90" fill="#F1E8D6" stroke="#B8A88A"/><text x="80" y="302.0" font-family="Caveat" font-size="18" fill="#2A221B">Babacığım,</text><text x="80" y="324.5" font-family="Caveat" font-size="18" fill="#2A221B"></text><text x="80" y="347.0" font-family="Caveat" font-size="18" fill="#2A221B">~~~~ ~~~ ~~~~</text></g><path d="M220 300 L250 250" stroke="#2A221B" stroke-width="6" stroke-linecap="round"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'96 8 14</text>
+</svg>

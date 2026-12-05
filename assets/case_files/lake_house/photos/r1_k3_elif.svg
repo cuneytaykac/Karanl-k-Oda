@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" width="300" height="400">
+  <!-- R1 K3 · Elif makineyle (150, 170) -->
+  <defs>
+    <radialGradient id="vignette" cx="0.5" cy="0.48" r="0.75">
+      <stop offset="0.55" stop-color="#1C1714" stop-opacity="0"/>
+      <stop offset="1" stop-color="#1C1714" stop-opacity="0.8"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#D6C6A6"/>
+      <stop offset="1" stop-color="#C8B897"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8C9488"/>
+      <stop offset="1" stop-color="#5E6A62"/>
+    </linearGradient>
+  </defs>
+<rect x="0" y="0" width="300" height="400" fill="url(#sky)" /><path d="M0 190 C60 160 110 176 160 162 C210 150 260 178 300 168 V220 H0 Z" fill="#8E8A72"/><rect x="0" y="220" width="300" height="180" fill="url(#water)" /><path d="M20 234 h40 M150 242 h30" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M57 256 h47 M173 264 h41" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M94 278 h54 M196 286 h52" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M41 300 h61 M219 308 h38" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M78 322 h68 M162 330 h49" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M25 344 h45 M185 352 h35" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M62 366 h52 M208 374 h46" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M99 388 h59 M151 396 h32" stroke="#E2D6BC" stroke-width="1.4" opacity="0.35"/><path d="M88.0 370.0 C89.86 280.0 107.84 236.0 150 230.0 C192.16 236.0 210.14 280.0 212.0 370.0 Z" fill="#A86A3A"/><rect x="140.0" y="198.0" width="20.0" height="36.0" fill="#B8977A"/><ellipse cx="150" cy="170" rx="28.0" ry="34.0" fill="#C7A98A"/><circle cx="123.4" cy="163.2" r="10.1" fill="#6A4A2E"/><circle cx="129.0" cy="144.5" r="11.8" fill="#6A4A2E"/><circle cx="144.4" cy="136.0" r="12.9" fill="#6A4A2E"/><circle cx="159.8" cy="136.7" r="12.3" fill="#6A4A2E"/><circle cx="173.0" cy="146.9" r="11.2" fill="#6A4A2E"/><circle cx="178.0" cy="164.9" r="9.5" fill="#6A4A2E"/><path d="M135.0 172.0 q5.0 -4.0 10.0 0 M155.0 172.0 q5.0 -4.0 10.0 0" fill="none" stroke="#3B2E24" stroke-width="2.0" stroke-linecap="round"/><path d="M138.0 194.0 q12.0 10.0 24.0 0" fill="none" stroke="#7A4A3A" stroke-width="2.4" stroke-linecap="round"/><rect x="112" y="236" width="76" height="48" fill="#2A221B" rx="6"/><circle cx="150" cy="260" r="16" fill="#4E5456" stroke="#8C847A" stroke-width="4"/><rect x="0" y="340" width="300" height="22" fill="#8A6E50" /><path d="M0 340 V362" stroke="#6E5238" stroke-width="2"/><path d="M18 340 V362" stroke="#6E5238" stroke-width="2"/><path d="M36 340 V362" stroke="#6E5238" stroke-width="2"/><path d="M54 340 V362" stroke="#6E5238" stroke-width="2"/><path d="M72 340 V362" stroke="#6E5238" stroke-width="2"/><path d="M90 340 V362" stroke="#6E5238" stroke-width="2"/><path d="M108 340 V362" stroke="#6E5238" stroke-width="2"/><path d="M126 340 V362" stroke="#6E5238" stroke-width="2"/><path d="M144 340 V362" stroke="#6E5238" stroke-width="2"/><path d="M162 340 V362" stroke="#6E5238" stroke-width="2"/><path d="M180 340 V362" stroke="#6E5238" stroke-width="2"/><path d="M198 340 V362" stroke="#6E5238" stroke-width="2"/><path d="M216 340 V362" stroke="#6E5238" stroke-width="2"/><path d="M234 340 V362" stroke="#6E5238" stroke-width="2"/><path d="M252 340 V362" stroke="#6E5238" stroke-width="2"/><path d="M270 340 V362" stroke="#6E5238" stroke-width="2"/><path d="M288 340 V362" stroke="#6E5238" stroke-width="2"/><rect x="20" y="362" width="10" height="70" fill="#5A4430"/><rect x="110" y="362" width="10" height="70" fill="#5A4430"/><rect x="200" y="362" width="10" height="70" fill="#5A4430"/><rect x="290" y="362" width="10" height="70" fill="#5A4430"/>
+  <rect width="300" height="400" fill="#8A5A2B" opacity="0.08"/>
+  <rect width="300" height="400" fill="url(#vignette)"/>
+  <text x="282" y="392" text-anchor="end" font-family="JetBrainsMono" font-size="13" font-weight="700" fill="#E8893A" opacity="0.92">'96 8 12</text>
+</svg>
